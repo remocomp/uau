@@ -1,0 +1,10 @@
+{
+  "name": "uau",
+  "private": true,
+  "type": "module",
+  "description": "Uau! A fun-facts card app for children, in Hebrew and European Portuguese, with new cards every morning.",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "run": "node pipeline/run.mjs"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "_about": "The filters the daily run follows. Change a number or a word here and the next run uses it.",
+
+  "cardsPerRun": { "small": 4, "big": 4 },
+  "minWow": 7,
+
+  "ages": {
+    "small": {
+      "age": 6,
+      "sentences": "2 to 3",
+      "maxWords": 45,
+      "boost": { "animals": 2, "gymnastics": 2, "tiny": 1.5, "body": 1.5, "ocean": 1.3 }
+    },
+    "big": {
+      "age": 9,
+      "sentences": "3 to 4",
+      "maxWords": 75,
+      "boost": { "football": 2.5, "space": 1.5, "inventions": 1.5, "records": 1.5, "dinos": 1.3 }
+    }
+  },
+
+  "topics": [
+    { "key": "animals", "weight": 3, "he": "חַיּוֹת", "pt": "Animais", "color": "#f08a24",
+      "angles": ["animal superpowers", "record-breaking animals", "how animals sleep, talk or play", "weird baby animals", "animals that look fake"] },
+    { "key": "tiny", "weight": 1.5, "he": "חֲרָקִים וִיצוּרִים קְטַנִּים", "pt": "Bichinhos", "color": "#c2410c",
+      "angles": ["ants and bees teamwork", "insects with strange abilities", "tardigrades and other tiny survivors", "how a caterpillar becomes a butterfly"] },
+    { "key": "ocean", "weight": 2, "he": "יָם", "pt": "Mar", "color": "#0e7490",
+      "angles": ["deep sea creatures that glow", "whales and dolphins", "coral reefs", "octopus and squid tricks"] },
+    { "key": "space", "weight": 2.5, "he": "חָלָל", "pt": "Espaço", "color": "#3b3fb6",
+      "angles": ["planets and moons", "life of astronauts", "the Sun and stars", "rockets and space probes"] },
+    { "key": "dinos", "weight": 2, "he": "דִּינוֹזָאוּרִים", "pt": "Dinossauros", "color": "#0f8b8d",
+      "angles": ["the biggest and smallest dinosaurs", "how we know what dinosaurs looked like", "dinosaurs found in Portugal", "birds as living dinosaurs"] },
+    { "key": "body", "weight": 2, "he": "גּוּף הָאָדָם", "pt": "Corpo humano", "color": "#d63a3a",
+      "angles": ["senses", "bones and muscles", "sleep and dreams", "sneezing, hiccups, yawning", "how kids grow"] },
+    { "key": "football", "weight": 2, "he": "כַּדּוּרֶגֶל", "pt": "Futebol", "color": "#1f9d55",
+      "angles": ["history and rules of football", "physics of the ball", "World Cup and Euro curiosities", "famous stadiums", "Portuguese football records"] },
+    { "key": "gymnastics", "weight": 1.5, "he": "הִתְעַמְּלוּת וּתְנוּעָה", "pt": "Ginástica", "color": "#e0457b",
+      "angles": ["balance and flexibility", "gymnastics apparatus", "acrobatics and circus", "how the body stays balanced", "Olympic gymnastics history"] },
+    { "key": "earth", "weight": 2, "he": "כַּדּוּר הָאָרֶץ", "pt": "Planeta Terra", "color": "#2a7fd4",
+      "angles": ["volcanoes", "lightning, rainbows and weather", "caves and crystals", "deserts and ice", "rivers and waterfalls"] },
+    { "key": "inventions", "weight": 2, "he": "הַמְצָאוֹת", "pt": "Invenções", "color": "#7c55cf",
+      "angles": ["inventions made by accident", "how everyday things work", "robots", "trains, planes and boats"] },
+    { "key": "history", "weight": 1.5, "he": "עוֹלָם עַתִּיק", "pt": "Mundo antigo", "color": "#a16207",
+      "angles": ["pyramids and ancient Egypt", "how children lived long ago", "castles", "ancient Romans' daily life", "old games and toys"] },
+    { "key": "food", "weight": 1.5, "he": "אֹכֶל וּמַדָּע", "pt": "Comida e ciência", "color": "#b45309",
+      "angles": ["why popcorn pops", "where chocolate comes from", "surprising fruits and vegetables", "food science kids can taste"] },
+    { "key": "plants", "weight": 1, "he": "צְמָחִים", "pt": "Plantas", "color": "#4d7c0f",
+      "angles": ["giant and ancient trees", "plants that move or trap insects", "seeds that travel", "the cork oak of Portugal"] },
+    { "key": "records", "weight": 1.5, "he": "שִׂיאִים", "pt": "Recordes", "color": "#be123c",
+      "angles": ["the biggest, tallest, fastest", "extreme places on Earth", "giant buildings and bridges"] },
+    { "key": "brain", "weight": 1, "he": "טְרִיקִים שֶׁל הַמֹּחַ", "pt": "Truques do cérebro", "color": "#6d28d9",
+      "angles": ["optical illusions", "memory tricks", "why we laugh or yawn", "colours we see"] },
+    { "key": "home", "weight": 1, "he": "פּוֹרְטוּגָל וְיִשְׂרָאֵל", "pt": "Portugal e Israel", "color": "#15803d",
+      "angles": ["surprising places near Sintra and Lisbon", "Portuguese explorers and ships", "nature in Israel", "the Dead Sea", "Portuguese inventions and records"] }
+  ],
+
+  "avoid": [
+    "death, dying or killing described in any way",
+    "war, battles, weapons or soldiers",
+    "violence, blood, injuries or medical procedures",
+    "diseases and their symptoms",
+    "disasters with victims",
+    "anything scary: monsters, horror, dark tunnels described as frightening",
+    "predators killing or eating prey in detail",
+    "politics, religion or disputes between countries",
+    "romance or bodies beyond simple biology",
+    "diets, weight, gambling, brands or advertising",
+    "dangerous things a child might copy: fire, chemicals, climbing high, holding breath, tasting plants or animals"
+  ],
+
+  "audio": {
+    "he": "gemini",
+    "pt": "device",
+    "voice": "Kore",
+    "maxPerRun": 12
+  },
+
+  "images": true
+}

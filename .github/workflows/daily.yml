@@ -1,0 +1,63 @@
+# Every morning: make new cards, save them, and publish the app on GitHub Pages.
+# Also publishes on every change to main, and can be started by hand (Actions → Daily cards → Run workflow).
+# Needs one repository secret: GEMINI_API_KEY (GROQ_API_KEY is an optional free backup).
+name: Daily cards
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+    inputs:
+      cards:
+        description: "New cards per age this run (empty = the usual number)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: daily
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install the audio tool
+        if: github.event_name != 'push'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Tests
+        run: node --test "test/*.test.mjs"
+      - name: Make new cards
+        if: github.event_name != 'push'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CARDS: ${{ inputs.cards }}
+        run: node pipeline/run.mjs
+      - name: Save the new cards
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "uau-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site
+          if git diff --cached --quiet; then echo "Nothing new"; else git commit -q -m "Cards for $(date -u +%F)" && git push -q; fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v4

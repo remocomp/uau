@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>וואו! Uau!</title>
+<meta name="theme-color" content="#ffd23f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="bar">
+  <h1 class="logo" id="logo">וואו!</h1>
+  <button class="who" id="who" hidden></button>
+  <button class="nik" id="nik" aria-pressed="true">נִקּוּד</button>
+  <div class="langs" role="group" aria-label="Language">
+    <button id="lhe" lang="he" aria-pressed="true">עברית</button>
+    <button id="lpt" lang="pt" aria-pressed="false">Português</button>
+  </div>
+</header>
+
+<nav class="chips" id="chips" aria-label="Topics"></nav>
+
+<main class="wrap">
+  <div class="deck" id="deck"><div class="empty" id="loading">…</div></div>
+  <div class="nav">
+    <button class="nb" id="prev" aria-label="Previous"><svg class="flip" viewBox="0 0 24 24" width="28" height="28"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div class="mid"><button class="sur" id="sur"></button><span class="count" id="count"></span></div>
+    <button class="nb" id="next" aria-label="Next"><svg class="flip" viewBox="0 0 24 24" width="28" height="28"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+  <details class="grown" id="grown">
+    <summary id="grownT"></summary>
+    <div id="grownBody"></div>
+  </details>
+</main>
+
+<div class="who-screen" id="whoScreen" hidden>
+  <div class="who-box">
+    <h2 id="whoTitle"></h2>
+    <div class="who-list" id="whoList"></div>
+    <form class="who-add" id="whoAdd">
+      <input id="whoName" maxlength="20" autocomplete="off">
+      <div class="ages" id="whoAges">
+        <button type="button" data-band="small" aria-pressed="false"></button>
+        <button type="button" data-band="big" aria-pressed="false"></button>
+      </div>
+      <button class="go" type="submit" id="whoSave"></button>
+    </form>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

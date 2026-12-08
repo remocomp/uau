@@ -1,0 +1,1152 @@
+[
+ {
+  "id": "seed-01",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "football",
+  "idea": "A classic football has 32 panels: 12 pentagons and 20 hexagons",
+  "he": [
+   "כמה חלקים יש לכדור?",
+   "לכדור כדורגל קלאסי יש 32 חלקים: 12 מחמשים ועוד 20 מששים. כשתופרים אותם יחד, יוצא כדור כמעט עגל לגמרי."
+  ],
+  "hn": [
+   "כַּמָּה חֲלָקִים יֵשׁ לַכַּדּוּר?",
+   "לְכַדּוּר כַּדּוּרֶגֶל קְלָאסִי יֵשׁ 32 חֲלָקִים: 12 מְחֻמָּשִׁים וְעוֹד 20 מְשֻׁשִּׁים. כְּשֶׁתּוֹפְרִים אוֹתָם יַחַד, יוֹצֵא כַּדּוּר כִּמְעַט עָגֹל לְגַמְרֵי."
+  ],
+  "pt": [
+   "Quantas peças tem uma bola?",
+   "A bola de futebol clássica tem 32 peças: 12 pentágonos e 20 hexágonos. Cosidas juntas, formam uma bola quase perfeitamente redonda."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-02",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "football",
+  "idea": "A football player runs about 10 km in one match",
+  "he": [
+   "כמה רצים במשחק אחד?",
+   "שחקן כדורגל רץ במשחק אחד בערך 10 קילומטרים. זה כמו לרוץ 25 סיבובים מסביב למסלול ריצה!"
+  ],
+  "hn": [
+   "כַּמָּה רָצִים בְּמִשְׂחָק אֶחָד?",
+   "שַׂחְקַן כַּדּוּרֶגֶל רָץ בְּמִשְׂחָק אֶחָד בְּעֶרֶךְ 10 קִילוֹמֶטְרִים. זֶה כְּמוֹ לָרוּץ 25 סִיבוּבִים מִסָּבִיב לְמַסְלוּל רִיצָה!"
+  ],
+  "pt": [
+   "Quanto corre um jogador num jogo?",
+   "Um jogador de futebol corre cerca de 10 quilómetros num só jogo. É como dar 25 voltas a uma pista de atletismo!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-03",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "football",
+  "idea": "Madeira airport is named after Cristiano Ronaldo",
+  "he": [
+   "שדה תעופה על שם שחקן",
+   "כריסטיאנו רונלדו נולד באי מדירה שבפורטוגל. שדה התעופה של האי נקרא היום על שמו!"
+  ],
+  "hn": [
+   "שְׂדֵה תְּעוּפָה עַל שֵׁם שַׂחְקָן",
+   "כְּרִיסְטְיָאנוֹ רוֹנָלְדוֹ נוֹלַד בָּאִי מָדֵירָה שֶׁבְּפּוֹרְטוּגָל. שְׂדֵה הַתְּעוּפָה שֶׁל הָאִי נִקְרָא הַיּוֹם עַל שְׁמוֹ!"
+  ],
+  "pt": [
+   "Um aeroporto com nome de jogador",
+   "O Cristiano Ronaldo nasceu na ilha da Madeira. Hoje, o aeroporto da ilha tem o nome dele!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-04",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "football",
+  "idea": "The World Cup trophy is gold, weighs over 6 kg, and winners keep only a replica",
+  "he": [
+   "גביע של זהב",
+   "גביע העולם עשוי זהב ושוקל יותר מששה קילו, כמו ששה בקבוקי מים של ליטר. הזוכים לוקחים הביתה רק העתק שלו!"
+  ],
+  "hn": [
+   "גָּבִיעַ שֶׁל זָהָב",
+   "גְּבִיעַ הָעוֹלָם עָשׂוּי זָהָב וְשׁוֹקֵל יוֹתֵר מִשִּׁשָּׁה קִילוֹ, כְּמוֹ שִׁשָּׁה בַּקְבּוּקֵי מַיִם שֶׁל לִיטֶר. הַזּוֹכִים לוֹקְחִים הַבַּיְתָה רַק הֶעְתֵּק שֶׁלּוֹ!"
+  ],
+  "pt": [
+   "Uma taça de ouro",
+   "A Taça do Mundo é feita de ouro e pesa mais de 6 quilos, como seis garrafas de água de um litro. Os vencedores só levam para casa uma cópia!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-05",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "football",
+  "idea": "A penalty kick reaches the goal in under half a second, so goalkeepers must guess",
+  "he": [
+   "חצי שניה להחליט",
+   "בבעיטת פנדל, הכדור מגיע לשער בפחות מחצי שניה. זה מהר מדי בשביל להגיב, ולכן השוער צריך לנחש לאן לקפץ."
+  ],
+  "hn": [
+   "חֲצִי שְׁנִיָּה לְהַחְלִיט",
+   "בִּבְעִיטַת פֶּנְדֵּל, הַכַּדּוּר מַגִּיעַ לַשַּׁעַר בְּפָחוֹת מֵחֲצִי שְׁנִיָּה. זֶה מַהֵר מִדַּי בִּשְׁבִיל לְהָגִיב, וְלָכֵן הַשּׁוֹעֵר צָרִיךְ לְנַחֵשׁ לְאָן לִקְפֹּץ."
+  ],
+  "pt": [
+   "Meio segundo para decidir",
+   "Num penálti, a bola chega à baliza em menos de meio segundo. É rápido demais para reagir, por isso o guarda-redes tem de adivinhar para que lado saltar."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-06",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "football",
+  "idea": "Early footballs were inflated pig bladders",
+  "he": [
+   "כדור משנה מאוד",
+   "לפני מאות שנים, שחקו כדורגל עם שלפוחית של חזיר, מנפחת כמו בלון. רק אחר כך התחילו לעטף אותה בעור."
+  ],
+  "hn": [
+   "כַּדּוּר מְשֻׁנֶּה מְאוֹד",
+   "לִפְנֵי מֵאוֹת שָׁנִים, שִׂחֲקוּ כַּדּוּרֶגֶל עִם שַׁלְפּוּחִית שֶׁל חֲזִיר, מְנֻפַּחַת כְּמוֹ בָּלוֹן. רַק אַחַר כָּךְ הִתְחִילוּ לַעֲטֹף אוֹתָהּ בְּעוֹר."
+  ],
+  "pt": [
+   "Uma bola muito estranha",
+   "Há centenas de anos, jogava-se futebol com a bexiga de um porco, cheia de ar como um balão. Só depois começaram a cobri-la com couro."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-07",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "football",
+  "idea": "Portugal won Euro 2016, Eder scored the winning goal after starting on the bench",
+  "he": [
+   "פורטוגל אלופת אירופה",
+   "בשנת 2016 נבחרת פורטוגל זכתה באליפות אירופה בפעם הראשונה. את שער הנצחון בגמר הבקיע אדר, שהתחיל את המשחק על הספסל."
+  ],
+  "hn": [
+   "פּוֹרְטוּגָל אַלּוּפַת אֵירוֹפָּה",
+   "בִּשְׁנַת 2016 נִבְחֶרֶת פּוֹרְטוּגָל זָכְתָה בְּאַלִּיפוּת אֵירוֹפָּה בַּפַּעַם הָרִאשׁוֹנָה. אֶת שַׁעַר הַנִּצָּחוֹן בַּגְּמָר הִבְקִיעַ אֶדֶר, שֶׁהִתְחִיל אֶת הַמִּשְׂחָק עַל הַסַּפְסָל."
+  ],
+  "pt": [
+   "Portugal campeão da Europa",
+   "Em 2016, a seleção de Portugal ganhou o Europeu pela primeira vez. O golo da vitória na final foi do Éder, que tinha começado o jogo no banco."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-08",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "gymnastics",
+  "idea": "The gymnastics balance beam is only 10 cm wide",
+  "he": [
+   "קורה צרה כמו כף יד",
+   "קורת האיזון בהתעמלות רחבה רק 10 סנטימטרים. המתעמלות קופצות ומסתובבות עליה, בגבה של יותר ממטר מהרצפה!"
+  ],
+  "hn": [
+   "קוֹרָה צָרָה כְּמוֹ כַּף יָד",
+   "קוֹרַת הָאִיזוּן בְּהִתְעַמְּלוּת רְחָבָה רַק 10 סַנְטִימֶטְרִים. הַמִּתְעַמְּלוֹת קוֹפְצוֹת וּמִסְתּוֹבְבוֹת עָלֶיהָ, בְּגֹבַהּ שֶׁל יוֹתֵר מִמֶּטֶר מֵהָרִצְפָּה!"
+  ],
+  "pt": [
+   "Uma trave da largura de uma mão",
+   "A trave da ginástica tem só 10 centímetros de largura. As ginastas saltam e dão voltas lá em cima, a mais de um metro do chão!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-09",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "gymnastics",
+  "idea": "Nadia Comaneci's perfect 10 showed as 1.00 because the scoreboard could not display 10",
+  "he": [
+   "הלוח שלא ידע להראות 10",
+   "בשנת 1976, נדיה קומנצ׳י, שהיתה בת 14, קבלה ציון משלם של 10. לוח התוצאות לא נבנה לציון כזה, אז הוא הראה 1.00!"
+  ],
+  "hn": [
+   "הַלּוּחַ שֶׁלֹּא יָדַע לְהַרְאוֹת 10",
+   "בִּשְׁנַת 1976, נָדְיָה קוֹמָנֶצִ׳י, שֶׁהָיְתָה בַּת 14, קִבְּלָה צִיּוּן מֻשְׁלָם שֶׁל 10. לוּחַ הַתּוֹצָאוֹת לֹא נִבְנָה לְצִיּוּן כָּזֶה, אָז הוּא הֶרְאָה 1.00!"
+  ],
+  "pt": [
+   "O marcador que não sabia mostrar 10",
+   "Em 1976, a Nadia Comăneci, com 14 anos, recebeu uma nota perfeita de 10. O marcador não estava preparado para isso e mostrou 1.00!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-10",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "gymnastics",
+  "idea": "Simone Biles is 1.42 m tall and has skills named after her",
+  "he": [
+   "קטנה וחזקה",
+   "סימון בילס, אחת המתעמלות הגדולות בכל הזמנים, גבוהה רק 1.42 מטר. כמה תרגילים שהיא המציאה נקראים על שמה."
+  ],
+  "hn": [
+   "קְטַנָּה וַחֲזָקָה",
+   "סִימוֹן בַּיְלְס, אַחַת הַמִּתְעַמְּלוֹת הַגְּדוֹלוֹת בְּכָל הַזְּמַנִּים, גְּבוֹהָה רַק 1.42 מֶטֶר. כַּמָּה תַּרְגִּילִים שֶׁהִיא הִמְצִיאָה נִקְרָאִים עַל שְׁמָהּ."
+  ],
+  "pt": [
+   "Pequena e fortíssima",
+   "A Simone Biles, uma das maiores ginastas de sempre, mede só 1,42 metros. Vários exercícios que ela inventou têm o nome dela."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-11",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "gymnastics",
+  "idea": "The word gymnastics comes from Greek gymnos meaning naked",
+  "he": [
+   "מאיפה באה המלה?",
+   "המלה ״ג׳ימנסטיקה״ באה מיונית עתיקה, מהמלה ״גימנוס״, שפרושה ערם. ביון העתיקה, הספורטאים התאמנו בלי בגדים!"
+  ],
+  "hn": [
+   "מֵאֵיפֹה בָּאָה הַמִּלָּה?",
+   "הַמִּלָּה ״גִּ׳ימְנַסְטִיקָה״ בָּאָה מִיְּוָנִית עַתִּיקָה, מֵהַמִּלָּה ״גִּימְנוֹס״, שֶׁפֵּרוּשָׁהּ עָרֹם. בְּיָוָן הָעַתִּיקָה, הַסְּפּוֹרְטָאִים הִתְאַמְּנוּ בְּלִי בְּגָדִים!"
+  ],
+  "pt": [
+   "De onde vem a palavra?",
+   "A palavra «ginástica» vem do grego antigo «gymnos», que quer dizer nu. Na Grécia antiga, os atletas treinavam sem roupa!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-12",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "gymnastics",
+  "idea": "George Nissen invented the trampoline after watching circus safety nets",
+  "he": [
+   "מי המציא את הטרמפולינה?",
+   "כשהיה נער, האמריקאי ג׳ורג׳ ניסן ראה לולינים בקרקס קופצים על רשת הבטחון. כמה שנים אחר כך הוא בנה את הטרמפולינה הראשונה. היום זה ענף אולימפי!"
+  ],
+  "hn": [
+   "מִי הִמְצִיא אֶת הַטְּרַמְפּוֹלִינָה?",
+   "כְּשֶׁהָיָה נַעַר, הָאֲמֶרִיקָאִי ג׳וֹרְג׳ נִיסֶן רָאָה לוּלְיָנִים בַּקִּרְקָס קוֹפְצִים עַל רֶשֶׁת הַבִּטָּחוֹן. כַּמָּה שָׁנִים אַחַר כָּךְ הוּא בָּנָה אֶת הַטְּרַמְפּוֹלִינָה הָרִאשׁוֹנָה. הַיּוֹם זֶה עֲנַף אוֹלִימְפִּי!"
+  ],
+  "pt": [
+   "Quem inventou o trampolim?",
+   "Quando era rapaz, o americano George Nissen viu acrobatas do circo a saltar na rede de segurança. Uns anos depois, construiu o primeiro trampolim. Hoje é um desporto olímpico!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-13",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "gymnastics",
+  "idea": "Fluid in the inner ear causes dizziness after spinning",
+  "he": [
+   "למה מסתחררים?",
+   "בתוך האזן יש צנורות קטנטנים עם נוזל, שעוזרים לנו לשמר על שווי משקל. כשמסתובבים ועוצרים, הנוזל ממשיך לזוז, ונדמה שהעולם מסתובב. מתעמלות מתאמנות שנים כדי להתרגל לזה."
+  ],
+  "hn": [
+   "לָמָּה מִסְתַּחְרְרִים?",
+   "בְּתוֹךְ הָאֹזֶן יֵשׁ צִנּוֹרוֹת קְטַנְטַנִּים עִם נוֹזֵל, שֶׁעוֹזְרִים לָנוּ לִשְׁמֹר עַל שִׁוּוּי מִשְׁקָל. כְּשֶׁמִּסְתּוֹבְבִים וְעוֹצְרִים, הַנּוֹזֵל מַמְשִׁיךְ לָזוּז, וְנִדְמֶה שֶׁהָעוֹלָם מִסְתּוֹבֵב. מִתְעַמְּלוֹת מִתְאַמְּנוֹת שָׁנִים כְּדֵי לְהִתְרַגֵּל לָזֶה."
+  ],
+  "pt": [
+   "Porque é que ficamos tontos?",
+   "Dentro do ouvido há tubinhos com líquido que nos ajudam a manter o equilíbrio. Quando paramos de rodar, o líquido continua a mexer-se e parece que o mundo gira. As ginastas treinam anos para se habituarem."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-14",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "gymnastics",
+  "idea": "The rhythmic gymnastics ribbon is 6 metres long",
+  "he": [
+   "סרט של ששה מטר",
+   "בהתעמלות אמנותית, הסרט שהמתעמלות מסובבות ארך 6 מטר. זה כמו שלושה מבגרים שוכבים בשורה, ואסור שהסרט יפל או יסתבך!"
+  ],
+  "hn": [
+   "סֶרֶט שֶׁל שִׁשָּׁה מֶטֶר",
+   "בְּהִתְעַמְּלוּת אָמָּנוּתִית, הַסֶּרֶט שֶׁהַמִּתְעַמְּלוֹת מְסוֹבְבוֹת אָרֹךְ 6 מֶטֶר. זֶה כְּמוֹ שְׁלוֹשָׁה מְבֻגָּרִים שׁוֹכְבִים בְּשׁוּרָה, וְאָסוּר שֶׁהַסֶּרֶט יִפֹּל אוֹ יִסְתַּבֵּךְ!"
+  ],
+  "pt": [
+   "Uma fita de seis metros",
+   "Na ginástica rítmica, a fita que as ginastas fazem rodar tem 6 metros. É como três adultos deitados em fila, e não pode cair nem fazer nós!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-15",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "animals",
+  "idea": "An octopus has three hearts and blue blood",
+  "he": [
+   "שלושה לבבות ודם כחל",
+   "לתמנון יש שלושה לבבות, והדם שלו כחל! ויש לו עוד כשרון: הוא יכול לשנות צבע בתוך שניה."
+  ],
+  "hn": [
+   "שְׁלוֹשָׁה לְבָבוֹת וְדָם כָּחֹל",
+   "לַתְּמָנוּן יֵשׁ שְׁלוֹשָׁה לְבָבוֹת, וְהַדָּם שֶׁלּוֹ כָּחֹל! וְיֵשׁ לוֹ עוֹד כִּשָּׁרוֹן: הוּא יָכוֹל לְשַׁנּוֹת צֶבַע בְּתוֹךְ שְׁנִיָּה."
+  ],
+  "pt": [
+   "Três corações e sangue azul",
+   "O polvo tem três corações e sangue azul! E sabe mais um truque: muda de cor num segundo."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-16",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "animals",
+  "idea": "Sea otters hold hands while sleeping so they don't drift apart",
+  "he": [
+   "יד ביד בזמן השנה",
+   "לוטרות ים ישנות על הגב, צפות על המים. לפעמים הן מחזיקות ידים, כדי שהגלים לא ירחיקו אותן זו מזו."
+  ],
+  "hn": [
+   "יָד בְּיָד בִּזְמַן הַשֵּׁנָה",
+   "לוּטְרוֹת יָם יְשֵׁנוֹת עַל הַגַּב, צָפוֹת עַל הַמַּיִם. לִפְעָמִים הֵן מַחֲזִיקוֹת יָדַיִם, כְּדֵי שֶׁהַגַּלִּים לֹא יַרְחִיקוּ אוֹתָן זוֹ מִזּוֹ."
+  ],
+  "pt": [
+   "De mãos dadas a dormir",
+   "As lontras-marinhas dormem de barriga para cima, a boiar na água. Às vezes dão as mãos, para as ondas não as separarem."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-17",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "animals",
+  "idea": "Flamingos are born grey and turn pink from their food; thousands live in the Tagus estuary",
+  "he": [
+   "למה הפלמינגו ורד?",
+   "פלמינגו נולד אפר! הוא נעשה ורד בגלל מה שהוא אוכל: סרטנים זעירים ואצות מלאות צבע. אלפי פלמינגו חיים בשפך נהר טז׳ו, ליד ליסבון."
+  ],
+  "hn": [
+   "לָמָּה הַפְלָמִינְגוֹ וָרֹד?",
+   "פְלָמִינְגוֹ נוֹלָד אָפֹר! הוּא נַעֲשֶׂה וָרֹד בִּגְלַל מָה שֶׁהוּא אוֹכֵל: סַרְטָנִים זְעִירִים וְאַצּוֹת מְלֵאוֹת צֶבַע. אַלְפֵי פְלָמִינְגוֹ חַיִּים בִּשְׁפַךְ נְהַר טֶז׳וּ, לְיַד לִיסַבּוֹן."
+  ],
+  "pt": [
+   "Porque é que o flamingo é cor-de-rosa?",
+   "O flamingo nasce cinzento! Fica cor-de-rosa por causa do que come: camarões minúsculos e algas cheias de cor. Há milhares deles no estuário do Tejo, perto de Lisboa."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-18",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "animals",
+  "idea": "Butterflies taste with their feet",
+  "he": [
+   "טועמים עם הרגלים",
+   "פרפרים טועמים עם הרגלים! כשפרפר נוחת על פרח, הוא מיד יודע אם כדאי לו להשאר שם."
+  ],
+  "hn": [
+   "טוֹעֲמִים עִם הָרַגְלַיִם",
+   "פַּרְפָּרִים טוֹעֲמִים עִם הָרַגְלַיִם! כְּשֶׁפַּרְפָּר נוֹחֵת עַל פֶּרַח, הוּא מִיָּד יוֹדֵעַ אִם כְּדַאי לוֹ לְהִשָּׁאֵר שָׁם."
+  ],
+  "pt": [
+   "Provar com os pés",
+   "As borboletas sentem o sabor com os pés! Quando pousam numa flor, sabem logo se vale a pena ficar ali."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-19",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "animals",
+  "idea": "Elephants cannot jump but sense vibrations through their feet",
+  "he": [
+   "החיה שלא יכולה לקפץ",
+   "פיל בוגר שוקל כמו כמה מכוניות, והוא לא יכול לקפץ. אבל הוא מרגיש רעידות דרך כפות הרגלים, וכך ״שומע״ פילים אחרים ממרחק!"
+  ],
+  "hn": [
+   "הַחַיָּה שֶׁלֹּא יְכוֹלָה לִקְפֹּץ",
+   "פִּיל בּוֹגֵר שׁוֹקֵל כְּמוֹ כַּמָּה מְכוֹנִיּוֹת, וְהוּא לֹא יָכוֹל לִקְפֹּץ. אֲבָל הוּא מַרְגִּישׁ רְעִידוֹת דֶּרֶךְ כַּפּוֹת הָרַגְלַיִם, וְכָךְ ״שׁוֹמֵעַ״ פִּילִים אֲחֵרִים מִמֶּרְחָק!"
+  ],
+  "pt": [
+   "O animal que não salta",
+   "Um elefante adulto pesa tanto como vários carros e não consegue saltar. Mas sente vibrações pelas patas, e assim «ouve» outros elefantes ao longe!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-20",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "animals",
+  "idea": "Cats twist in the air to land on their feet (righting reflex)",
+  "he": [
+   "החתול המתעמל",
+   "כשחתול נופל, הוא מסובב את הגוף באויר ונוחת על הרגלים, כמו מתעמל. הוא לומד את זה כבר כשהוא גור קטן."
+  ],
+  "hn": [
+   "הֶחָתוּל הַמִּתְעַמֵּל",
+   "כְּשֶׁחָתוּל נוֹפֵל, הוּא מְסוֹבֵב אֶת הַגּוּף בָּאֲוִיר וְנוֹחֵת עַל הָרַגְלַיִם, כְּמוֹ מִתְעַמֵּל. הוּא לוֹמֵד אֶת זֶה כְּבָר כְּשֶׁהוּא גּוּר קָטָן."
+  ],
+  "pt": [
+   "O gato ginasta",
+   "Quando um gato cai, roda o corpo no ar e aterra de pé, como um ginasta. Aprende a fazer isto ainda bebé."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-21",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "animals",
+  "idea": "Koalas sleep up to 20 hours a day",
+  "he": [
+   "אלוף השנה",
+   "קואלה ישן עד 20 שעות ביום! העלים שהוא אוכל נותנים מעט מאוד אנרגיה, אז הוא חוסך כח."
+  ],
+  "hn": [
+   "אַלּוּף הַשֵּׁנָה",
+   "קוֹאָלָה יָשֵׁן עַד 20 שָׁעוֹת בְּיוֹם! הֶעָלִים שֶׁהוּא אוֹכֵל נוֹתְנִים מְעַט מְאוֹד אֵנֶרְגְּיָה, אָז הוּא חוֹסֵךְ כֹּחַ."
+  ],
+  "pt": [
+   "O campeão do sono",
+   "O coala dorme até 20 horas por dia! As folhas que come dão muito pouca energia, por isso ele poupa forças."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-22",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "space",
+  "idea": "A day on Venus is longer than its year",
+  "he": [
+   "יום ארך משנה",
+   "בכוכב הלכת נגה, יום אחד ארך יותר משנה שלמה! הוא מסתובב סביב עצמו כל כך לאט, שהוא מספיק להקיף את השמש קדם."
+  ],
+  "hn": [
+   "יוֹם אָרֹךְ מִשָּׁנָה",
+   "בְּכוֹכַב הַלֶּכֶת נֹגַהּ, יוֹם אֶחָד אָרֹךְ יוֹתֵר מִשָּׁנָה שְׁלֵמָה! הוּא מִסְתּוֹבֵב סְבִיב עַצְמוֹ כָּל כָּךְ לְאַט, שֶׁהוּא מַסְפִּיק לְהַקִּיף אֶת הַשֶּׁמֶשׁ קֹדֶם."
+  ],
+  "pt": [
+   "Um dia mais comprido que um ano",
+   "Em Vénus, um dia dura mais do que um ano inteiro! O planeta roda sobre si mesmo tão devagar que dá a volta ao Sol primeiro."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-23",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "space",
+  "idea": "Footprints on the Moon can last millions of years",
+  "he": [
+   "טביעות רגל שלא נעלמות",
+   "על הירח אין רוח ואין גשם. לכן טביעות הרגלים של האסטרונאוטים יכולות להשאר שם מיליוני שנים."
+  ],
+  "hn": [
+   "טְבִיעוֹת רֶגֶל שֶׁלֹּא נֶעֱלָמוֹת",
+   "עַל הַיָּרֵחַ אֵין רוּחַ וְאֵין גֶּשֶׁם. לָכֵן טְבִיעוֹת הָרַגְלַיִם שֶׁל הָאַסְטְרוֹנָאוּטִים יְכוֹלוֹת לְהִשָּׁאֵר שָׁם מִילְיוֹנֵי שָׁנִים."
+  ],
+  "pt": [
+   "Pegadas que nunca desaparecem",
+   "Na Lua não há vento nem chuva. Por isso, as pegadas dos astronautas podem ficar lá milhões de anos."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-24",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "space",
+  "idea": "More than a million Earths would fit inside the Sun",
+  "he": [
+   "כמה כדורי ארץ נכנסים בשמש?",
+   "השמש כל כך גדולה, שאפשר היה להכניס לתוכה יותר ממיליון כדורי ארץ!"
+  ],
+  "hn": [
+   "כַּמָּה כַּדּוּרֵי אָרֶץ נִכְנָסִים בַּשֶּׁמֶשׁ?",
+   "הַשֶּׁמֶשׁ כָּל כָּךְ גְּדוֹלָה, שֶׁאֶפְשָׁר הָיָה לְהַכְנִיס לְתוֹכָהּ יוֹתֵר מִמִּילְיוֹן כַּדּוּרֵי אָרֶץ!"
+  ],
+  "pt": [
+   "Quantas Terras cabem no Sol?",
+   "O Sol é tão grande que caberiam lá dentro mais de um milhão de planetas Terra!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-25",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "space",
+  "idea": "Astronauts grow a few centimetres taller in space",
+  "he": [
+   "מתארכים בחלל",
+   "בחלל כמעט אין כח משיכה שלוחץ על הגב, אז האסטרונאוטים גבוהים בכמה סנטימטרים. כשהם חוזרים לכדור הארץ, הם מתקצרים בחזרה."
+  ],
+  "hn": [
+   "מִתְאָרְכִים בֶּחָלָל",
+   "בֶּחָלָל כִּמְעַט אֵין כֹּחַ מְשִׁיכָה שֶׁלּוֹחֵץ עַל הַגַּב, אָז הָאַסְטְרוֹנָאוּטִים גְּבוֹהִים בְּכַמָּה סַנְטִימֶטְרִים. כְּשֶׁהֵם חוֹזְרִים לְכַדּוּר הָאָרֶץ, הֵם מִתְקַצְּרִים בַּחֲזָרָה."
+  ],
+  "pt": [
+   "Mais altos no espaço",
+   "No espaço quase não há gravidade a apertar as costas, por isso os astronautas ficam uns centímetros mais altos. Quando voltam à Terra, encolhem outra vez."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-26",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "space",
+  "idea": "Saturn would float in water because it is less dense",
+  "he": [
+   "כוכב שצף",
+   "שבתאי עשוי בעקר מגזים קלים. אם היתה אמבטיה ענקית מספיק, הוא היה צף בה!"
+  ],
+  "hn": [
+   "כּוֹכָב שֶׁצָּף",
+   "שַׁבְּתַאי עָשׂוּי בְּעִקָּר מִגָּזִים קַלִּים. אִם הָיְתָה אַמְבַּטְיָה עֲנָקִית מַסְפִּיק, הוּא הָיָה צָף בָּהּ!"
+  ],
+  "pt": [
+   "O planeta que flutua",
+   "Saturno é feito sobretudo de gases leves. Se houvesse uma banheira gigante que chegasse, ele flutuaria lá dentro!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-27",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "space",
+  "idea": "Sunlight takes about 8 minutes to reach Earth",
+  "he": [
+   "אור שיצא לפני 8 דקות",
+   "האור של השמש צריך בערך 8 דקות כדי להגיע אלינו. כשהשמש מחממת לכם את הפנים, האור הזה יצא ממנה לפני 8 דקות!"
+  ],
+  "hn": [
+   "אוֹר שֶׁיָּצָא לִפְנֵי 8 דַּקּוֹת",
+   "הָאוֹר שֶׁל הַשֶּׁמֶשׁ צָרִיךְ בְּעֶרֶךְ 8 דַּקּוֹת כְּדֵי לְהַגִּיעַ אֵלֵינוּ. כְּשֶׁהַשֶּׁמֶשׁ מְחַמֶּמֶת לָכֶם אֶת הַפָּנִים, הָאוֹר הַזֶּה יָצָא מִמֶּנָּה לִפְנֵי 8 דַּקּוֹת!"
+  ],
+  "pt": [
+   "Luz que saiu há 8 minutos",
+   "A luz do Sol demora cerca de 8 minutos a chegar até nós. Quando sentes o sol na cara, essa luz saiu de lá há 8 minutos!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-28",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "space",
+  "idea": "Mars is red because of rust and has the biggest volcano in the Solar System",
+  "he": [
+   "כוכב חלוד",
+   "מאדים אדם כי האדמה שלו מלאה בחלדה, כמו של מסמר ישן. ויש בו את הר הגעש הגדול ביותר בכל מערכת השמש."
+  ],
+  "hn": [
+   "כּוֹכָב חָלוּד",
+   "מַאְדִּים אָדֹם כִּי הָאֲדָמָה שֶׁלּוֹ מְלֵאָה בַּחֲלֻדָּה, כְּמוֹ שֶׁל מַסְמֵר יָשָׁן. וְיֵשׁ בּוֹ אֶת הַר הַגַּעַשׁ הַגָּדוֹל בְּיוֹתֵר בְּכָל מַעֲרֶכֶת הַשֶּׁמֶשׁ."
+  ],
+  "pt": [
+   "O planeta enferrujado",
+   "Marte é vermelho porque o solo está cheio de ferrugem, como um prego velho. E tem o maior vulcão de todo o Sistema Solar."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-29",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "body",
+  "idea": "You cannot tickle yourself because your brain predicts it",
+  "he": [
+   "למה אי אפשר לדגדג את עצמנו?",
+   "המח יודע מראש מה היד שלכם עומדת לעשות, ולכן הוא לא מפתע. דגדוג עובד רק כשהוא מפתיע!"
+  ],
+  "hn": [
+   "לָמָּה אִי אֶפְשָׁר לְדַגְדֵּג אֶת עַצְמֵנוּ?",
+   "הַמֹּחַ יוֹדֵעַ מֵרֹאשׁ מָה הַיָּד שֶׁלָּכֶם עוֹמֶדֶת לַעֲשׂוֹת, וְלָכֵן הוּא לֹא מֻפְתָּע. דִּגְדּוּג עוֹבֵד רַק כְּשֶׁהוּא מַפְתִּיעַ!"
+  ],
+  "pt": [
+   "Porque não conseguimos fazer cócegas a nós próprios?",
+   "O teu cérebro sabe antes o que a tua mão vai fazer, por isso não fica surpreendido. As cócegas só funcionam quando são uma surpresa!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-30",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "body",
+  "idea": "Babies have about 300 bones, adults 206",
+  "he": [
+   "לתינוקות יש יותר עצמות",
+   "תינוק נולד עם בערך 300 עצמות, ולמבגר יש רק 206. לאן הן נעלמו? כשגדלים, חלק מהעצמות מתחברות זו לזו."
+  ],
+  "hn": [
+   "לְתִינוֹקוֹת יֵשׁ יוֹתֵר עֲצָמוֹת",
+   "תִּינוֹק נוֹלָד עִם בְּעֶרֶךְ 300 עֲצָמוֹת, וְלִמְבֻגָּר יֵשׁ רַק 206. לְאָן הֵן נֶעֶלְמוּ? כְּשֶׁגְּדֵלִים, חֵלֶק מֵהָעֲצָמוֹת מִתְחַבְּרוֹת זוֹ לָזוֹ."
+  ],
+  "pt": [
+   "Os bebés têm mais ossos",
+   "Um bebé nasce com cerca de 300 ossos, e um adulto tem só 206. Para onde foram? Ao crescer, alguns ossos juntam-se uns aos outros."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-31",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "body",
+  "idea": "Your heart beats over 100,000 times a day",
+  "he": [
+   "הלב שלא נח אף פעם",
+   "הלב שלכם פועם יותר ממאה אלף פעמים ביום, גם כשאתם ישנים. שימו יד על החזה ותרגישו אותו עובד!"
+  ],
+  "hn": [
+   "הַלֵּב שֶׁלֹּא נָח אַף פַּעַם",
+   "הַלֵּב שֶׁלָּכֶם פּוֹעֵם יוֹתֵר מִמֵּאָה אֶלֶף פְּעָמִים בְּיוֹם, גַּם כְּשֶׁאַתֶּם יְשֵׁנִים. שִׂימוּ יָד עַל הֶחָזֶה וְתַרְגִּישׁוּ אוֹתוֹ עוֹבֵד!"
+  ],
+  "pt": [
+   "O coração que nunca descansa",
+   "O teu coração bate mais de cem mil vezes por dia, mesmo quando estás a dormir. Põe a mão no peito e sente-o a trabalhar!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-32",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "body",
+  "idea": "The stomach protects itself from its own acid with mucus and renews its lining",
+  "he": [
+   "הקבה שלא מעכלת את עצמה",
+   "בקבה יש חמצה כל כך חזקה, שהיא מפרקת את האכל. כדי להגן על עצמה, הקבה מתכסה בריר ומחדשת את הדפן שלה כל כמה ימים."
+  ],
+  "hn": [
+   "הַקֵּבָה שֶׁלֹּא מְעַכֶּלֶת אֶת עַצְמָהּ",
+   "בַּקֵּבָה יֵשׁ חֻמְצָה כָּל כָּךְ חֲזָקָה, שֶׁהִיא מְפָרֶקֶת אֶת הָאֹכֶל. כְּדֵי לְהָגֵן עַל עַצְמָהּ, הַקֵּבָה מִתְכַּסָּה בְּרִיר וּמְחַדֶּשֶׁת אֶת הַדֹּפֶן שֶׁלָּהּ כָּל כַּמָּה יָמִים."
+  ],
+  "pt": [
+   "O estômago que não se come a si próprio",
+   "O estômago tem um ácido tão forte que desfaz a comida. Para se proteger, cobre-se de muco e renova a sua parede de poucos em poucos dias."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-33",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "body",
+  "idea": "Fingerprints are unique, even for identical twins",
+  "he": [
+   "אצבעות שאין לאף אחד אחר",
+   "לאף אחד בעולם אין טביעות אצבעות כמו שלכם, אפלו לא לתאומים זהים. הן נוצרו עוד לפני שנולדתם."
+  ],
+  "hn": [
+   "אֶצְבָּעוֹת שֶׁאֵין לְאַף אֶחָד אַחֵר",
+   "לְאַף אֶחָד בָּעוֹלָם אֵין טְבִיעוֹת אֶצְבָּעוֹת כְּמוֹ שֶׁלָּכֶם, אֲפִלּוּ לֹא לִתְאוֹמִים זֵהִים. הֵן נוֹצְרוּ עוֹד לִפְנֵי שֶׁנּוֹלַדְתֶּם."
+  ],
+  "pt": [
+   "Dedos únicos",
+   "Ninguém no mundo tem impressões digitais iguais às tuas, nem mesmo os gémeos verdadeiros. Formaram-se ainda antes de nasceres."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-34",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "body",
+  "idea": "You are about 1 cm taller in the morning",
+  "he": [
+   "גבוהים יותר בבקר",
+   "בבקר אתם גבוהים בערך סנטימטר יותר מאשר בערב. במשך היום, הכריות הרכות שבין החליות בגב נלחצות קצת."
+  ],
+  "hn": [
+   "גְּבוֹהִים יוֹתֵר בַּבֹּקֶר",
+   "בַּבֹּקֶר אַתֶּם גְּבוֹהִים בְּעֶרֶךְ סַנְטִימֶטֶר יוֹתֵר מֵאֲשֶׁר בָּעֶרֶב. בְּמֶשֶׁךְ הַיּוֹם, הַכָּרִיּוֹת הָרַכּוֹת שֶׁבֵּין הַחֻלְיוֹת בַּגַּב נִלְחָצוֹת קְצָת."
+  ],
+  "pt": [
+   "Mais altos de manhã",
+   "De manhã és cerca de um centímetro mais alto do que à noite. Durante o dia, as almofadinhas entre os ossos das costas ficam um bocadinho apertadas."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-35",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "dinos",
+  "idea": "Birds are living dinosaurs; chickens are relatives of T. rex",
+  "he": [
+   "התרנגלת קרובת משפחה של טי־רקס",
+   "הצפרים הן בעצם דינוזאורים ששרדו עד היום. כלומר, לתרנגלת ולטירנוזאורוס רקס יש אבות קדמונים משתפים!"
+  ],
+  "hn": [
+   "הַתַּרְנְגֹלֶת קְרוֹבַת מִשְׁפָּחָה שֶׁל טִי־רֶקְס",
+   "הַצִּפֳּרִים הֵן בְּעֶצֶם דִּינוֹזָאוּרִים שֶׁשָּׂרְדוּ עַד הַיּוֹם. כְּלוֹמַר, לַתַּרְנְגֹלֶת וְלַטִּירָנוֹזָאוּרוּס רֶקְס יֵשׁ אָבוֹת קַדְמוֹנִים מְשֻׁתָּפִים!"
+  ],
+  "pt": [
+   "A galinha é prima do T. rex",
+   "As aves são, na verdade, dinossauros que sobreviveram até hoje. Ou seja, a galinha e o Tiranossauro rex têm antepassados em comum!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-36",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "dinos",
+  "idea": "Lourinhã in Portugal has dinosaur fossils and eggs with embryos",
+  "he": [
+   "דינוזאורים ממש קרוב אליכם",
+   "ליד העירה לוריניאן, בערך שעה נסיעה מסינטרה, מצאו הרבה מאבנים של דינוזאורים, ואפלו ביצים עם עברים בפנים. דינוזאור אחד נקרא על שם העירה, ויש שם גם פארק דינוזאורים!"
+  ],
+  "hn": [
+   "דִּינוֹזָאוּרִים מַמָּשׁ קָרוֹב אֲלֵיכֶם",
+   "לְיַד הָעֲיָרָה לוּרִינְיָאן, בְּעֶרֶךְ שָׁעָה נְסִיעָה מִסִּינְטְרָה, מָצְאוּ הַרְבֵּה מְאֻבָּנִים שֶׁל דִּינוֹזָאוּרִים, וַאֲפִלּוּ בֵּיצִים עִם עֻבָּרִים בִּפְנִים. דִּינוֹזָאוּר אֶחָד נִקְרָא עַל שֵׁם הָעֲיָרָה, וְיֵשׁ שָׁם גַּם פַּארְק דִּינוֹזָאוּרִים!"
+  ],
+  "pt": [
+   "Dinossauros aqui ao lado",
+   "Perto da Lourinhã, a cerca de uma hora de Sintra, encontraram-se muitos fósseis de dinossauros, e até ovos com bebés lá dentro. Um dinossauro tem o nome da vila, o Lourinhanossauro, e há lá um parque de dinossauros!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-37",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "dinos",
+  "idea": "T. rex had tiny arms but one of the strongest bites of any land animal",
+  "he": [
+   "ידים קטנות, נשיכה ענקית",
+   "לטי־רקס היו ידים קצרות מאוד בשביל הגדל שלו. אבל הנשיכה שלו היתה מהחזקות ביותר שהיו אי פעם לחיה על היבשה."
+  ],
+  "hn": [
+   "יָדַיִם קְטַנּוֹת, נְשִׁיכָה עֲנָקִית",
+   "לַטִּי־רֶקְס הָיוּ יָדַיִם קְצָרוֹת מְאוֹד בִּשְׁבִיל הַגֹּדֶל שֶׁלּוֹ. אֲבָל הַנְּשִׁיכָה שֶׁלּוֹ הָיְתָה מֵהַחֲזָקוֹת בְּיוֹתֵר שֶׁהָיוּ אֵי פַּעַם לְחַיָּה עַל הַיַּבָּשָׁה."
+  ],
+  "pt": [
+   "Braços pequenos, dentada gigante",
+   "O T. rex tinha braços muito curtos para o tamanho dele. Mas tinha uma das dentadas mais fortes de qualquer animal terrestre de sempre."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-38",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "dinos",
+  "idea": "Many dinosaurs had feathers and scientists found some of their colours",
+  "he": [
+   "דינוזאורים עם נוצות",
+   "להרבה דינוזאורים היו נוצות, כמו לצפרים. מדענים גלו אפלו את הצבע של חלק מהם, בעזרת מיקרוסקופ."
+  ],
+  "hn": [
+   "דִּינוֹזָאוּרִים עִם נוֹצוֹת",
+   "לְהַרְבֵּה דִּינוֹזָאוּרִים הָיוּ נוֹצוֹת, כְּמוֹ לְצִפֳּרִים. מַדְעָנִים גִּלּוּ אֲפִלּוּ אֶת הַצֶּבַע שֶׁל חֵלֶק מֵהֶם, בְּעֶזְרַת מִיקְרוֹסְקוֹפּ."
+  ],
+  "pt": [
+   "Dinossauros com penas",
+   "Muitos dinossauros tinham penas, como as aves. Os cientistas descobriram até a cor de alguns, com a ajuda de um microscópio."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-39",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "dinos",
+  "idea": "Argentinosaurus was about as long as three buses",
+  "he": [
+   "ארך כמו שלושה אוטובוסים",
+   "הארג׳נטינוזאורוס היה אחד הדינוזאורים הגדולים ביותר. הוא היה ארך כמעט כמו שלושה אוטובוסים בשורה, ואכל רק צמחים."
+  ],
+  "hn": [
+   "אָרֹךְ כְּמוֹ שְׁלוֹשָׁה אוֹטוֹבּוּסִים",
+   "הָאַרְגֶ׳נְטִינוֹזָאוּרוּס הָיָה אֶחָד הַדִּינוֹזָאוּרִים הַגְּדוֹלִים בְּיוֹתֵר. הוּא הָיָה אָרֹךְ כִּמְעַט כְּמוֹ שְׁלוֹשָׁה אוֹטוֹבּוּסִים בְּשׁוּרָה, וְאָכַל רַק צְמָחִים."
+  ],
+  "pt": [
+   "Tão comprido como três autocarros",
+   "O Argentinossauro foi um dos maiores dinossauros de sempre. Era quase tão comprido como três autocarros em fila, e só comia plantas."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-40",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "dinos",
+  "idea": "T. rex lived closer in time to us than to Stegosaurus",
+  "he": [
+   "מי קרוב יותר?",
+   "הסטגוזאורוס חי הרבה מיליוני שנים לפני הטי־רקס. הפער כל כך גדול, שהטי־רקס חי קרוב יותר לזמן שלנו מאשר לזמן של הסטגוזאורוס!"
+  ],
+  "hn": [
+   "מִי קָרוֹב יוֹתֵר?",
+   "הַסְּטֶגוֹזָאוּרוּס חַי הַרְבֵּה מִילְיוֹנֵי שָׁנִים לִפְנֵי הַטִּי־רֶקְס. הַפַּעַר כָּל כָּךְ גָּדוֹל, שֶׁהַטִּי־רֶקְס חַי קָרוֹב יוֹתֵר לַזְּמַן שֶׁלָּנוּ מֵאֲשֶׁר לַזְּמַן שֶׁל הַסְּטֶגוֹזָאוּרוּס!"
+  ],
+  "pt": [
+   "Quem está mais perto?",
+   "O Estegossauro viveu muitos milhões de anos antes do T. rex. A diferença é tão grande que o T. rex viveu mais perto do nosso tempo do que do tempo do Estegossauro!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-41",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "home",
+  "idea": "Nazaré in Portugal has some of the biggest waves ever surfed, over 26 m",
+  "he": [
+   "הגלים הגבוהים בעולם",
+   "בנזרה, בחוף פורטוגל, גולשים רכבו על כמה מהגלים הגבוהים ביותר אי פעם: יותר מעשרים וששה מטר, כמו בנין של שמונה קומות!"
+  ],
+  "hn": [
+   "הַגַּלִּים הַגְּבוֹהִים בָּעוֹלָם",
+   "בְּנָזָרֶה, בְּחוֹף פּוֹרְטוּגָל, גּוֹלְשִׁים רָכְבוּ עַל כַּמָּה מֵהַגַּלִּים הַגְּבוֹהִים בְּיוֹתֵר אֵי פַּעַם: יוֹתֵר מֵעֶשְׂרִים וְשִׁשָּׁה מֶטֶר, כְּמוֹ בִּנְיָן שֶׁל שְׁמוֹנֶה קוֹמוֹת!"
+  ],
+  "pt": [
+   "As ondas mais altas do mundo",
+   "Na Nazaré, aqui em Portugal, já se surfaram algumas das maiores ondas de sempre: mais de 26 metros, como um prédio de 8 andares!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-42",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "earth",
+  "idea": "Antarctica is the largest desert in the world",
+  "he": [
+   "מדבר של קרח",
+   "אנטארקטיקה היא המדבר הגדול בעולם! מדבר הוא מקום שכמעט לא יורד בו גשם או שלג, גם כשקר בו מאוד."
+  ],
+  "hn": [
+   "מִדְבָּר שֶׁל קֶרַח",
+   "אַנְטַארְקְטִיקָה הִיא הַמִּדְבָּר הַגָּדוֹל בָּעוֹלָם! מִדְבָּר הוּא מָקוֹם שֶׁכִּמְעַט לֹא יוֹרֵד בּוֹ גֶּשֶׁם אוֹ שֶׁלֶג, גַּם כְּשֶׁקַּר בּוֹ מְאוֹד."
+  ],
+  "pt": [
+   "Um deserto de gelo",
+   "A Antártida é o maior deserto do mundo! Um deserto é um sítio onde quase não chove nem neva, mesmo que seja muito frio."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-43",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "earth",
+  "idea": "Lightning is about five times hotter than the surface of the Sun",
+  "he": [
+   "חם יותר מהשמש",
+   "ברק חם פי חמשה מפני השמש! החם גורם לאויר להתרחב בבת אחת, וזה הרעם שאנחנו שומעים."
+  ],
+  "hn": [
+   "חַם יוֹתֵר מֵהַשֶּׁמֶשׁ",
+   "בָּרָק חַם פִּי חֲמִשָּׁה מִפְּנֵי הַשֶּׁמֶשׁ! הַחֹם גּוֹרֵם לָאֲוִיר לְהִתְרַחֵב בְּבַת אַחַת, וְזֶה הָרַעַם שֶׁאֲנַחְנוּ שׁוֹמְעִים."
+  ],
+  "pt": [
+   "Mais quente que o Sol",
+   "Um relâmpago é cinco vezes mais quente do que a superfície do Sol! Esse calor faz o ar expandir-se de repente, e é isso o trovão que ouvimos."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-44",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "earth",
+  "idea": "Mauna Kea is taller than Everest measured from its base on the sea floor",
+  "he": [
+   "ההר הגבוה באמת",
+   "כלם חושבים שהאורסט הוא ההר הגבוה ביותר. אבל אם מודדים מקרקעית הים, הר מאונה קאה בהואי גבוה יותר! רב ההר מתחת למים."
+  ],
+  "hn": [
+   "הָהָר הַגָּבוֹהַּ בֶּאֱמֶת",
+   "כֻּלָּם חוֹשְׁבִים שֶׁהָאֶוֶרֶסְט הוּא הָהָר הַגָּבוֹהַּ בְּיוֹתֵר. אֲבָל אִם מוֹדְדִים מִקַּרְקָעִית הַיָּם, הַר מָאוּנָה קֵאָה בְּהַוַּאי גָּבוֹהַּ יוֹתֵר! רֹב הָהָר מִתַּחַת לַמַּיִם."
+  ],
+  "pt": [
+   "A montanha mais alta a sério",
+   "Todos pensam que o Evereste é a montanha mais alta. Mas, se medirmos desde o fundo do mar, o Mauna Kea, no Havai, é mais alto! A maior parte dele está debaixo de água."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-45",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "home",
+  "idea": "The Dead Sea is the lowest place on land and so salty you float",
+  "he": [
+   "המקום הנמוך בעולם",
+   "ים המלח, בין ישראל לירדן, הוא המקום הנמוך ביותר על היבשה: יותר מארבע מאות מטר מתחת לפני הים. המים כל כך מלוחים, שקשה מאוד לשקע. הגוף פשוט צף!"
+  ],
+  "hn": [
+   "הַמָּקוֹם הַנָּמוּךְ בָּעוֹלָם",
+   "יַם הַמֶּלַח, בֵּין יִשְׂרָאֵל לְיַרְדֵּן, הוּא הַמָּקוֹם הַנָּמוּךְ בְּיוֹתֵר עַל הַיַּבָּשָׁה: יוֹתֵר מֵאַרְבַּע מֵאוֹת מֶטֶר מִתַּחַת לִפְנֵי הַיָּם. הַמַּיִם כָּל כָּךְ מְלוּחִים, שֶׁקָּשֶׁה מְאוֹד לִשְׁקֹעַ. הַגּוּף פָּשׁוּט צָף!"
+  ],
+  "pt": [
+   "O sítio mais baixo do mundo",
+   "O Mar Morto, entre Israel e a Jordânia, é o lugar mais baixo em terra firme: mais de 400 metros abaixo do nível do mar. A água é tão salgada que é muito difícil ir ao fundo. O corpo flutua sozinho!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-46",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "home",
+  "idea": "Quinta da Regaleira in Sintra has a 27 m initiation well with a spiral staircase",
+  "he": [
+   "באר בלי מים בסינטרה",
+   "בקינטה דה רגלירה בסינטרה יש באר עמקה עם מדרגות בספירלה, עשרים ושבעה מטר למטה. היא לא נבנתה בשביל מים, אלא בשביל טקסים סודיים. בתחתית יש מנהרות נסתרות!"
+  ],
+  "hn": [
+   "בְּאֵר בְּלִי מַיִם בְּסִינְטְרָה",
+   "בְּקִינְטָה דָה רֶגָלֵירָה בְּסִינְטְרָה יֵשׁ בְּאֵר עֲמֻקָּה עִם מַדְרֵגוֹת בִּסְפִּירָלָה, עֶשְׂרִים וְשִׁבְעָה מֶטֶר לְמַטָּה. הִיא לֹא נִבְנְתָה בִּשְׁבִיל מַיִם, אֶלָּא בִּשְׁבִיל טְקָסִים סוֹדִיִּים. בַּתַּחְתִּית יֵשׁ מִנְהָרוֹת נִסְתָּרוֹת!"
+  ],
+  "pt": [
+   "Um poço sem água em Sintra",
+   "Na Quinta da Regaleira, em Sintra, há um poço fundo com uma escada em espiral de 27 metros. Não foi feito para tirar água, mas para cerimónias secretas. Lá em baixo há túneis escondidos!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-47",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "food",
+  "idea": "Bananas, tomatoes and grapes are berries; strawberries are not",
+  "he": [
+   "מה משתף לבננה ולעגבניה?",
+   "לפי מדעני הצמחים, בננה, עגבניה וענב הם אותו סוג של פרי, שנקרא ענבה. והתות? הוא בכלל לא מהסוג הזה!"
+  ],
+  "hn": [
+   "מָה מְשֻׁתָּף לַבָּנָנָה וְלָעַגְבָנִיָּה?",
+   "לְפִי מַדְעָנֵי הַצְּמָחִים, בָּנָנָה, עַגְבָנִיָּה וַעֲנָב הֵם אוֹתוֹ סוּג שֶׁל פְּרִי, שֶׁנִּקְרָא עִנָּבָה. וְהַתּוּת? הוּא בִּכְלָל לֹא מֵהַסּוּג הַזֶּה!"
+  ],
+  "pt": [
+   "O que têm em comum a banana e o tomate?",
+   "Para os cientistas das plantas, a banana, o tomate e a uva são o mesmo tipo de fruto: uma baga. E o morango? Esse não é baga nenhuma!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-48",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "inventions",
+  "idea": "The Eiffel Tower grows about 15 cm taller in summer heat",
+  "he": [
+   "מגדל שגדל בקיץ",
+   "מגדל איפל בפריז עשוי מברזל, וברזל מתרחב בחם. בימים חמים בקיץ, המגדל גבוה בערך חמשה עשר סנטימטרים יותר!"
+  ],
+  "hn": [
+   "מִגְדָּל שֶׁגָּדֵל בַּקַּיִץ",
+   "מִגְדַּל אַיְפֶל בְּפָּרִיז עָשׂוּי מִבַּרְזֶל, וּבַרְזֶל מִתְרַחֵב בַּחֹם. בְּיָמִים חַמִּים בַּקַּיִץ, הַמִּגְדָּל גָּבוֹהַּ בְּעֶרֶךְ חֲמִשָּׁה עָשָׂר סַנְטִימֶטְרִים יוֹתֵר!"
+  ],
+  "pt": [
+   "A torre que cresce no verão",
+   "A Torre Eiffel, em Paris, é feita de ferro, e o ferro estica com o calor. Nos dias quentes de verão, a torre fica cerca de 15 centímetros mais alta!"
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-49",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "food",
+  "idea": "Honey found in ancient Egyptian tombs still looked edible",
+  "he": [
+   "אכל שלא מתקלקל",
+   "ארכאולוגים מצאו דבש בן אלפי שנים בקברי מצרים העתיקה, והוא נראה כמעט כמו חדש. בדבש יש הרבה סכר ומעט מים, וחידקים לא מצליחים לחיות בו."
+  ],
+  "hn": [
+   "אֹכֶל שֶׁלֹּא מִתְקַלְקֵל",
+   "אַרְכֵאוֹלוֹגִים מָצְאוּ דְּבַשׁ בֶּן אַלְפֵי שָׁנִים בְּקִבְרֵי מִצְרַיִם הָעַתִּיקָה, וְהוּא נִרְאָה כִּמְעַט כְּמוֹ חָדָשׁ. בַּדְּבַשׁ יֵשׁ הַרְבֵּה סֻכָּר וּמְעַט מַיִם, וְחַיְדַּקִּים לֹא מַצְלִיחִים לִחְיוֹת בּוֹ."
+  ],
+  "pt": [
+   "A comida que não se estraga",
+   "Os arqueólogos encontraram mel com milhares de anos em túmulos do Antigo Egito, e parecia quase novo. O mel tem muito açúcar e pouca água, e as bactérias não conseguem viver nele."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ },
+ {
+  "id": "seed-50",
+  "at": "2026-12-07",
+  "age": "all",
+  "topic": "ocean",
+  "idea": "More than 80% of the ocean is unexplored",
+  "he": [
+   "עולם שעוד לא ראינו",
+   "יותר משמונים אחוז מהאוקינוסים עוד לא נחקרו מקרוב. בכל שנה מגלים שם חיות חדשות שאף אחד לא ראה קדם."
+  ],
+  "hn": [
+   "עוֹלָם שֶׁעוֹד לֹא רָאִינוּ",
+   "יוֹתֵר מִשְּׁמוֹנִים אָחוּז מֵהָאוֹקְיָנוֹסִים עוֹד לֹא נֶחְקְרוּ מִקָּרוֹב. בְּכָל שָׁנָה מְגַלִּים שָׁם חַיּוֹת חֲדָשׁוֹת שֶׁאַף אֶחָד לֹא רָאָה קֹדֶם."
+  ],
+  "pt": [
+   "Um mundo por descobrir",
+   "Mais de 80% dos oceanos ainda não foram explorados de perto. Todos os anos descobrem-se lá animais novos que ninguém tinha visto."
+  ],
+  "au": {},
+  "img": null,
+  "src": null,
+  "origin": "seed"
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "key": "animals",
+  "he": "חַיּוֹת",
+  "pt": "Animais",
+  "color": "#f08a24"
+ },
+ {
+  "key": "tiny",
+  "he": "חֲרָקִים וִיצוּרִים קְטַנִּים",
+  "pt": "Bichinhos",
+  "color": "#c2410c"
+ },
+ {
+  "key": "ocean",
+  "he": "יָם",
+  "pt": "Mar",
+  "color": "#0e7490"
+ },
+ {
+  "key": "space",
+  "he": "חָלָל",
+  "pt": "Espaço",
+  "color": "#3b3fb6"
+ },
+ {
+  "key": "dinos",
+  "he": "דִּינוֹזָאוּרִים",
+  "pt": "Dinossauros",
+  "color": "#0f8b8d"
+ },
+ {
+  "key": "body",
+  "he": "גּוּף הָאָדָם",
+  "pt": "Corpo humano",
+  "color": "#d63a3a"
+ },
+ {
+  "key": "football",
+  "he": "כַּדּוּרֶגֶל",
+  "pt": "Futebol",
+  "color": "#1f9d55"
+ },
+ {
+  "key": "gymnastics",
+  "he": "הִתְעַמְּלוּת וּתְנוּעָה",
+  "pt": "Ginástica",
+  "color": "#e0457b"
+ },
+ {
+  "key": "earth",
+  "he": "כַּדּוּר הָאָרֶץ",
+  "pt": "Planeta Terra",
+  "color": "#2a7fd4"
+ },
+ {
+  "key": "inventions",
+  "he": "הַמְצָאוֹת",
+  "pt": "Invenções",
+  "color": "#7c55cf"
+ },
+ {
+  "key": "history",
+  "he": "עוֹלָם עַתִּיק",
+  "pt": "Mundo antigo",
+  "color": "#a16207"
+ },
+ {
+  "key": "food",
+  "he": "אֹכֶל וּמַדָּע",
+  "pt": "Comida e ciência",
+  "color": "#b45309"
+ },
+ {
+  "key": "plants",
+  "he": "צְמָחִים",
+  "pt": "Plantas",
+  "color": "#4d7c0f"
+ },
+ {
+  "key": "records",
+  "he": "שִׂיאִים",
+  "pt": "Recordes",
+  "color": "#be123c"
+ },
+ {
+  "key": "brain",
+  "he": "טְרִיקִים שֶׁל הַמֹּחַ",
+  "pt": "Truques do cérebro",
+  "color": "#6d28d9"
+ },
+ {
+  "key": "home",
+  "he": "פּוֹרְטוּגָל וְיִשְׂרָאֵל",
+  "pt": "Portugal e Israel",
+  "color": "#15803d"
+ }
+]
