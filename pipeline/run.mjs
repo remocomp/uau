@@ -9,7 +9,7 @@ import { randomBytes } from "node:crypto";
 import { makeLLM, QuotaError } from "./llm.mjs";
 import * as wiki from "./wiki.mjs";
 import { scoutPrompt, writerPrompt, parseJSON } from "./prompts.mjs";
-import { checkCard, stripNikud } from "./check.mjs";
+import { checkCard, stripNikud, nikudMatches } from "./check.mjs";
 import { makeSpeaker } from "./tts.mjs";
 
 const ROOT = process.env.UAU_ROOT || join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -154,6 +154,28 @@ async function makeForBand({ bandKey, want, config, cards, llm, today, ids, run,
   return made;
 }
 
+// The starter cards' plain Hebrew was made by removing the vowels, which leaves short
+// spellings (לקפץ, שניה). Once, the AI rewrites them in normal full spelling.
+async function fixSeedSpelling({ cards, llm, run, log }) {
+  const todo = cards.filter((c) => c.origin === "seed" && c.hn && !c.spelled);
+  if (!todo.length) return;
+  const system = `You convert Hebrew text with nikud into standard modern Hebrew spelling without nikud (כתיב מלא, as in Israeli newspapers): add ו and י where full spelling needs them, remove all vowel marks, change nothing else.
+Reply with JSON only: {"items":[{"id":"","title":"","text":""}]}`;
+  const user = todo.map((c) => JSON.stringify({ id: c.id, title: c.hn[0], text: c.hn[1] })).join("\n");
+  const items = parseJSON((await llm.complete({ system, user })).text).items || [];
+  let n = 0;
+  for (const it of items) {
+    const c = todo.find((x) => x.id === it?.id);
+    if (!c || !it.title || !it.text) continue;
+    const plain = `${it.title} ${it.text}`;
+    if (/[\u0591-\u05C7]/.test(plain) || !nikudMatches(plain, `${c.hn[0]} ${c.hn[1]}`)) continue;
+    c.he = [it.title.trim(), it.text.trim()];
+    c.spelled = true;
+    n++;
+  }
+  log(`Starter cards respelled: ${n} of ${todo.length}`);
+}
+
 async function makeAudio({ config, cards, env, run, log, save = () => {} }) {
   const langs = ["he", "pt"].filter((l) => config.audio?.[l] === "gemini");
   if (!langs.length || !env.GEMINI_API_KEY) return;
@@ -231,6 +253,15 @@ export async function main({ env = process.env, now = new Date(), log = console.
       }
     }
     run.ai = llm.name;
+  }
+
+  if (llm && !timeIsUp()) {
+    try {
+      await fixSeedSpelling({ cards, llm, run, log });
+      save();
+    } catch (e) {
+      run.notes.push(`respelling: ${String(e.message).slice(0, 160)}`);
+    }
   }
 
   try {

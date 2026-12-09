@@ -110,8 +110,8 @@ test("a daily run makes checked cards with pictures and voices", { skip: !hasFfm
 
 test("without a key the run changes nothing and says why", async () => {
   const { main } = await import("../pipeline/run.mjs");
-  const before = readFileSync(join(root, "site/data/cards.json"), "utf8");
+  const before = JSON.parse(readFileSync(join(root, "site/data/cards.json"), "utf8"));
   const run = await main({ env: {}, log: () => {} });
   assert.match(run.notes[0], /GEMINI_API_KEY/);
-  assert.equal(readFileSync(join(root, "site/data/cards.json"), "utf8"), before);
+  assert.deepEqual(JSON.parse(readFileSync(join(root, "site/data/cards.json"), "utf8")), before);
 });
