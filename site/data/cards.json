@@ -1148,5 +1148,525 @@
   "img": null,
   "src": null,
   "origin": "seed"
+ },
+ {
+  "id": "20261209-s-0741",
+  "at": "2026-12-09",
+  "age": "small",
+  "topic": "animals",
+  "idea": "Chameleons can move each eye in a different direction at the same time to see all around them.",
+  "he": [
+   "עיניים שמסתכלות לשני כיוונים!",
+   "הידעתם שזיקית יכולה להזיז כל עין לכיוון אחר לגמרי? עין אחת יכולה להביט למעלה והשנייה למטה, בדיוק באותו הזמן! כך היא רואה את כל מה שקורה סביבה, ממש כמו שתי מצלמות קטנות."
+  ],
+  "hn": [
+   "עֵינַיִם שֶׁמִּסְתַּכְּלוֹת לִשְׁנֵי כִּוּוּנִים!",
+   "הַיְדַעְתֶּם שֶׁזִּקִּית יְכוֹלָה לְהָזִיז כָּל עַיִן לְכִוּוּן אַחֵר לְגַמְרֵי? עַיִן אַחַת יְכוֹלָה לְהַבִּיט לְמַעְלָה וְהַשְּׁנִיָּה לְמַטָּה, בְּדִיּוּק בְּאוֹתוֹ הַזְּמַן! כָּךְ הִיא רוֹאָה אֶת כָּל מַה שֶׁקּוֹרֶה סְבִיבָהּ, מַמָּשׁ כְּמוֹ שְׁתֵּי מַצְלֵמוֹת קְטַנּוֹת."
+  ],
+  "pt": [
+   "Olhos virados para dois lados!",
+   "Sabias que o camaleão consegue mexer cada olho para um lado diferente ao mesmo tempo? Um olho pode olhar para cima e o outro para baixo! Assim ele vê tudo à sua volta, como se tivesse duas pequenas câmaras na cabeça."
+  ],
+  "au": {},
+  "img": {
+   "src": "img/20261209-s-0741.jpg",
+   "href": "https://en.wikipedia.org/wiki/Chameleon"
+  },
+  "src": {
+   "title": "Chameleon",
+   "url": "https://en.wikipedia.org/wiki/Chameleon"
+  },
+  "quote": "Each eye can pivot and focus independently, allowing the chameleon to observe two different objects simultaneously. This gives them a full 360-degree arc of vision around their bodies.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261209-s-60f7",
+  "at": "2026-12-09",
+  "age": "small",
+  "topic": "animals",
+  "idea": "When a baby kangaroo is born, it is tiny and measures only about the size of a lima bean.",
+  "he": [
+   "גור קנגורו בגודל של שעועית!",
+   "הידעתם שכשגור קנגורו נולד, הוא פצפון ממש? הוא בגודל של גרגר שעועית קטנה, ממש כמו סוכרייה זעירה! מיד אחרי שנולד, הוא מטפס לבדו לתוך הכיס החמים של אמא שלו כדי להמשיך לגדול."
+  ],
+  "hn": [
+   "גּוּר קֶנְגּוּרוּ בְּגֹדֶל שֶׁל שְׁעוּעִית!",
+   "הַיְדַעְתֶּם שֶׁכְּשֶׁגּוּר קֶנְגּוּרוּ נוֹלָד, הוּא פִּצְפּוֹן מַמָּשׁ? הוּא בְּגֹדֶל שֶׁל גַּרְגַּר שְׁעוּעִית קְטַנָּה, מַמָּשׁ כְּמוֹ סֻכָּרִיָּה זְעִירָה! מִיָּד אַחֲרֵי שֶׁנּוֹלָד, הוּא מְטַפֵּס לְבַדּוֹ לְתוֹךְ הַכִּיס הַחַמִּים שֶׁל אִמָּא שֶׁלּוֹ כְּדֵי לְהַמְשִׁיךְ לִגְדֹּל."
+  ],
+  "pt": [
+   "Um canguru do tamanho de feijão!",
+   "Sabias que quando um bebé canguru nasce, ele é minúsculo? Tem apenas o tamanho de um grão de feijão! Logo a seguir, ele sobe sozinho para a bolsa quentinha da mãe para continuar a crescer protegido."
+  ],
+  "au": {},
+  "img": {
+   "src": "img/20261209-s-60f7.jpg",
+   "href": "https://en.wikipedia.org/wiki/Kangaroo"
+  },
+  "src": {
+   "title": "Kangaroo",
+   "url": "https://en.wikipedia.org/wiki/Kangaroo"
+  },
+  "quote": "When the joey is born, it is about the size of a lima bean. The joey will usually stay in the pouch for about 9 months",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261209-s-c832",
+  "at": "2026-12-09",
+  "age": "small",
+  "topic": "space",
+  "idea": "Saturn's dazzling rings are made almost entirely of orbiting chunks of water ice, ranging from tiny specks to meters wide.",
+  "he": [
+   "ממה עשויות הטבעות של שבתאי?",
+   "אם תסתכלו על כוכב שבתאי, תראו סביבו טבעות זוהרות ויפות. הטבעות האלה עשויות כמעט כולן מגושי קרח מרחפים! חלקם קטנים כמו גרגירי סוכר, ואחרים גדולים כמו מכונית."
+  ],
+  "hn": [
+   "מִמָּה עֲשׂוּיוֹת הַטַּבָּעוֹת שֶׁל שַׁבְתַּאי?",
+   "אִם תִּסְתַּכְּלוּ עַל כּוֹכַב שַׁבְתַּאי, תִּרְאוּ סְבִיבוֹ טַבָּעוֹת זוֹהֲרוֹת וְיָפוֹת. הַטַּבָּעוֹת הָאֵלֶּה עֲשׂוּיוֹת כִּמְעַט כֻּלָּן מִגּוּשֵׁי קֶרַח מְרַחֲפִים! חֶלְקָם קְטַנִּים כְּמוֹ גַּרְגִּירֵי סֻכָּר, וַאֲחֵרִים גְּדוֹלִים כְּמוֹ מְכוֹנִית."
+  ],
+  "pt": [
+   "Os anéis brilhantes de Saturno",
+   "Se olhares para o planeta Saturno, vais ver anéis lindos à volta dele. Sabias que são feitos de pedaços de gelo a flutuar? Alguns são pequeninos como grãos de areia e outros são grandes como carros!"
+  ],
+  "au": {},
+  "img": {
+   "src": "img/20261209-s-c832.jpg",
+   "href": "https://en.wikipedia.org/wiki/Rings_of_Saturn"
+  },
+  "src": {
+   "title": "Rings of Saturn",
+   "url": "https://en.wikipedia.org/wiki/Rings_of_Saturn"
+  },
+  "quote": "The rings consist of particles in orbit around the planet, ranging from micrometers to meters in size, and are made almost entirely of water ice, with a trace component of rocky material.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261209-s-e66f",
+  "at": "2026-12-09",
+  "age": "small",
+  "topic": "space",
+  "idea": "The Great Red Spot on Jupiter is a giant spinning storm that is wider than the entire planet Earth.",
+  "he": [
+   "הסופה הענקית של כוכב צדק",
+   "על כוכב צדק משתוללת סופה אדומה וענקית שמסתובבת כבר המון שנים. הסופה הזו כל כך גדולה, שכדור הארץ כולו יכול להיכנס לתוכה! תחשבו על סופת רוח שמקיפה עולם שלם."
+  ],
+  "hn": [
+   "הַסּוּפָה הָעֲנָקִית שֶׁל כּוֹכַב צֶדֶק",
+   "עַל כּוֹכַב צֶדֶק מִשְׁתּוֹלֶלֶת סוּפָה אֲדֻמָּה וַעֲנָקִית שֶׁמִּסְתּוֹבֶבֶת כְּבָר הֲמוֹן שָׁנִים. הַסּוּפָה הַזּוֹ כָּל כָּךְ גְּדוֹלָה, שֶׁכַּדּוּר הָאָרֶץ כֻּלּוֹ יָכוֹל לְהִכָּנֵס לְתוֹכָהּ! תַּחְשְׁבוּ עַל סוּפַת רוּחַ שֶׁמַּקִּיפָה עוֹלָם שָׁלֵם."
+  ],
+  "pt": [
+   "A tempestade gigante de Júpiter",
+   "Sabias que no planeta Júpiter existe uma tempestade vermelha gigante que nunca para de girar? Ela é tão enorme que o nosso planeta Terra inteiro caberia lá dentro! Imagina um redemoinho maior do que o mundo onde vives."
+  ],
+  "au": {},
+  "img": {
+   "src": "img/20261209-s-e66f.png",
+   "href": "https://en.wikipedia.org/wiki/Great_Red_Spot"
+  },
+  "src": {
+   "title": "Great Red Spot",
+   "url": "https://en.wikipedia.org/wiki/Great_Red_Spot"
+  },
+  "quote": "Measuring 16,350 km (10,160 mi) in width as of 3 April 2017, the Great Red Spot is 1.3 times the diameter of Earth.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261209-s-d43b",
+  "at": "2026-12-09",
+  "age": "small",
+  "topic": "gymnastics",
+  "idea": "Gymnastics floors have bouncy springs underneath that help gymnasts leap high into the air.",
+  "he": [
+   "הרצפה הקופצנית של המתעמלים",
+   "כשאתם רואים מתעמלים קופצים לגובה עצום, יש להם סוד מתחת לרגליים. משטח ההתעמלות מלא בקפיצים מיוחדים שמקפיצים אותם למעלה, ממש כמו טרמפולינה ענקית! הקפיצים גם עוזרים להם לנחות ברכות בלי לקבל מכה."
+  ],
+  "hn": [
+   "הָרִצְפָּה הַקּוֹפְצָנִית שֶׁל הַמִּתְעַמְּלִים",
+   "כְּשֶׁאַתֶּם רוֹאִים מִתְעַמְּלִים קוֹפְצִים לְגֹבַהּ עָצוּם, יֵשׁ לָהֶם סוֹד מִתַּחַת לָרַגְלַיִם. מִשְׁטַח הַהִתְעַמְּלוּת מָלֵא בִּקְפִיצִים מְיֻחָדִים שֶׁמַּקְפִּיצִים אוֹתָם לְמַעְלָה, מַמָּשׁ כְּמוֹ טְרַמְפּוֹלִינָה עֲנָקִית! הַקְּפִיצִים גַּם עוֹזְרִים לָהֶם לִנְחֹת בְּרַכּוּת בְּלִי לְקַבֵּל מַכָּה."
+  ],
+  "pt": [
+   "O chão saltitão da ginástica",
+   "Já viste como os ginastas saltam tão alto no ar? O chão onde eles treinam tem molas escondidas que funcionam como um trampolim gigante! Estas molas ajudam a dar impulsos fantásticos e tornam as aterragens muito suaves."
+  ],
+  "au": {
+   "he": "audio/20261209-s-d43b-he.ogg"
+  },
+  "img": {
+   "src": "img/20261209-s-d43b.jpg",
+   "href": "https://en.wikipedia.org/wiki/Floor_(gymnastics)"
+  },
+  "src": {
+   "title": "Floor (gymnastics)",
+   "url": "https://en.wikipedia.org/wiki/Floor_(gymnastics)"
+  },
+  "quote": "They contain springs and/or a rubber foam and plywood combination, which makes the floor bouncy, softens the impact of landings, and enables the gymnast to gain height when tumbling.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261209-s-eaa3",
+  "at": "2026-12-09",
+  "age": "small",
+  "topic": "gymnastics",
+  "idea": "The pommel horse was used over two thousand years ago to practice climbing on and off real horses.",
+  "he": [
+   "סוס ההתעמלות מעץ",
+   "ראיתם פעם מתעמלים שמסתובבים על ״סוס סמוכות״? לפני יותר מ-2,000 שנה בנו סוס עץ מיוחד כדי ללמוד איך לעלות על סוסים אמיתיים! היום הוא נראה אחרת לגמרי, ומתעמלים עפים מעליו רק בעזרת הידיים, כמו קוסמים."
+  ],
+  "hn": [
+   "סוּס הַהִתְעַמְּלוּת מֵעֵץ",
+   "רְאִיתֶם פַּעַם מִתְעַמְּלִים שֶׁמִּסְתּוֹבְבִים עַל ״סוּס סְמוֹכוֹת״? לִפְנֵי יוֹתֵר מִ-2,000 שָׁנָה בָּנוּ סוּס עֵץ מְיֻחָד כְּדֵי לִלְמֹד אֵיךְ לַעֲלוֹת עַל סוּסִים אֲמִתִּיִּים! הַיּוֹם הוּא נִרְאֶה אַחֶרֶת לְגַמְרֵי, וּמִתְעַמְּלִים עָפִים מֵעָלָיו רַק בְּעֶזְרַת הַיָּדַיִם, כְּמוֹ קוֹסְמִים."
+  ],
+  "pt": [
+   "O cavalo de madeira da ginástica",
+   "Já viste aquele aparelho de ginástica chamado cavalo com arções? Há mais de 2000 anos, as pessoas usavam cavalos de madeira para treinar como subir e descer de cavalos verdadeiros! Hoje, os ginastas fazem piruetas incríveis em cima dele, parecendo acrobatas a voar."
+  ],
+  "au": {
+   "he": "audio/20261209-s-eaa3-he.ogg"
+  },
+  "img": {
+   "src": "img/20261209-s-eaa3.jpg",
+   "href": "https://en.wikipedia.org/wiki/Pommel_horse"
+  },
+  "src": {
+   "title": "Pommel horse",
+   "url": "https://en.wikipedia.org/wiki/Pommel_horse"
+  },
+  "quote": "The apparatus has been in use as far back as Alexander the Great, where soldiers used wooden horses to teach mounting and dismounting.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261209-s-bca9",
+  "at": "2026-12-09",
+  "age": "small",
+  "topic": "inventions",
+  "idea": "Bubble wrap was created by accident when two inventors tried to make bumpy wallpaper out of shower curtains.",
+  "he": [
+   "מי המציא את הפצפצים?",
+   "אוהבים לפוצץ בועות ניילון של חבילות? שני ממציאים הדביקו פעם שני וילונות אמבטיה יחד ורצו לקשט איתם קירות, כמו טפט עם גבשושיות! בסוף הטפט נכשל, אבל נולדו הפצפצים הכי כיפיים שיש."
+  ],
+  "hn": [
+   "מִי הִמְצִיא אֶת הַפִּצְפָּצִים?",
+   "אוֹהֲבִים לְפוֹצֵץ בּוּעוֹת נַיְלוֹן שֶׁל חֲבִילוֹת? שְׁנֵי מַמְצִיאִים הִדְבִּיקוּ פַּעַם שְׁנֵי וִילוֹנוֹת אַמְבַּטְיָה יַחַד וְרָצוּ לְקַשֵּׁט אִתָּם קִירוֹת, כְּמוֹ טַפֵּט עִם גַּבְשׁוּשִׁיּוֹת! בַּסּוֹף הַטַּפֵּט נִכְשַׁל, אֲבָל נוֹלְדוּ הַפִּצְפָּצִים הֲכִי כֵּיפִיִּים שֶׁיֵּשׁ."
+  ],
+  "pt": [
+   "Papel de parede com bolhas?",
+   "Gostas de rebentar as bolhas de plástico das encomendas? Dois inventores colaram duas cortinas de banho para tentar fazer um papel de parede cheio de relevos! Não serviu para a parede, mas transformou-se no melhor plástico de proteção."
+  ],
+  "au": {
+   "he": "audio/20261209-s-bca9-he.ogg"
+  },
+  "img": {
+   "src": "img/20261209-s-bca9.png",
+   "href": "https://en.wikipedia.org/wiki/Bubble_Wrap_(brand)"
+  },
+  "src": {
+   "title": "Bubble Wrap (brand)",
+   "url": "https://en.wikipedia.org/wiki/Bubble_Wrap_(brand)"
+  },
+  "quote": "Fielding and Chavannes sealed two shower curtains together, creating a smattering of air bubbles, which they originally tried to sell as wallpaper.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261209-s-69e2",
+  "at": "2026-12-09",
+  "age": "small",
+  "topic": "inventions",
+  "idea": "A Lego brick made in 1958 can still connect perfectly with a Lego brick made today.",
+  "he": [
+   "לגו בן יותר מ-60 שנה!",
+   "אם סבא שלכם ימצא קוביית לגו שהוא שיחק בה עוד כשהיה ילד קטן בשנת 1958, היא תתחבר בול לקוביות שלכם מהיום! הקוביות תמיד מתאימות בדיוק זו לזו, כמו חתיכות פאזל מושלמות."
+  ],
+  "hn": [
+   "לֶגוֹ בֶּן יוֹתֵר מִ-60 שָׁנָה!",
+   "אִם סַבָּא שֶׁלָּכֶם יִמְצָא קֻבִיַּת לֶגוֹ שֶׁהוּא שִׂחֵק בָּהּ עוֹד כְּשֶׁהָיָה יֶלֶד קָטָן בִּשְׁנַת 1958, הִיא תִּתְחַבֵּר בּוּל לַקֻּבִיּוֹת שֶׁלָּכֶם מֵהַיּוֹם! הַקֻּבִיּוֹת תָּמִיד מַתְאִימוֹת בְּדִיּוּק זוֹ לָזוֹ, כְּמוֹ חֲתִיכוֹת פָּאזֶל מֻשְׁלָמוֹת."
+  ],
+  "pt": [
+   "Uma peça de Lego velhinha!",
+   "Se o teu avô encontrar uma peça de Lego de 1958, do tempo em que era pequeno, ela encaixa na perfeição numa peça tua de hoje! Encaixam tão bem como duas peças de um puzzle mágico."
+  ],
+  "au": {
+   "he": "audio/20261209-s-69e2-he.ogg"
+  },
+  "img": {
+   "src": "img/20261209-s-69e2.png",
+   "href": "https://en.wikipedia.org/wiki/Lego"
+  },
+  "src": {
+   "title": "Lego",
+   "url": "https://en.wikipedia.org/wiki/Lego"
+  },
+  "quote": "Lego bricks from 1958 still interlock with those made presently, and Lego sets for young children are compatible with those made for teenagers.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261209-b-4c4d",
+  "at": "2026-12-09",
+  "age": "big",
+  "topic": "animals",
+  "idea": "Wombats produce cube-shaped droppings, which are stackable and less likely to roll away.",
+  "he": [
+   "הידעתם שיש חיה שמייצרת קוביות?",
+   "תכירו את הוומבט, חיית כיס מאוסטרליה עם תכונה שתפתיע אתכם. הגללים שלו יוצאים בצורת קוביות, ממש כמו קוביות משחק קטנות! הצורה המיוחדת הזו מונעת מהם להתגלגל, וכך הוומבט מסמן את השטח שלו. בלילה אחד הוא מסוגל לייצר בין 80 ל-100 קוביות כאלה!"
+  ],
+  "hn": [
+   "הֲיְדַעְתֶּם שֶׁיֵּשׁ חַיָּה שֶׁמְּיַצֶּרֶת קֻבִיּוֹת?",
+   "תַּכִּירוּ אֶת הַוּוֹמְבָּט, חַיַּת כִּיס מֵאוֹסְטְרַלְיָה עִם תְּכוּנָה שֶׁתַּפְתִּיעַ אֶתְכֶם. הַגְּלָלִים שֶׁלּוֹ יוֹצְאִים בְּצוּרַת קֻבִיּוֹת, מַמָּשׁ כְּמוֹ קֻבִיּוֹת מִשְׂחָק קְטַנּוֹת! הַצּוּרָה הַמְּיֻחֶדֶת הַזּוֹ מוֹנַעַת מֵהֶם לְהִתְגַּלְגֵּל, וְכָךְ הַוּוֹמְבָּט מְסַמֵּן אֶת הַשֶּׁטַח שֶׁלּוֹ. בְּלַיְלָה אֶחָד הוּא מְסֻגָּל לְיַצֵּר בֵּין 80 לְ-100 קֻבִיּוֹת כָּאֵלֶּה!"
+  ],
+  "pt": [
+   "Sabias que este animal faz cubos?",
+   "Conhece o vombate, um marsupial engraçado da Austrália com um segredo incrível. O seu cocó sai em forma de cubo, tal como pequenos dados de brincar! Este formato especial impede que os cubos rolem e ajuda o animal a marcar o seu território. Numa só noite, ele consegue produzir entre 80 e 100 destes cubos!"
+  ],
+  "au": {
+   "he": "audio/20261209-b-4c4d-he.ogg"
+  },
+  "img": {
+   "src": "img/20261209-b-4c4d.jpg",
+   "href": "https://en.wikipedia.org/wiki/Wombat"
+  },
+  "src": {
+   "title": "Wombat",
+   "url": "https://en.wikipedia.org/wiki/Wombat"
+  },
+  "quote": "Wombats leave distinctive cube-shaped faeces. As wombats arrange these feces to mark territories and attract mates, it is believed that the cubic shape makes them more stackable and less likely to roll, which gives this shape a biological advantage.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261209-b-baa5",
+  "at": "2026-12-09",
+  "age": "big",
+  "topic": "animals",
+  "idea": "The platypus hunts underwater with its eyes, ears, and nostrils closed, finding prey using electric sensors in its bill.",
+  "he": [
+   "איך צדים בעיניים עצומות לחלוטין?",
+   "הברווזן מאוסטרליה הוא שחיין מדהים שצד מתחת למים. כשאתם צוללים בבריכה אולי קשה לכם לראות, אבל הברווזן סוגר לגמרי את העיניים, האוזניים והאף שלו! במקום לראות, המקור המיוחד שלו פועל כמו גלאי מתכות משוכלל וקולט אותות חשמליים זעירים מבעלי חיים קטנים. כך הוא מוצא את הארוחה שלו בבוץ החשוך בקלות רבה."
+  ],
+  "hn": [
+   "אֵיךְ צָדִים בְּעֵינַיִם עֲצוּמוֹת לַחֲלוּטִין?",
+   "הַבַּרְוָזָן מֵאוֹסְטְרַלְיָה הוּא שַׂחְיָן מַדְהִים שֶׁצָּד מִתַּחַת לַמַּיִם. כְּשֶׁאַתֶּם צוֹלְלִים בַּבְּרֵכָה אוּלַי קָשֶׁה לָכֶם לִרְאוֹת, אֲבָל הַבַּרְוָזָן סוֹגֵר לְגַמְרֵי אֶת הָעֵינַיִם, הָאָזְנַיִם וְהָאַף שֶׁלּוֹ! בִּמְקוֹם לִרְאוֹת, הַמַּקּוֹר הַמְּיֻחָד שֶׁלּוֹ פּוֹעֵל כְּמוֹ גַּלַּאי מַתָּכוֹת מְשֻׁכְלָל וְקוֹלֵט אוֹתוֹת חַשְׁמַלִּיִּים זְעִירִים מִבַּעֲלֵי חַיִּים קְטַנִּים. כָּךְ הוּא מוֹצֵא אֶת הָאֲרוּחָה שֶׁלּוֹ בַּבֹּץ הֶחָשׁוּךְ בְּקַלּוּת רַבָּה."
+  ],
+  "pt": [
+   "Como caçar de olhos fechados?",
+   "O ornitorrinco da Austrália é um nadador fantástico que caça debaixo de água. Quando mergulhas numa piscina precisas de abrir os olhos, mas ele fecha completamente os olhos, os ouvidos e o nariz! Em vez disso, o seu bico funciona como um detetor de metais e apanha pequenos sinais elétricos dos bichos na lama. É assim que ele encontra o seu banquete às escuras!"
+  ],
+  "au": {
+   "he": "audio/20261209-b-baa5-he.ogg"
+  },
+  "img": {
+   "src": "img/20261209-b-baa5.jpg",
+   "href": "https://en.wikipedia.org/wiki/Platypus"
+  },
+  "src": {
+   "title": "Platypus",
+   "url": "https://en.wikipedia.org/wiki/Platypus"
+  },
+  "quote": "The platypus relies on electrolocation when feeding, as the eyes, ears, and nose are closed while underwater. Digging in the bottom of streams with its bill, its electroreceptors detect tiny electric currents generated by the muscular contractions of its prey.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261209-b-e209",
+  "at": "2026-12-09",
+  "age": "big",
+  "topic": "ocean",
+  "idea": "Dolphins sleep with only half of their brain at a time so they stay alert enough to breathe and watch for danger.",
+  "he": [
+   "איך ישנים עם חצי מוח?",
+   "כשאתם הולכים לישון, כל המוח שלכם נח, ממש כמו לכבות את כל האורות בחדר. אבל דולפינים לא יכולים לעשות את זה, כי הם צריכים לעלות לפני המים כדי לנשום. לכן, בזמן השינה רק חצי אחד מהמוח שלהם נרדם, והחצי השני נשאר ער ושומר עליהם מפני סכנות. ככה הם יכולים גם לנוח וגם להמשיך לשחות בבטחה."
+  ],
+  "hn": [
+   "אֵיךְ יְשֵׁנִים עִם חֲצִי מוֹחַ?",
+   "כְּשֶׁאַתֶּם הוֹלְכִים לִישׁוֹן, כָּל הַמּוֹחַ שֶׁלָּכֶם נָח, מַמָּשׁ כְּמוֹ לְכַבּוֹת אֶת כָּל הָאוֹרוֹת בַּחֶדֶר. אֲבָל דּוֹלְפִינִים לֹא יְכוֹלִים לַעֲשׂוֹת אֶת זֶה, כִּי הֵם צְרִיכִים לַעֲלוֹת לִפְנֵי הַמַּיִם כְּדֵי לִנְשֹׁם. לָכֵן, בִּזְמַן הַשֵּׁנָה רַק חֲצִי אֶחָד מֵהַמּוֹחַ שֶׁלָּהֶם נִרְדָּם, וְהַחֲצִי הַשֵּׁנִי נִשְׁאָר עֵר וְשׁוֹמֵר עֲלֵיהֶם מִפְּנֵי סַכָּנוֹת. כָּכָה הֵם יְכוֹלִים גַּם לָנוּחַ וְגַם לְהַמְשִׁיךְ לִשְׂחוֹת בְּבִטְחָה."
+  ],
+  "pt": [
+   "Dormir com metade do cérebro?",
+   "Quando vais dormir, todo o teu cérebro descansa, como quando apagas todas as luzes do quarto. Mas os golfinhos não podem fazer isso, porque precisam de vir à tona para respirar. Por isso, apenas metade do cérebro deles dorme de cada vez, enquanto a outra metade fica acordada e atenta ao perigo. Assim, eles conseguem descansar e continuar a nadar em segurança."
+  ],
+  "au": {
+   "he": "audio/20261209-b-e209-he.ogg"
+  },
+  "img": {
+   "src": "img/20261209-b-e209.jpg",
+   "href": "https://en.wikipedia.org/wiki/Dolphin"
+  },
+  "src": {
+   "title": "Dolphin",
+   "url": "https://en.wikipedia.org/wiki/Dolphin"
+  },
+  "quote": "Generally, dolphins sleep with only one brain hemisphere in slow-wave sleep at a time, thus maintaining enough consciousness to breathe and to watch for possible predators and other threats.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261209-b-bf2d",
+  "at": "2026-12-09",
+  "age": "big",
+  "topic": "ocean",
+  "idea": "Cuttlefish can change their skin colour and texture within one second to blend into the sea floor, even though they cannot see color.",
+  "he": [
+   "האם ראיתם פעם קוסם בים?",
+   "הדיונון מסוגל לשנות את צבע ומרקם העור שלו בתוך שנייה אחת בלבד. הוא מתמזג עם הסלעים והחול ממש כמו זיקית שלובשת תחפושת, ואתם בקושי תצליחו להבחין בו. החלק הכי מדהים הוא שהוא יוצר הסוואה מושלמת כזו, למרות שהוא עיוור צבעים לחלוטין ולא רואה צבעים בכלל!"
+  ],
+  "hn": [
+   "הַאִם רְאִיתֶם פַּעַם קוֹסֵם בַּיָּם?",
+   "הַדְּיוֹנוּן מְסֻגָּל לְשַׁנּוֹת אֶת צֶבַע וּמִרְקַם הָעוֹר שֶׁלּוֹ בְּתוֹךְ שְׁנִיָּה אַחַת בִּלְבַד. הוּא מִתְמַזֵּג עִם הַסְּלָעִים וְהַחוֹל מַמָּשׁ כְּמוֹ זִקִּית שֶׁלּוֹבֶשֶׁת תַּחְפּוֹשֶׂת, וְאַתֶּם בְּקוֹשִׁי תַּצְלִיחוּ לְהַבְחִין בּוֹ. הַחֵלֶק הֲכִי מַדְהִים הוּא שֶׁהוּא יוֹצֵר הַסְוָאָה מֻשְׁלֶמֶת כָּזוֹ, לַמְרוֹת שֶׁהוּא עִוֵּר צְבָעִים לַחֲלוּטִין וְלֹא רוֹאֶה צְבָעִים בִּכְלָל!"
+  ],
+  "pt": [
+   "Já viste um mágico no mar?",
+   "O choco consegue mudar a cor e a textura da sua pele em apenas um segundo. Ele mistura-se com as rochas e a areia como um camaleão a vestir um fato invisível, e tu mal consegues vê-lo. O mais espantoso é que ele cria este disfarce perfeito apesar de ser totalmente daltónico e não conseguir ver cores!"
+  ],
+  "au": {
+   "he": "audio/20261209-b-bf2d-he.ogg"
+  },
+  "img": {
+   "src": "img/20261209-b-bf2d.jpg",
+   "href": "https://en.wikipedia.org/wiki/Cuttlefish"
+  },
+  "src": {
+   "title": "Cuttlefish",
+   "url": "https://en.wikipedia.org/wiki/Cuttlefish"
+  },
+  "quote": "Cuttlefish are able to rapidly change the color of their skin to match their surroundings and create chromatically complex patterns, despite their inability to perceive color, through chromatophores and other mechanisms which are not completely understood.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261209-b-84e4",
+  "at": "2026-12-09",
+  "age": "big",
+  "topic": "tiny",
+  "idea": "Tardigrades, microscopic creatures also called water bears, can survive temperatures from −272 °C to +149 °C and exposure to outer space.",
+  "he": [
+   "דובוני מים: היצורים הכי קשוחים!",
+   "תכירו את דובוני המים, יצורים זעירים שקטנים יותר מגרגיר חול. הם יכולים לשרוד בקור מקפיא של מינוס 272 מעלות וגם בחום לוהט של 149 מעלות! אם תשגרו אותם לחלל החיצון, הם יישארו בחיים בלי שום בעיה. האם אתם מדמיינים יצור כל כך קטן וכל כך חזק?"
+  ],
+  "hn": [
+   "דּוּבּוֹנֵי מַיִם: הַיְצוּרִים הֲכִי קְשׁוּחִים!",
+   "תַּכִּירוּ אֶת דּוּבּוֹנֵי הַמַּיִם, יְצוּרִים זְעִירִים שֶׁקְּטַנִּים יוֹתֵר מִגַּרְגִּיר חוֹל. הֵם יְכוֹלִים לִשְׂרֹד בְּקֹר מַקְפִיא שֶׁל מִינוּס 272 מַעֲלוֹת וְגַם בְּחֹם לוֹהֵט שֶׁל 149 מַעֲלוֹת! אִם תְּשַׁגְּרוּ אוֹתָם לַחֲלָל הַחִיצוֹן, הֵם יִישָׁאֲרוּ בַּחַיִּים בְּלִי שׁוּם בְּעָיָה. הַאִם אַתֶּם מְדַמְיְנִים יְצוּר כָּל כָּךְ קָטָן וְכָל כָּךְ חָזָק?"
+  ],
+  "pt": [
+   "Conheces os ursos-de-água?",
+   "Os tardígrados são animais microscópicos, mais pequenos do que um grão de areia. Eles conseguem sobreviver a um frio congelante de -272 °C e a um calor extremo de 149 °C! Se os enviares para o espaço sideral, eles continuam vivos sem qualquer problema. É incrível como um ser tão pequenino é super-resistente."
+  ],
+  "au": {
+   "he": "audio/20261209-b-84e4-he.ogg"
+  },
+  "img": {
+   "src": "img/20261209-b-84e4.png",
+   "href": "https://en.wikipedia.org/wiki/Tardigrade"
+  },
+  "src": {
+   "title": "Tardigrade",
+   "url": "https://en.wikipedia.org/wiki/Tardigrade"
+  },
+  "quote": "Further, in that state they become highly resistant to environmental stresses, including temperatures from as low as −272 °C (−458 °F) to as much as +149 °C (300 °F)",
+  "wow": 9,
+  "origin": "daily"
+ },
+ {
+  "id": "20261209-b-262c",
+  "at": "2026-12-09",
+  "age": "big",
+  "topic": "tiny",
+  "idea": "Leafcutter ants do not eat the leaves they chop down; instead, they carry them underground to grow edible fungus gardens.",
+  "he": [
+   "נמלים חקלאיות מתחת לאדמה!",
+   "חושבים שנמלים גוזרות עלים כדי לאכול אותם? התשובה היא לא! הן סוחבות את העלים לתוך הקן התת-קרקעי שלהן כדי לגדל עליהם פטריות טעימות. הן מטפלות בגינת הפטריות שלהן כמו חקלאים אמיתיים בשדה. הפטריות האלה הן המזון המרכזי שמזין את הזחלים שלהן."
+  ],
+  "hn": [
+   "נְמָלִים חַקְלָאִיּוֹת מִתַּחַת לָאֲדָמָה!",
+   "חוֹשְׁבִים שֶׁנְּמָלִים גּוֹזְרוֹת עָלִים כְּדֵי לֶאֱכֹל אוֹתָם? הַתְּשׁוּבָה הִיא לֹא! הֵן סוֹחֲבוֹת אֶת הָעָלִים לְתוֹךְ הַקֵּן הַתַּת-קַרְקָעִי שֶׁלָּהֶן כְּדֵי לְגַדֵּל עֲלֵיהֶם פִּטְרִיּוֹת טְעִימוֹת. הֵן מְטַפְלוֹת בְּגִנַּת הַפִּטְרִיּוֹת שֶׁלָּהֶן כְּמוֹ חַקְלָאִים אֲמִתִּיִּים בַּשָּׂדֶה. הַפִּטְרִיּוֹת הָאֵלֶּה הֵן הַמָּזוֹן הַמֶּרְכָּזִי שֶׁמַּזִין אֶת הַזַּחֲלִים שֶׁלָּהֶן."
+  ],
+  "pt": [
+   "Formigas que cultivam jardins!",
+   "Pensas que as formigas-corta-folhas comem as folhas que cortam? Na verdade, não! Elas levam os pedaços de folhas para o seu ninho debaixo da terra para cultivar cogumelos. Elas cuidam da sua horta de fungos como verdadeiros agricultores num campo. São esses cogumelos que servem de alimento para as suas larvas."
+  ],
+  "au": {
+   "he": "audio/20261209-b-262c-he.ogg"
+  },
+  "img": {
+   "src": "img/20261209-b-262c.jpg",
+   "href": "https://en.wikipedia.org/wiki/Leafcutter_ant"
+  },
+  "src": {
+   "title": "Leafcutter ant",
+   "url": "https://en.wikipedia.org/wiki/Leafcutter_ant"
+  },
+  "quote": "The ants actively cultivate their fungus, feeding it with freshly cut plant material and keeping it free from pests and molds.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261209-b-83e8",
+  "at": "2026-12-09",
+  "age": "big",
+  "topic": "history",
+  "idea": "The ancient Roman Colosseum had 80 numbered entrances so spectators could easily find their assigned seats with pottery tickets.",
+  "he": [
+   "כרטיסים למופע ברומא העתיקה",
+   "הקולוסיאום ברומא נבנה לפני כמעט 2,000 שנה, והיו לו 80 שערים שונים בכניסה. כל שער היה מסומן במספר רומי כדי שהקהל יידע בדיוק מאיפה להיכנס. הצופים קיבלו כרטיסים עשויים משברי חרס קטנים עם מספרים. זה ממש כמו להיכנס היום לאצטדיון כדורגל מודרני עם כרטיס!"
+  ],
+  "hn": [
+   "כַּרְטִיסִים לְמוֹפָע בְּרוֹמָא הָעַתִּיקָה",
+   "הַקּוֹלוֹסֵיאוּם בְּרוֹמָא נִבְנָה לִפְנֵי כִּמְעַט 2,000 שָׁנָה, וְהָיוּ לוֹ 80 שְׁעָרִים שׁוֹנִים בַּכְּנִיסָה. כָּל שַׁעַר הָיָה מְסוֹמָן בְּמִסְפָּר רוֹמִי כְּדֵי שֶׁהַקָּהָל יֵדַע בְּדִיּוּק מֵאֵיפֹה לְהִכָּנֵס. הַצּוֹפִים קִבְּלוּ כַּרְטִיסִים עֲשׂוּיִים מִשִּׁבְרֵי חֶרֶס קְטַנִּים עִם מִסְפָּרִים. זֶה מַמָּשׁ כְּמוֹ לְהִכָּנֵס הַיּוֹם לְאִצְטַדְיוֹן כַּדּוּרֶגֶל מוֹדֶרְנִי עִם כַּרְטִיס!"
+  ],
+  "pt": [
+   "Bilhetes de futebol na Roma Antiga?",
+   "O Coliseu de Roma foi construído há quase 2,000 anos e tinha 80 entradas diferentes. Cada porta tinha um número romano gravado para ajudar as pessoas a encontrarem os seus lugares. Os espetadores recebiam bilhetes feitos de pedaços de cerâmica com números. É exatamente como quando vais a um estádio de futebol moderno!"
+  ],
+  "au": {
+   "he": "audio/20261209-b-83e8-he.ogg"
+  },
+  "img": {
+   "src": "img/20261209-b-83e8.jpg",
+   "href": "https://en.wikipedia.org/wiki/Colosseum"
+  },
+  "src": {
+   "title": "Colosseum",
+   "url": "https://en.wikipedia.org/wiki/Colosseum"
+  },
+  "quote": "The amphitheatre was ringed by eighty entrances at ground level, 76 of which were used by ordinary spectators.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261209-b-d0d8",
+  "at": "2026-12-09",
+  "age": "big",
+  "topic": "ocean",
+  "idea": "Parrotfish chew on coral and rocks, digesting the algae and excreting up to 90 kg of fine white sand every year.",
+  "he": [
+   "מאיפה מגיע החול בחוף?",
+   "תוכינוניים הם דגים צבעוניים שמכרסמים אלמוגים וסלעים בים. השיניים החזקות שלהם טוחנות את הסלעים הקשים לאבק דק. לאחר מכן, הדג פולט את השאריות בצורת חול לבן ורך, עד 90 קילוגרמים של חול בכל שנה! זה משקל של כמעט שני שקי איגרוף גדולים של חול שיוצרים חופים קסומים."
+  ],
+  "hn": [
+   "מֵאֵיפֹה מַגִּיעַ הַחוֹל בַּחוֹף?",
+   "תּוּכִּינוּנִיִּים הֵם דָּגִים צִבְעוֹנִיִּים שֶׁמְּכַרְסְמִים אַלְמוֹגִים וּסְלָעִים בַּיָּם. הַשִּׁנַּיִם הַחֲזָקוֹת שֶׁלָּהֶם טוֹחֲנוֹת אֶת הַסְּלָעִים הַקָּשִׁים לְאָבָק דַּק. לַאַחַר מִכֵּן, הַדָּג פּוֹלֵט אֶת הַשְּׁאֵרִיּוֹת בְּצוּרַת חוֹל לָבָן וָרַךְ, עַד 90 קִילוֹגְרָמִים שֶׁל חוֹל בְּכָל שָׁנָה! זֶה מִשְׁקָל שֶׁל כִּמְעַט שְׁנֵי שַׂקֵּי אֶגְרוֹף גְּדוֹלִים שֶׁל חוֹל שֶׁיּוֹצְרִים חוֹפִים קְסוּמִים."
+  ],
+  "pt": [
+   "Quem faz a areia da praia?",
+   "Os peixes-papagaio usam os seus dentes fortes para roer corais e rochas no oceano. Eles trituram a pedra e depois de digerirem a comida, deitam fora areia branca e fina. Um único peixe pode produzir até 90 quilos de areia por ano! Isso pesa tanto como dois sacos gigantes de cimento a formar praias tropicais."
+  ],
+  "au": {
+   "he": "audio/20261209-b-d0d8-he.ogg"
+  },
+  "img": {
+   "src": "img/20261209-b-d0d8.jpg",
+   "href": "https://en.wikipedia.org/wiki/Parrotfish"
+  },
+  "src": {
+   "title": "Parrotfish",
+   "url": "https://en.wikipedia.org/wiki/Parrotfish"
+  },
+  "quote": "The humphead parrotfish can produce 90 kg (200 lb) of sand each year.",
+  "wow": 8,
+  "origin": "daily"
  }
 ]

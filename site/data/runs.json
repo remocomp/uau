@@ -1,1 +1,90 @@
-[]
+[
+ {
+  "at": "2026-12-09T09:44:11.340Z",
+  "made": {
+   "small": 8,
+   "big": 8
+  },
+  "audio": 12,
+  "ai": "gemini/gemini-3.8-flash, gemini/gemini-3.7-flash, gemini/gemini-3.6-flash",
+  "notes": [],
+  "rejected": [
+   {
+    "band": "small",
+    "idea": "A blue whale's tongue is so huge that it weighs as much as an entire elephant.",
+    "reason": "The provided article does not mention the blue whale's tongue or compare its weight to an elephant."
+   },
+   {
+    "band": "small",
+    "idea": "Astronauts aboard the International Space Station see 16 sunrises and 16 sunsets every single day because the station zooms around Earth so fast.",
+    "reason": "The provided article states that the station orbits Earth 15.5 times a day, but it does not mention that astronauts see 16 sunrises and 16 sunsets."
+   },
+   {
+    "band": "small",
+    "idea": "Before leaping over the vault, gymnasts sprint at full speed down a runway that is 25 metres long.",
+    "reason": "The article mentions that gymnasts run down a runway, but does not mention the length of 25 metres at all."
+   },
+   {
+    "band": "small",
+    "idea": "Play-Doh was originally invented to clean dirty soot off wallpaper before becoming a famous toy.",
+    "reason": "a word not for small children"
+   },
+   {
+    "band": "big",
+    "idea": "Hummingbirds flap their wings at rapid rates of up to 99 times per second.",
+    "reason": "The article states wing-flapping rates reach up to 99 beats per second rather than 80, and does not mention that hummingbirds fly backwards or upside down."
+   },
+   {
+    "band": "big",
+    "idea": "The Great Pyramid of Giza was originally cased entirely in smooth white limestone.",
+    "reason": "The article states the Great Pyramid was cased in smooth white limestone, but does not support that it reflected the sun like a giant mirror."
+   },
+   {
+    "band": "big",
+    "idea": "Children and adults in ancient Egypt played a board game called Senet more than 5,000 years ago, throwing sticks instead of rolling dice.",
+    "reason": "The article confirms Senet is an ancient Egyptian board game from c. 3100 BCE, but does not mention throwing sticks instead of rolling dice, nor does it mention children playing it."
+   },
+   {
+    "band": "big",
+    "idea": "Instead of using soap, ancient Romans cleaned their skin after bathing by rubbing on olive oil and scraping it off with a curved metal tool called a strigil.",
+    "reason": "The article states that the strigil scraped off oil applied before bathing, not after bathing, and it does not mention soap."
+   },
+   {
+    "band": "big",
+    "idea": "A blue whale's tongue can weigh as much as an entire adult elephant, and its heart is about the size of a small car.",
+    "reason": "The article does not mention a blue whale's tongue or compare its heart size to a small car."
+   },
+   {
+    "band": "big",
+    "idea": "A curved football kick bends in mid-air because the spinning ball creates unequal air pressure on its sides, a physics principle called the Magnus effect.",
+    "reason": "The article does not state that unequal air pressure causes the ball to bend in the Magnus effect."
+   },
+   {
+    "band": "big",
+    "idea": "Before every home match at Lisbon's Estádio da Luz, a trained bald eagle named Vitória flies in circles around the stands before landing on the club crest.",
+    "reason": "The article does not mention the eagle Vitória or any bird flying before matches."
+   },
+   {
+    "band": "big",
+    "idea": "Yellow and red cards were invented for the 1970 World Cup by a referee who got the idea while sitting at a road junction looking at traffic lights.",
+    "reason": "The article states that Ken Aston based the cards on the principle of traffic lights, but does not mention him sitting at a road junction when he got the idea."
+   },
+   {
+    "band": "big",
+    "idea": "Inside its chrysalis, a caterpillar dissolves almost its entire body into a soup-like liquid before specialized cells rebuild it completely into a butterfly.",
+    "reason": "The article explicitly contradicts the proposed fact, stating that 'Contrary to popular belief, larvae do not completely liquify inside the cocoon.'"
+   },
+   {
+    "band": "big",
+    "idea": "When you sneeze, the sudden blast of air and tiny droplets can rush out of your nose and mouth at speeds of up to 160 kilometres per hour.",
+    "reason": "The provided article text does not mention the speed of a sneeze or 160 kilometres per hour."
+   },
+   {
+    "band": "big",
+    "idea": "Archerfish can shoot jets of water out of their mouths to knock insects off plants up to 3 metres above the water.",
+    "reason": "a word not for small children"
+   }
+  ],
+  "total": 66
+ }
+]
