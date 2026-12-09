@@ -1,7 +1,7 @@
 // A whole daily run against fake Gemini and Wikipedia: cards, pictures and voices come out right.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { mkdtempSync, cpSync, readFileSync, existsSync, mkdirSync } from "node:fs";
+import { mkdtempSync, cpSync, readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { execFileSync } from "node:child_process";
@@ -9,7 +9,8 @@ import { execFileSync } from "node:child_process";
 const root = mkdtempSync(join(tmpdir(), "uau-"));
 cpSync(new URL("../config", import.meta.url), join(root, "config"), { recursive: true });
 mkdirSync(join(root, "site", "data"), { recursive: true });
-cpSync(new URL("../site/data/cards.json", import.meta.url), join(root, "site", "data", "cards.json"));
+// Only the starter cards, so the run behaves like a first morning.
+writeFileSync(join(root, "site", "data", "cards.json"), JSON.stringify(JSON.parse(readFileSync(new URL("../site/data/cards.json", import.meta.url))).filter((c) => c.origin === "seed")));
 process.env.UAU_ROOT = root;
 
 let hasFfmpeg = true;
