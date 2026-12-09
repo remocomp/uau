@@ -66,6 +66,11 @@ async function findSource(idea) {
   return null;
 }
 
+// The run saves what it has before GitHub's time limit: no new work starts after this.
+const STARTED = Date.now();
+const LIMIT_MS = Number(process.env.RUN_MINUTES || 32) * 60_000;
+export const timeIsUp = () => Date.now() - STARTED > LIMIT_MS;
+
 async function makeForBand({ bandKey, want, config, cards, llm, today, ids, run, log }) {
   const band = config.ages[bandKey];
   const topicKeys = config.topics.map((t) => t.key);
@@ -77,7 +82,7 @@ async function makeForBand({ bandKey, want, config, cards, llm, today, ids, run,
   const made = [];
   const earlier = [...recent];
   // Up to two rounds: if the first ideas do not give enough good cards, ask for more.
-  for (let round = 0; round < 2 && made.length < want; round++) {
+  for (let round = 0; round < 2 && made.length < want && !timeIsUp(); round++) {
     const need = want - made.length;
     const scout = scoutPrompt({ band, topics: chosen, avoid: config.avoid, recent: earlier.slice(-250), count: need * 2 + 2 });
     const ideas = (parseJSON((await llm.complete(scout)).text).ideas || []).filter(
@@ -97,7 +102,7 @@ async function makeForBand({ bandKey, want, config, cards, llm, today, ids, run,
       items.push({ ...idea, source, text: wiki.relevantText(source.text, `${idea.idea} ${idea.query || ""}`) });
     }
     const accepted = made.map((c) => c.idea);
-    for (let i = 0; i < items.length && made.length < want; i += 4) {
+    for (let i = 0; i < items.length && made.length < want && !timeIsUp(); i += 4) {
       const batch = items.slice(i, i + 4);
       let reply;
       try {
@@ -149,7 +154,7 @@ async function makeForBand({ bandKey, want, config, cards, llm, today, ids, run,
   return made;
 }
 
-async function makeAudio({ config, cards, env, run, log }) {
+async function makeAudio({ config, cards, env, run, log, save = () => {} }) {
   const langs = ["he", "pt"].filter((l) => config.audio?.[l] === "gemini");
   if (!langs.length || !env.GEMINI_API_KEY) return;
   const speaker = makeSpeaker(env.GEMINI_API_KEY, config.audio.voice || "Kore");
@@ -158,6 +163,10 @@ async function makeAudio({ config, cards, env, run, log }) {
   for (const c of [...cards].reverse()) for (const l of langs) if (!c.au?.[l]) jobs.push([c, l]);
   let failures = 0;
   for (const [c, l] of jobs.slice(0, config.audio.maxPerRun ?? 12)) {
+    if (timeIsUp()) {
+      run.notes.push("time limit reached; more voices next run");
+      break;
+    }
     const text = (l === "he" ? [c.he[0], c.he[1]] : [c.pt[0], c.pt[1]]).map(stripNikud).join("\n");
     const name = `audio/${c.id}-${l}.ogg`;
     mkdirSync(join(ROOT, "site", "audio"), { recursive: true });
@@ -165,6 +174,7 @@ async function makeAudio({ config, cards, env, run, log }) {
       await speaker.speak(l, text, join(ROOT, "site", name));
       c.au = { ...(c.au || {}), [l]: name };
       run.audio++;
+      save();
     } catch (e) {
       if (e instanceof QuotaError) {
         run.notes.push("voices: free allowance used up for today; the rest get their voice tomorrow");
@@ -191,6 +201,8 @@ export async function main({ env = process.env, now = new Date(), log = console.
     config.topics.map(({ key, he, pt, color }) => ({ key, he, pt, color })),
   );
 
+  // Saved as it goes, so cards made before any interruption are kept.
+  const save = () => writeJSON(cardsFile, cards);
   const llm = makeLLM(env);
   if (!llm) {
     run.notes.push("No GEMINI_API_KEY secret yet, so no new cards were made.");
@@ -198,12 +210,17 @@ export async function main({ env = process.env, now = new Date(), log = console.
     const daily = cards.filter((c) => c.origin === "daily").length;
     const asked = Number(env.CARDS) || 0;
     for (const bandKey of Object.keys(config.ages)) {
+      if (timeIsUp()) {
+        run.notes.push("time limit reached; more cards next run");
+        break;
+      }
       let want = asked || config.cardsPerRun[bandKey] || 3;
       if (!asked && daily < 16) want *= 2; // first days: fill the library faster
       try {
         const made = await makeForBand({ bandKey, want, config, cards, llm, today, ids, run, log });
         cards.push(...made);
         run.made[bandKey] = made.length;
+        if (made.length) save();
       } catch (e) {
         if (e instanceof QuotaError) {
           run.notes.push(`AI: free allowance used up (${String(e.message).slice(0, 140)})`);
@@ -217,7 +234,7 @@ export async function main({ env = process.env, now = new Date(), log = console.
   }
 
   try {
-    await makeAudio({ config, cards, env, run, log });
+    await makeAudio({ config, cards, env, run, log, save });
   } catch (e) {
     run.notes.push(`audio: ${String(e.message).slice(0, 200)}`);
   }

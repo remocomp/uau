@@ -52,7 +52,8 @@ class HttpError extends Error {
 }
 
 export async function postJSON(url, headers, body) {
-  const r = await fetch(url, { method: "POST", headers: { "content-type": "application/json", ...headers }, body: JSON.stringify(body) });
+  // No request may hang the morning run: give up after 3 minutes (the retry logic treats it as a network hiccup).
+  const r = await fetch(url, { method: "POST", headers: { "content-type": "application/json", ...headers }, body: JSON.stringify(body), signal: AbortSignal.timeout(180_000) });
   const text = await r.text();
   if (!r.ok) {
     const ra = r.headers.get("retry-after");
@@ -69,7 +70,7 @@ export async function postJSON(url, headers, body) {
 const GEMINI = "https://generativelanguage.googleapis.com/v1beta";
 
 export async function geminiModels(key) {
-  const r = await fetch(`${GEMINI}/models?pageSize=200`, { headers: { "x-goog-api-key": key } });
+  const r = await fetch(`${GEMINI}/models?pageSize=200`, { headers: { "x-goog-api-key": key }, signal: AbortSignal.timeout(60_000) });
   if (!r.ok) throw new Error(`Gemini: could not list models (${r.status}). Check the GEMINI_API_KEY secret.`);
   const data = await r.json();
   return (data.models || [])
