@@ -86,5 +86,63 @@
    }
   ],
   "total": 66
+ },
+ {
+  "at": "2026-12-10T21:16:02.455Z",
+  "made": {
+   "small": 4,
+   "big": 3
+  },
+  "audio": 12,
+  "ai": "gemini/gemini-3.8-flash, gemini/gemini-3.7-flash, gemini/gemini-3.6-flash",
+  "notes": [],
+  "rejected": [
+   {
+    "band": "small",
+    "idea": "A blue whale's tongue is so enormous that it can weigh as much as an entire adult elephant.",
+    "reason": "The provided text does not mention the weight of a blue whale's tongue or compare it to an elephant."
+   },
+   {
+    "band": "small",
+    "idea": "Olympic trampolinists can bounce up to 8 metres into the air, which is as high as a two-story building.",
+    "reason": "The provided text does not mention how high trampolinists can bounce."
+   },
+   {
+    "band": "small",
+    "idea": "The Burj Khalifa skyscraper is so tall that you can watch the sunset from the ground, take the lift to the top, and watch the sun set a second time.",
+    "reason": "The provided article does not mention watching the sunset from the ground and seeing it again from the top of the Burj Khalifa."
+   },
+   {
+    "band": "small",
+    "idea": "Sperm whales take naps while floating completely upright in the sea, looking like giant floating tree trunks.",
+    "reason": "The provided article does not mention sperm whales napping or floating upright in the sea."
+   },
+   {
+    "band": "big",
+    "idea": "Until 1912, football goalkeepers were allowed to pick up and handle the ball anywhere in their own half of the pitch, not just inside the penalty box.",
+    "reason": "The provided article does not mention the year 1912 or the rule allowing goalkeepers to handle the ball anywhere in their own half of the pitch."
+   },
+   {
+    "band": "big",
+    "idea": "Jupiter's icy moon Europa hides a massive liquid ocean with two to three times more water than all of Earth's oceans combined.",
+    "reason": "repeats \"More than 80% of the ocean is unexplored\""
+   },
+   {
+    "band": "big",
+    "idea": "Because the Vasco da Gama Bridge in Lisbon stretches over 12 kilometres across the Tagus, engineers had to account for the natural curvature of the Earth when building it level.",
+    "reason": "The provided article does not mention the curvature of the Earth or engineers having to account for it during construction."
+   },
+   {
+    "band": "big",
+    "idea": "Gymnasts keep track of their position during flips thanks to three tiny fluid-filled loops inside the inner ear called semicircular canals, which detect every tilt and turn of the head.",
+    "reason": "The article explains how the semicircular canals detect head movements and rotations, but it makes no mention of gymnasts or flips."
+   },
+   {
+    "band": "big",
+    "idea": "Because the International Space Station orbits Earth at 27,600 kilometres per hour, astronauts aboard experience 16 sunrises and 16 sunsets every 24 hours.",
+    "reason": "The article states that the International Space Station orbits at 28,200 km/h (completing 15.5 orbits per day), and does not mention that astronauts experience 16 sunrises and 16 sunsets."
+   }
+  ],
+  "total": 73
  }
 ]

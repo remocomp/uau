@@ -7,7 +7,7 @@
   "idea": "A classic football has 32 panels: 12 pentagons and 20 hexagons",
   "he": [
    "כמה חלקים יש לכדור?",
-   "לכדור כדורגל קלאסי יש 32 חלקים: 12 מחמשים ועוד 20 מששים. כשתופרים אותם יחד, יוצא כדור כמעט עגל לגמרי."
+   "לכדור כדורגל קלאסי יש 32 חלקים: 12 מחומשים ועוד 20 משושים. כשתופרים אותם יחד, יוצא כדור כמעט עגול לגמרי."
   ],
   "hn": [
    "כַּמָּה חֲלָקִים יֵשׁ לַכַּדּוּר?",
@@ -20,7 +20,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-02",
@@ -43,7 +44,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-03",
@@ -53,7 +55,7 @@
   "idea": "Madeira airport is named after Cristiano Ronaldo",
   "he": [
    "שדה תעופה על שם שחקן",
-   "כריסטיאנו רונלדו נולד באי מדירה שבפורטוגל. שדה התעופה של האי נקרא היום על שמו!"
+   "כריסטיאנו רונאלדו נולד באי מדירה שבפורטוגל. שדה התעופה של האי נקרא היום על שמו!"
   ],
   "hn": [
    "שְׂדֵה תְּעוּפָה עַל שֵׁם שַׂחְקָן",
@@ -66,7 +68,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-04",
@@ -76,7 +79,7 @@
   "idea": "The World Cup trophy is gold, weighs over 6 kg, and winners keep only a replica",
   "he": [
    "גביע של זהב",
-   "גביע העולם עשוי זהב ושוקל יותר מששה קילו, כמו ששה בקבוקי מים של ליטר. הזוכים לוקחים הביתה רק העתק שלו!"
+   "גביע העולם עשוי זהב ושוקל יותר משישה קילו, כמו שישה בקבוקי מים של ליטר. הזוכים לוקחים הביתה רק העתק שלו!"
   ],
   "hn": [
    "גָּבִיעַ שֶׁל זָהָב",
@@ -89,7 +92,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-05",
@@ -98,8 +102,8 @@
   "topic": "football",
   "idea": "A penalty kick reaches the goal in under half a second, so goalkeepers must guess",
   "he": [
-   "חצי שניה להחליט",
-   "בבעיטת פנדל, הכדור מגיע לשער בפחות מחצי שניה. זה מהר מדי בשביל להגיב, ולכן השוער צריך לנחש לאן לקפץ."
+   "חצי שנייה להחליט",
+   "בבעיטת פנדל, הכדור מגיע לשער בפחות מחצי שנייה. זה מהר מדי בשביל להגיב, ולכן השוער צריך לנחש לאן לקפוץ."
   ],
   "hn": [
    "חֲצִי שְׁנִיָּה לְהַחְלִיט",
@@ -112,7 +116,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-06",
@@ -121,8 +126,8 @@
   "topic": "football",
   "idea": "Early footballs were inflated pig bladders",
   "he": [
-   "כדור משנה מאוד",
-   "לפני מאות שנים, שחקו כדורגל עם שלפוחית של חזיר, מנפחת כמו בלון. רק אחר כך התחילו לעטף אותה בעור."
+   "כדור משונה מאוד",
+   "לפני מאות שנים, שיחקו כדורגל עם שלפוחית של חזיר, מנופחת כמו בלון. רק אחר כך התחילו לעטוף אותה בעור."
   ],
   "hn": [
    "כַּדּוּר מְשֻׁנֶּה מְאוֹד",
@@ -135,7 +140,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-07",
@@ -145,7 +151,7 @@
   "idea": "Portugal won Euro 2016, Eder scored the winning goal after starting on the bench",
   "he": [
    "פורטוגל אלופת אירופה",
-   "בשנת 2016 נבחרת פורטוגל זכתה באליפות אירופה בפעם הראשונה. את שער הנצחון בגמר הבקיע אדר, שהתחיל את המשחק על הספסל."
+   "בשנת 2016 נבחרת פורטוגל זכתה באליפות אירופה בפעם הראשונה. את שער הניצחון בגמר הבקיע אדר, שהתחיל את המשחק על הספסל."
   ],
   "hn": [
    "פּוֹרְטוּגָל אַלּוּפַת אֵירוֹפָּה",
@@ -158,7 +164,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-08",
@@ -168,7 +175,7 @@
   "idea": "The gymnastics balance beam is only 10 cm wide",
   "he": [
    "קורה צרה כמו כף יד",
-   "קורת האיזון בהתעמלות רחבה רק 10 סנטימטרים. המתעמלות קופצות ומסתובבות עליה, בגבה של יותר ממטר מהרצפה!"
+   "קורת האיזון בהתעמלות רחבה רק 10 סנטימטרים. המתעמלות קופצות ומסתובבות עליה, בגובה של יותר ממטר מהרצפה!"
   ],
   "hn": [
    "קוֹרָה צָרָה כְּמוֹ כַּף יָד",
@@ -181,7 +188,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-09",
@@ -191,7 +199,7 @@
   "idea": "Nadia Comaneci's perfect 10 showed as 1.00 because the scoreboard could not display 10",
   "he": [
    "הלוח שלא ידע להראות 10",
-   "בשנת 1976, נדיה קומנצ׳י, שהיתה בת 14, קבלה ציון משלם של 10. לוח התוצאות לא נבנה לציון כזה, אז הוא הראה 1.00!"
+   "בשנת 1976, נדיה קומנצ׳י, שהייתה בת 14, קיבלה ציון מושלם של 10. לוח התוצאות לא נבנה לציון כזה, אז הוא הראה 1.00!"
   ],
   "hn": [
    "הַלּוּחַ שֶׁלֹּא יָדַע לְהַרְאוֹת 10",
@@ -204,7 +212,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-10",
@@ -214,7 +223,7 @@
   "idea": "Simone Biles is 1.42 m tall and has skills named after her",
   "he": [
    "קטנה וחזקה",
-   "סימון בילס, אחת המתעמלות הגדולות בכל הזמנים, גבוהה רק 1.42 מטר. כמה תרגילים שהיא המציאה נקראים על שמה."
+   "סימון ביילס, אחת המתעמלות הגדולות בכל הזמנים, גבוהה רק 1.42 מטר. כמה תרגילים שהיא המציאה נקראים על שמה."
   ],
   "hn": [
    "קְטַנָּה וַחֲזָקָה",
@@ -227,7 +236,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-11",
@@ -236,8 +246,8 @@
   "topic": "gymnastics",
   "idea": "The word gymnastics comes from Greek gymnos meaning naked",
   "he": [
-   "מאיפה באה המלה?",
-   "המלה ״ג׳ימנסטיקה״ באה מיונית עתיקה, מהמלה ״גימנוס״, שפרושה ערם. ביון העתיקה, הספורטאים התאמנו בלי בגדים!"
+   "מאיפה באה המילה?",
+   "המילה ״ג׳ימנסטיקה״ באה מיוונית עתיקה, מהמילה ״גימנוס״, שפירושה ערום. ביוון העתיקה, הספורטאים התאמנו בלי בגדים!"
   ],
   "hn": [
    "מֵאֵיפֹה בָּאָה הַמִּלָּה?",
@@ -250,7 +260,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-12",
@@ -260,7 +271,7 @@
   "idea": "George Nissen invented the trampoline after watching circus safety nets",
   "he": [
    "מי המציא את הטרמפולינה?",
-   "כשהיה נער, האמריקאי ג׳ורג׳ ניסן ראה לולינים בקרקס קופצים על רשת הבטחון. כמה שנים אחר כך הוא בנה את הטרמפולינה הראשונה. היום זה ענף אולימפי!"
+   "כשהיה נער, האמריקאי ג׳ורג׳ ניסן ראה לוליינים בקרקס קופצים על רשת הביטחון. כמה שנים אחר כך הוא בנה את הטרמפולינה הראשונה. היום זה ענף אולימפי!"
   ],
   "hn": [
    "מִי הִמְצִיא אֶת הַטְּרַמְפּוֹלִינָה?",
@@ -273,7 +284,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-13",
@@ -283,7 +295,7 @@
   "idea": "Fluid in the inner ear causes dizziness after spinning",
   "he": [
    "למה מסתחררים?",
-   "בתוך האזן יש צנורות קטנטנים עם נוזל, שעוזרים לנו לשמר על שווי משקל. כשמסתובבים ועוצרים, הנוזל ממשיך לזוז, ונדמה שהעולם מסתובב. מתעמלות מתאמנות שנים כדי להתרגל לזה."
+   "בתוך האוזן יש צינורות קטנטנים עם נוזל, שעוזרים לנו לשמור על שיווי משקל. כשמסתובבים ועוצרים, הנוזל ממשיך לזוז, ונדמה שהעולם מסתובב. מתעמלות מתאמנות שנים כדי להתרגל לזה."
   ],
   "hn": [
    "לָמָּה מִסְתַּחְרְרִים?",
@@ -296,7 +308,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-14",
@@ -305,8 +318,8 @@
   "topic": "gymnastics",
   "idea": "The rhythmic gymnastics ribbon is 6 metres long",
   "he": [
-   "סרט של ששה מטר",
-   "בהתעמלות אמנותית, הסרט שהמתעמלות מסובבות ארך 6 מטר. זה כמו שלושה מבגרים שוכבים בשורה, ואסור שהסרט יפל או יסתבך!"
+   "סרט של שישה מטר",
+   "בהתעמלות אמנותית, הסרט שהמתעמלות מסובבות ארוך 6 מטר. זה כמו שלושה מבוגרים שוכבים בשורה, ואסור שהסרט ייפול או יסתבך!"
   ],
   "hn": [
    "סֶרֶט שֶׁל שִׁשָּׁה מֶטֶר",
@@ -319,7 +332,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-15",
@@ -328,8 +342,8 @@
   "topic": "animals",
   "idea": "An octopus has three hearts and blue blood",
   "he": [
-   "שלושה לבבות ודם כחל",
-   "לתמנון יש שלושה לבבות, והדם שלו כחל! ויש לו עוד כשרון: הוא יכול לשנות צבע בתוך שניה."
+   "שלושה לבבות ודם כחול",
+   "לתמנון יש שלושה לבבות, והדם שלו כחול! ויש לו עוד כישרון: הוא יכול לשנות צבע בתוך שנייה."
   ],
   "hn": [
    "שְׁלוֹשָׁה לְבָבוֹת וְדָם כָּחֹל",
@@ -342,7 +356,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-16",
@@ -351,8 +366,8 @@
   "topic": "animals",
   "idea": "Sea otters hold hands while sleeping so they don't drift apart",
   "he": [
-   "יד ביד בזמן השנה",
-   "לוטרות ים ישנות על הגב, צפות על המים. לפעמים הן מחזיקות ידים, כדי שהגלים לא ירחיקו אותן זו מזו."
+   "יד ביד בזמן השינה",
+   "לוטרות ים ישנות על הגב, צפות על המים. לפעמים הן מחזיקות ידיים, כדי שהגלים לא ירחיקו אותן זו מזו."
   ],
   "hn": [
    "יָד בְּיָד בִּזְמַן הַשֵּׁנָה",
@@ -365,7 +380,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-17",
@@ -374,8 +390,8 @@
   "topic": "animals",
   "idea": "Flamingos are born grey and turn pink from their food; thousands live in the Tagus estuary",
   "he": [
-   "למה הפלמינגו ורד?",
-   "פלמינגו נולד אפר! הוא נעשה ורד בגלל מה שהוא אוכל: סרטנים זעירים ואצות מלאות צבע. אלפי פלמינגו חיים בשפך נהר טז׳ו, ליד ליסבון."
+   "למה הפלמינגו ורוד?",
+   "פלמינגו נולד אפור! הוא נעשה ורוד בגלל מה שהוא אוכל: סרטנים זעירים ואצות מלאות צבע. אלפי פלמינגו חיים בשפך נהר טז׳ו, ליד ליסבון."
   ],
   "hn": [
    "לָמָּה הַפְלָמִינְגוֹ וָרֹד?",
@@ -388,7 +404,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-18",
@@ -397,8 +414,8 @@
   "topic": "animals",
   "idea": "Butterflies taste with their feet",
   "he": [
-   "טועמים עם הרגלים",
-   "פרפרים טועמים עם הרגלים! כשפרפר נוחת על פרח, הוא מיד יודע אם כדאי לו להשאר שם."
+   "טועמים עם הרגליים",
+   "פרפרים טועמים עם הרגליים! כשפרפר נוחת על פרח, הוא מיד יודע אם כדאי לו להישאר שם."
   ],
   "hn": [
    "טוֹעֲמִים עִם הָרַגְלַיִם",
@@ -411,7 +428,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-19",
@@ -420,8 +438,8 @@
   "topic": "animals",
   "idea": "Elephants cannot jump but sense vibrations through their feet",
   "he": [
-   "החיה שלא יכולה לקפץ",
-   "פיל בוגר שוקל כמו כמה מכוניות, והוא לא יכול לקפץ. אבל הוא מרגיש רעידות דרך כפות הרגלים, וכך ״שומע״ פילים אחרים ממרחק!"
+   "החיה שלא יכולה לקפוץ",
+   "פיל בוגר שוקל כמו כמה מכוניות, והוא לא יכול לקפוץ. אבל הוא מרגיש רעידות דרך כפות הרגליים, וכך ״שומע״ פילים אחרים ממרחק!"
   ],
   "hn": [
    "הַחַיָּה שֶׁלֹּא יְכוֹלָה לִקְפֹּץ",
@@ -434,7 +452,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-20",
@@ -444,7 +463,7 @@
   "idea": "Cats twist in the air to land on their feet (righting reflex)",
   "he": [
    "החתול המתעמל",
-   "כשחתול נופל, הוא מסובב את הגוף באויר ונוחת על הרגלים, כמו מתעמל. הוא לומד את זה כבר כשהוא גור קטן."
+   "כשחתול נופל, הוא מסובב את הגוף באוויר ונוחת על הרגליים, כמו מתעמל. הוא לומד את זה כבר כשהוא גור קטן."
   ],
   "hn": [
    "הֶחָתוּל הַמִּתְעַמֵּל",
@@ -457,7 +476,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-21",
@@ -466,8 +486,8 @@
   "topic": "animals",
   "idea": "Koalas sleep up to 20 hours a day",
   "he": [
-   "אלוף השנה",
-   "קואלה ישן עד 20 שעות ביום! העלים שהוא אוכל נותנים מעט מאוד אנרגיה, אז הוא חוסך כח."
+   "אלוף השינה",
+   "קואלה ישן עד 20 שעות ביום! העלים שהוא אוכל נותנים מעט מאוד אנרגיה, אז הוא חוסך כוח."
   ],
   "hn": [
    "אַלּוּף הַשֵּׁנָה",
@@ -480,7 +500,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-22",
@@ -489,8 +510,8 @@
   "topic": "space",
   "idea": "A day on Venus is longer than its year",
   "he": [
-   "יום ארך משנה",
-   "בכוכב הלכת נגה, יום אחד ארך יותר משנה שלמה! הוא מסתובב סביב עצמו כל כך לאט, שהוא מספיק להקיף את השמש קדם."
+   "יום ארוך משנה",
+   "בכוכב הלכת נוגה, יום אחד ארוך יותר משנה שלמה! הוא מסתובב סביב עצמו כל כך לאט, שהוא מספיק להקיף את השמש קודם."
   ],
   "hn": [
    "יוֹם אָרֹךְ מִשָּׁנָה",
@@ -503,7 +524,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-23",
@@ -513,7 +535,7 @@
   "idea": "Footprints on the Moon can last millions of years",
   "he": [
    "טביעות רגל שלא נעלמות",
-   "על הירח אין רוח ואין גשם. לכן טביעות הרגלים של האסטרונאוטים יכולות להשאר שם מיליוני שנים."
+   "על הירח אין רוח ואין גשם. לכן טביעות הרגליים של האסטרונאוטים יכולות להישאר שם מיליוני שנים."
   ],
   "hn": [
    "טְבִיעוֹת רֶגֶל שֶׁלֹּא נֶעֱלָמוֹת",
@@ -526,7 +548,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-24",
@@ -549,7 +572,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-25",
@@ -559,7 +583,7 @@
   "idea": "Astronauts grow a few centimetres taller in space",
   "he": [
    "מתארכים בחלל",
-   "בחלל כמעט אין כח משיכה שלוחץ על הגב, אז האסטרונאוטים גבוהים בכמה סנטימטרים. כשהם חוזרים לכדור הארץ, הם מתקצרים בחזרה."
+   "בחלל כמעט אין כוח משיכה שלוחץ על הגב, אז האסטרונאוטים גבוהים בכמה סנטימטרים. כשהם חוזרים לכדור הארץ, הם מתקצרים בחזרה."
   ],
   "hn": [
    "מִתְאָרְכִים בֶּחָלָל",
@@ -572,7 +596,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-26",
@@ -582,7 +607,7 @@
   "idea": "Saturn would float in water because it is less dense",
   "he": [
    "כוכב שצף",
-   "שבתאי עשוי בעקר מגזים קלים. אם היתה אמבטיה ענקית מספיק, הוא היה צף בה!"
+   "שבתאי עשוי בעיקר מגזים קלים. אם הייתה אמבטיה ענקית מספיק, הוא היה צף בה!"
   ],
   "hn": [
    "כּוֹכָב שֶׁצָּף",
@@ -595,7 +620,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-27",
@@ -618,7 +644,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-28",
@@ -628,7 +655,7 @@
   "idea": "Mars is red because of rust and has the biggest volcano in the Solar System",
   "he": [
    "כוכב חלוד",
-   "מאדים אדם כי האדמה שלו מלאה בחלדה, כמו של מסמר ישן. ויש בו את הר הגעש הגדול ביותר בכל מערכת השמש."
+   "מאדים אדום כי האדמה שלו מלאה בחלודה, כמו של מסמר ישן. ויש בו את הר הגעש הגדול ביותר בכל מערכת השמש."
   ],
   "hn": [
    "כּוֹכָב חָלוּד",
@@ -641,7 +668,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-29",
@@ -651,7 +679,7 @@
   "idea": "You cannot tickle yourself because your brain predicts it",
   "he": [
    "למה אי אפשר לדגדג את עצמנו?",
-   "המח יודע מראש מה היד שלכם עומדת לעשות, ולכן הוא לא מפתע. דגדוג עובד רק כשהוא מפתיע!"
+   "המוח יודע מראש מה היד שלכם עומדת לעשות, ולכן הוא לא מופתע. דגדוג עובד רק כשהוא מפתיע!"
   ],
   "hn": [
    "לָמָּה אִי אֶפְשָׁר לְדַגְדֵּג אֶת עַצְמֵנוּ?",
@@ -664,7 +692,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-30",
@@ -674,7 +703,7 @@
   "idea": "Babies have about 300 bones, adults 206",
   "he": [
    "לתינוקות יש יותר עצמות",
-   "תינוק נולד עם בערך 300 עצמות, ולמבגר יש רק 206. לאן הן נעלמו? כשגדלים, חלק מהעצמות מתחברות זו לזו."
+   "תינוק נולד עם בערך 300 עצמות, ולמבוגר יש רק 206. לאן הן נעלמו? כשגדלים, חלק מהעצמות מתחברות זו לזו."
   ],
   "hn": [
    "לְתִינוֹקוֹת יֵשׁ יוֹתֵר עֲצָמוֹת",
@@ -687,7 +716,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-31",
@@ -710,7 +740,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-32",
@@ -719,8 +750,8 @@
   "topic": "body",
   "idea": "The stomach protects itself from its own acid with mucus and renews its lining",
   "he": [
-   "הקבה שלא מעכלת את עצמה",
-   "בקבה יש חמצה כל כך חזקה, שהיא מפרקת את האכל. כדי להגן על עצמה, הקבה מתכסה בריר ומחדשת את הדפן שלה כל כמה ימים."
+   "הקיבה שלא מעכלת את עצמה",
+   "בקיבה יש חומצה כל כך חזקה, שהיא מפרקת את האוכל. כדי להגן על עצמה, הקיבה מתכסה בריר ומחדשת את הדופן שלה כל כמה ימים."
   ],
   "hn": [
    "הַקֵּבָה שֶׁלֹּא מְעַכֶּלֶת אֶת עַצְמָהּ",
@@ -733,7 +764,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-33",
@@ -743,7 +775,7 @@
   "idea": "Fingerprints are unique, even for identical twins",
   "he": [
    "אצבעות שאין לאף אחד אחר",
-   "לאף אחד בעולם אין טביעות אצבעות כמו שלכם, אפלו לא לתאומים זהים. הן נוצרו עוד לפני שנולדתם."
+   "לאף אחד בעולם אין טביעות אצבעות כמו שלכם, אפילו לא לתאומים זהים. הן נוצרו עוד לפני שנולדתם."
   ],
   "hn": [
    "אֶצְבָּעוֹת שֶׁאֵין לְאַף אֶחָד אַחֵר",
@@ -756,7 +788,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-34",
@@ -765,8 +798,8 @@
   "topic": "body",
   "idea": "You are about 1 cm taller in the morning",
   "he": [
-   "גבוהים יותר בבקר",
-   "בבקר אתם גבוהים בערך סנטימטר יותר מאשר בערב. במשך היום, הכריות הרכות שבין החליות בגב נלחצות קצת."
+   "גבוהים יותר בבוקר",
+   "בבוקר אתם גבוהים בערך סנטימטר יותר מאשר בערב. במשך היום, הכריות הרכות שבין החוליות בגב נלחצות קצת."
   ],
   "hn": [
    "גְּבוֹהִים יוֹתֵר בַּבֹּקֶר",
@@ -779,7 +812,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-35",
@@ -788,8 +822,8 @@
   "topic": "dinos",
   "idea": "Birds are living dinosaurs; chickens are relatives of T. rex",
   "he": [
-   "התרנגלת קרובת משפחה של טי־רקס",
-   "הצפרים הן בעצם דינוזאורים ששרדו עד היום. כלומר, לתרנגלת ולטירנוזאורוס רקס יש אבות קדמונים משתפים!"
+   "התרנגולת קרובת משפחה של טי-רקס",
+   "הציפורים הן בעצם דינוזאורים ששרדו עד היום. כלומר, לתרנגולת ולטירנוזאורוס רקס יש אבות קדמונים משותפים!"
   ],
   "hn": [
    "הַתַּרְנְגֹלֶת קְרוֹבַת מִשְׁפָּחָה שֶׁל טִי־רֶקְס",
@@ -802,7 +836,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-36",
@@ -812,7 +847,7 @@
   "idea": "Lourinhã in Portugal has dinosaur fossils and eggs with embryos",
   "he": [
    "דינוזאורים ממש קרוב אליכם",
-   "ליד העירה לוריניאן, בערך שעה נסיעה מסינטרה, מצאו הרבה מאבנים של דינוזאורים, ואפלו ביצים עם עברים בפנים. דינוזאור אחד נקרא על שם העירה, ויש שם גם פארק דינוזאורים!"
+   "ליד העיירה לוריניאן, בערך שעה נסיעה מסינטרה, מצאו הרבה מאובנים של דינוזאורים, ואפילו ביצים עם עוברים בפנים. דינוזאור אחד נקרא על שם העיירה, ויש שם גם פארק דינוזאורים!"
   ],
   "hn": [
    "דִּינוֹזָאוּרִים מַמָּשׁ קָרוֹב אֲלֵיכֶם",
@@ -825,7 +860,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-37",
@@ -834,8 +870,8 @@
   "topic": "dinos",
   "idea": "T. rex had tiny arms but one of the strongest bites of any land animal",
   "he": [
-   "ידים קטנות, נשיכה ענקית",
-   "לטי־רקס היו ידים קצרות מאוד בשביל הגדל שלו. אבל הנשיכה שלו היתה מהחזקות ביותר שהיו אי פעם לחיה על היבשה."
+   "ידיים קטנות, נשיכה ענקית",
+   "לטי-רקס היו ידיים קצרות מאוד בשביל הגודל שלו. אבל הנשיכה שלו הייתה מהחזקות ביותר שהיו אי פעם לחיה על היבשה."
   ],
   "hn": [
    "יָדַיִם קְטַנּוֹת, נְשִׁיכָה עֲנָקִית",
@@ -848,7 +884,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-38",
@@ -858,7 +895,7 @@
   "idea": "Many dinosaurs had feathers and scientists found some of their colours",
   "he": [
    "דינוזאורים עם נוצות",
-   "להרבה דינוזאורים היו נוצות, כמו לצפרים. מדענים גלו אפלו את הצבע של חלק מהם, בעזרת מיקרוסקופ."
+   "להרבה דינוזאורים היו נוצות, כמו לציפורים. מדענים גילו אפילו את הצבע של חלק מהם, בעזרת מיקרוסקופ."
   ],
   "hn": [
    "דִּינוֹזָאוּרִים עִם נוֹצוֹת",
@@ -871,7 +908,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-39",
@@ -880,8 +918,8 @@
   "topic": "dinos",
   "idea": "Argentinosaurus was about as long as three buses",
   "he": [
-   "ארך כמו שלושה אוטובוסים",
-   "הארג׳נטינוזאורוס היה אחד הדינוזאורים הגדולים ביותר. הוא היה ארך כמעט כמו שלושה אוטובוסים בשורה, ואכל רק צמחים."
+   "ארוך כמו שלושה אוטובוסים",
+   "הארגנטינוזאורוס היה אחד הדינוזאורים הגדולים ביותר. הוא היה ארוך כמעט כמו שלושה אוטובוסים בשורה, ואכל רק צמחים."
   ],
   "hn": [
    "אָרֹךְ כְּמוֹ שְׁלוֹשָׁה אוֹטוֹבּוּסִים",
@@ -894,7 +932,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-40",
@@ -904,7 +943,7 @@
   "idea": "T. rex lived closer in time to us than to Stegosaurus",
   "he": [
    "מי קרוב יותר?",
-   "הסטגוזאורוס חי הרבה מיליוני שנים לפני הטי־רקס. הפער כל כך גדול, שהטי־רקס חי קרוב יותר לזמן שלנו מאשר לזמן של הסטגוזאורוס!"
+   "הסטגוזאורוס חי הרבה מיליוני שנים לפני הטי-רקס. הפער כל כך גדול, שהטי-רקס חי קרוב יותר לזמן שלנו מאשר לזמן של הסטגוזאורוס!"
   ],
   "hn": [
    "מִי קָרוֹב יוֹתֵר?",
@@ -917,7 +956,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-41",
@@ -927,7 +967,7 @@
   "idea": "Nazaré in Portugal has some of the biggest waves ever surfed, over 26 m",
   "he": [
    "הגלים הגבוהים בעולם",
-   "בנזרה, בחוף פורטוגל, גולשים רכבו על כמה מהגלים הגבוהים ביותר אי פעם: יותר מעשרים וששה מטר, כמו בנין של שמונה קומות!"
+   "בנזרה, בחוף פורטוגל, גולשים רכבו על כמה מהגלים הגבוהים ביותר אי פעם: יותר מעשרים ושישה מטר, כמו בניין של שמונה קומות!"
   ],
   "hn": [
    "הַגַּלִּים הַגְּבוֹהִים בָּעוֹלָם",
@@ -940,7 +980,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-42",
@@ -963,7 +1004,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-43",
@@ -973,7 +1015,7 @@
   "idea": "Lightning is about five times hotter than the surface of the Sun",
   "he": [
    "חם יותר מהשמש",
-   "ברק חם פי חמשה מפני השמש! החם גורם לאויר להתרחב בבת אחת, וזה הרעם שאנחנו שומעים."
+   "ברק חם פי חמישה מפני השמש! החום גורם לאוויר להתתרחב בבת אחת, וזה הרעם שאנחנו שומעים."
   ],
   "hn": [
    "חַם יוֹתֵר מֵהַשֶּׁמֶשׁ",
@@ -986,7 +1028,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-44",
@@ -996,7 +1039,7 @@
   "idea": "Mauna Kea is taller than Everest measured from its base on the sea floor",
   "he": [
    "ההר הגבוה באמת",
-   "כלם חושבים שהאורסט הוא ההר הגבוה ביותר. אבל אם מודדים מקרקעית הים, הר מאונה קאה בהואי גבוה יותר! רב ההר מתחת למים."
+   "כולם חושבים שהאוורסט הוא ההר הגבוה ביותר. אבל אם מודדים מקרקעית הים, הר מאונה קאה בהוואי גבוה יותר! רוב ההר מתחת למים."
   ],
   "hn": [
    "הָהָר הַגָּבוֹהַּ בֶּאֱמֶת",
@@ -1009,7 +1052,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-45",
@@ -1019,7 +1063,7 @@
   "idea": "The Dead Sea is the lowest place on land and so salty you float",
   "he": [
    "המקום הנמוך בעולם",
-   "ים המלח, בין ישראל לירדן, הוא המקום הנמוך ביותר על היבשה: יותר מארבע מאות מטר מתחת לפני הים. המים כל כך מלוחים, שקשה מאוד לשקע. הגוף פשוט צף!"
+   "ים המלח, בין ישראל לירדן, הוא המקום הנמוך ביותר על היבשה: יותר מארבע מאות מטר מתחת לפני הים. המים כל כך מלוחים, שקשה מאוד לשקוע. הגוף פשוט צף!"
   ],
   "hn": [
    "הַמָּקוֹם הַנָּמוּךְ בָּעוֹלָם",
@@ -1032,7 +1076,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-46",
@@ -1042,7 +1087,7 @@
   "idea": "Quinta da Regaleira in Sintra has a 27 m initiation well with a spiral staircase",
   "he": [
    "באר בלי מים בסינטרה",
-   "בקינטה דה רגלירה בסינטרה יש באר עמקה עם מדרגות בספירלה, עשרים ושבעה מטר למטה. היא לא נבנתה בשביל מים, אלא בשביל טקסים סודיים. בתחתית יש מנהרות נסתרות!"
+   "בקינטה דה רגלירה בסינטרה יש באר עמוקה עם מדרגות בספירלה, עשרים ושבעה מטר למטה. היא לא נבנתה בשביל מים, אלא בשביל טקסים סודיים. בתחתית יש מנהרות נסתרות!"
   ],
   "hn": [
    "בְּאֵר בְּלִי מַיִם בְּסִינְטְרָה",
@@ -1055,7 +1100,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-47",
@@ -1064,8 +1110,8 @@
   "topic": "food",
   "idea": "Bananas, tomatoes and grapes are berries; strawberries are not",
   "he": [
-   "מה משתף לבננה ולעגבניה?",
-   "לפי מדעני הצמחים, בננה, עגבניה וענב הם אותו סוג של פרי, שנקרא ענבה. והתות? הוא בכלל לא מהסוג הזה!"
+   "מה משותף לבננה ולעגבנייה?",
+   "לפי מדעני הצמחים, בננה, עגבנייה וענב הם אותו סוג של פרי, שנקרא ענבה. והתות? הוא בכלל לא מהסוג הזה!"
   ],
   "hn": [
    "מָה מְשֻׁתָּף לַבָּנָנָה וְלָעַגְבָנִיָּה?",
@@ -1078,7 +1124,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-48",
@@ -1088,7 +1135,7 @@
   "idea": "The Eiffel Tower grows about 15 cm taller in summer heat",
   "he": [
    "מגדל שגדל בקיץ",
-   "מגדל איפל בפריז עשוי מברזל, וברזל מתרחב בחם. בימים חמים בקיץ, המגדל גבוה בערך חמשה עשר סנטימטרים יותר!"
+   "מגדל אייפל בפריז עשוי מברזל, וברזל מתרחב בחום. בימים חמים בקיץ, המגדל גבוה בערך חמישה עשר סנטימטרים יותר!"
   ],
   "hn": [
    "מִגְדָּל שֶׁגָּדֵל בַּקַּיִץ",
@@ -1101,7 +1148,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-49",
@@ -1110,8 +1158,8 @@
   "topic": "food",
   "idea": "Honey found in ancient Egyptian tombs still looked edible",
   "he": [
-   "אכל שלא מתקלקל",
-   "ארכאולוגים מצאו דבש בן אלפי שנים בקברי מצרים העתיקה, והוא נראה כמעט כמו חדש. בדבש יש הרבה סכר ומעט מים, וחידקים לא מצליחים לחיות בו."
+   "אוכל שלא מתקלקל",
+   "ארכאולוגים מצאו דבש בן אלפי שנים בקברי מצרים העתיקה, והוא נראה כמעט כמו חדש. בדבש יש הרבה סוכר ומעט מים, וחיידקים לא מצליחים לחיות בו."
   ],
   "hn": [
    "אֹכֶל שֶׁלֹּא מִתְקַלְקֵל",
@@ -1124,7 +1172,8 @@
   "au": {},
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "seed-50",
@@ -1134,7 +1183,7 @@
   "idea": "More than 80% of the ocean is unexplored",
   "he": [
    "עולם שעוד לא ראינו",
-   "יותר משמונים אחוז מהאוקינוסים עוד לא נחקרו מקרוב. בכל שנה מגלים שם חיות חדשות שאף אחד לא ראה קדם."
+   "יותר משמונים אחוז מהאוקיינוסים עוד לא נחקרו מקרוב. בכל שנה מגלים שם חיות חדשות שאף אחד לא ראה קודם."
   ],
   "hn": [
    "עוֹלָם שֶׁעוֹד לֹא רָאִינוּ",
@@ -1144,10 +1193,13 @@
    "Um mundo por descobrir",
    "Mais de 80% dos oceanos ainda não foram explorados de perto. Todos os anos descobrem-se lá animais novos que ninguém tinha visto."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-50-he.ogg"
+  },
   "img": null,
   "src": null,
-  "origin": "seed"
+  "origin": "seed",
+  "spelled": true
  },
  {
   "id": "20261209-s-0741",
@@ -1167,7 +1219,9 @@
    "Olhos virados para dois lados!",
    "Sabias que o camaleão consegue mexer cada olho para um lado diferente ao mesmo tempo? Um olho pode olhar para cima e o outro para baixo! Assim ele vê tudo à sua volta, como se tivesse duas pequenas câmaras na cabeça."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/20261209-s-0741-he.ogg"
+  },
   "img": {
    "src": "img/20261209-s-0741.jpg",
    "href": "https://en.wikipedia.org/wiki/Chameleon"
@@ -1198,7 +1252,9 @@
    "Um canguru do tamanho de feijão!",
    "Sabias que quando um bebé canguru nasce, ele é minúsculo? Tem apenas o tamanho de um grão de feijão! Logo a seguir, ele sobe sozinho para a bolsa quentinha da mãe para continuar a crescer protegido."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/20261209-s-60f7-he.ogg"
+  },
   "img": {
    "src": "img/20261209-s-60f7.jpg",
    "href": "https://en.wikipedia.org/wiki/Kangaroo"
@@ -1229,7 +1285,9 @@
    "Os anéis brilhantes de Saturno",
    "Se olhares para o planeta Saturno, vais ver anéis lindos à volta dele. Sabias que são feitos de pedaços de gelo a flutuar? Alguns são pequeninos como grãos de areia e outros são grandes como carros!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/20261209-s-c832-he.ogg"
+  },
   "img": {
    "src": "img/20261209-s-c832.jpg",
    "href": "https://en.wikipedia.org/wiki/Rings_of_Saturn"
@@ -1260,7 +1318,9 @@
    "A tempestade gigante de Júpiter",
    "Sabias que no planeta Júpiter existe uma tempestade vermelha gigante que nunca para de girar? Ela é tão enorme que o nosso planeta Terra inteiro caberia lá dentro! Imagina um redemoinho maior do que o mundo onde vives."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/20261209-s-e66f-he.ogg"
+  },
   "img": {
    "src": "img/20261209-s-e66f.png",
    "href": "https://en.wikipedia.org/wiki/Great_Red_Spot"
@@ -1667,6 +1727,237 @@
   },
   "quote": "The humphead parrotfish can produce 90 kg (200 lb) of sand each year.",
   "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261210-s-dea6",
+  "at": "2026-12-10",
+  "age": "small",
+  "topic": "body",
+  "idea": "The smallest bone in the human body is the stapes inside the ear, measuring only about 2 to 3 millimetres.",
+  "he": [
+   "איפה מתחבאת העצם הכי קטנה?",
+   "ידעתם שבתוך האוזן שלכם יש עצם זעירה במיוחד? קוראים לה ארכוף, והיא העצם הכי קטנה בכל הגוף. האורך שלה הוא רק 2 עד 3 מילימטרים, ממש יותר קטנה מגרגר אורז!"
+  ],
+  "hn": [
+   "אֵיפֹה מִתְחַבֵּאת הָעֶצֶם הֲכִי קְטַנָּה?",
+   "יְדַעְתֶּם שֶׁבְּתוֹךְ הָאוֹזֶן שֶׁלָּכֶם יֵשׁ עֶצֶם זְעִירָה בִּמְיוּחָד? קוֹרְאִים לָהּ אַרְכּוֹף, וְהִיא הָעֶצֶם הֲכִי קְטַנָּה בְּכָל הַגּוּף. הָאוֹרֶךְ שֶׁלָּהּ הוּא רַק 2 עַד 3 מִילִימֶטְרִים, מַמָּשׁ יוֹתֵר קְטַנָּה מִגַּרְגֵּר אוֹרֶז!"
+  ],
+  "pt": [
+   "O osso mais pequeno do corpo!",
+   "Sabias que tens um osso minúsculo dentro do teu ouvido? Chama-se estribo e é o mais pequeno de todo o corpo humano. Mede apenas 2 a 3 milímetros e é ainda mais pequeno do que um grão de arroz!"
+  ],
+  "au": {
+   "he": "audio/20261210-s-dea6-he.ogg"
+  },
+  "img": {
+   "src": "img/20261210-s-dea6.png",
+   "href": "https://en.wikipedia.org/wiki/Stapes"
+  },
+  "src": {
+   "title": "Stapes",
+   "url": "https://en.wikipedia.org/wiki/Stapes"
+  },
+  "quote": "The stapes is the third bone of the three ossicles in the middle ear and the smallest in the human body. It measures roughly 2 to 3 mm",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261210-s-bf3c",
+  "at": "2026-12-10",
+  "age": "small",
+  "topic": "football",
+  "idea": "Yellow and red penalty cards were invented by a referee inspired by traffic lights so players speaking any language could understand.",
+  "he": [
+   "למה יש כרטיסים בכדורגל?",
+   "ראיתם פעם שופט כדורגל מניף כרטיס צהוב או אדום? שופט חכם המציא את הכרטיסים האלה בהשראת רמזורים ברחוב. ככה כל השחקנים מבינים את הסימן מיד, בדיוק כמו נהגים שעוצרים באור אדום!"
+  ],
+  "hn": [
+   "לָמָּה יֵשׁ כַּרְטִיסִים בְּכַדּוּרֶגֶל?",
+   "רְאִיתֶם פַּעַם שׁוֹפֵט כַּדּוּרֶגֶל מֵנִיף כַּרְטִיס צָהוֹב אוֹ אָדוֹם? שׁוֹפֵט חָכָם הִמְצִיא אֶת הַכַּרְטִיסִים הָאֵלֶּה בְּהַשְׁרָאַת רַמְזוֹרִים בָּרְחוֹב. כָּכָה כָּל הַשַּׂחְקָנִים מְבִינִים אֶת הַסִּימָן מִיָּד, בְּדִיּוּק כְּמוֹ נַהָגִים שֶׁעוֹצְרִים בְּאוֹר אָדוֹם!"
+  ],
+  "pt": [
+   "Cartões de futebol e semáforos!",
+   "Já viste um árbitro de futebol mostrar um cartão amarelo ou vermelho? Um árbitro teve essa ideia ao olhar para os semáforos na rua. Assim, jogadores de qualquer país percebem logo o aviso, tal como os carros que param no sinal vermelho!"
+  ],
+  "au": {
+   "he": "audio/20261210-s-bf3c-he.ogg"
+  },
+  "img": {
+   "src": "img/20261210-s-bf3c.jpg",
+   "href": "https://en.wikipedia.org/wiki/Penalty_card"
+  },
+  "src": {
+   "title": "Penalty card",
+   "url": "https://en.wikipedia.org/wiki/Penalty_card"
+  },
+  "quote": "Aston realised that a colour-coding scheme based on the same principle as used on traffic lights (yellow – stop if safe to do so, red – stop) would transcend language barriers and make it clear that a player had been cautioned or expelled.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261210-s-4c12",
+  "at": "2026-12-10",
+  "age": "small",
+  "topic": "earth",
+  "idea": "Deep underground in Mexico, the Cave of the Crystals contains giant crystals that reach up to 11.4 metres in length.",
+  "he": [
+   "מערת קריסטלי הענק במקסיקו!",
+   "עמוק באדמה במקסיקו, מתחבאת מערה עם קריסטלים ענקיים. הקריסטל הכי ארוך שם מגיע לאורך 11.4 מטרים, ממש בגודל של אוטובוס שלם! דמיינו שאתם צועדים בתוך ארמון קסום ומנצנץ."
+  ],
+  "hn": [
+   "מְעָרַת קְרִיסְטָלֵי הָעֲנָק בְּמֶקְסִיקוֹ!",
+   "עָמֹק בָּאֲדָמָה בְּמֶקְסִיקוֹ, מִתְחַבֵּאת מְעָרָה עִם קְרִיסְטָלִים עֲנָקִיִּים. הַקְּרִיסְטָל הֲכִי אָרֹךְ שָׁם מַגִּיעַ לְאֹרֶךְ 11.4 מֶטְרִים, מַמָּשׁ בְּגֹדֶל שֶׁל אוֹטוֹבּוּס שָׁלֵם! דַּמְיְנוּ שֶׁאַתֶּם צוֹעֲדִים בְּתוֹךְ אַרְמוֹן קָסוּם וּמְנַצְנֵץ."
+  ],
+  "pt": [
+   "A gruta dos cristais gigantes!",
+   "No fundo da terra, no México, existe uma gruta cheia de cristais gigantes. O maior deles mede 11,4 metros de comprimento, quase do tamanho de um autocarro! Imagina que estás a caminhar num castelo brilhante feito de pedra."
+  ],
+  "au": {
+   "he": "audio/20261210-s-4c12-he.ogg"
+  },
+  "img": {
+   "src": "img/20261210-s-4c12.jpg",
+   "href": "https://en.wikipedia.org/wiki/Cave_of_the_Crystals"
+  },
+  "src": {
+   "title": "Cave of the Crystals",
+   "url": "https://en.wikipedia.org/wiki/Cave_of_the_Crystals"
+  },
+  "quote": "The chamber contains giant selenite crystals (gypsum, CaSO4 · 2 H2O), some of the largest natural crystals ever found. The largest is 11.4 metres (37 ft)",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261210-s-7c4a",
+  "at": "2026-12-10",
+  "age": "small",
+  "topic": "earth",
+  "idea": "A moonbow is a rare rainbow that appears in the night sky, produced by moonlight instead of direct sunlight.",
+  "he": [
+   "קשת בלילה מאור הירח?",
+   "האם ראיתם פעם קשת בשמי הלילה? קשת ירח היא תופעה נדירה שנוצרת מאור הירח במקום מאור השמש. היא נראית ממש כמו קשת רגילה, אבל מופיעה רק כשיש ירח מלא וטיפות מים באוויר!"
+  ],
+  "hn": [
+   "קֶשֶׁת בַּלַּיְלָה מֵאוֹר הַיָּרֵחַ?",
+   "הַאִם רְאִיתֶם פַּעַם קֶשֶׁת בִּשְׁמֵי הַלַּיְלָה? קֶשֶׁת יָרֵחַ הִיא תּוֹפָעָה נְדִירָה שֶׁנּוֹצֶרֶת מֵאוֹר הַיָּרֵחַ בִּמְקוֹם מֵאוֹר הַשֶּׁמֶשׁ. הִיא נִרְאֵית מַמָּשׁ כְּמוֹ קֶשֶׁת רְגִילָה, אֲבָל מוֹפִיעָה רַק כְּשֶׁיֵּשׁ יָרֵחַ מָלֵא וְטִפּוֹת מַיִם בָּאֲוִיר!"
+  ],
+  "pt": [
+   "Um arco-íris a brilhar à noite?",
+   "Já viste um arco-íris no céu escuro? O arco-íris lunar é muito raro e aparece graças à luz da Lua, em vez do Sol. É tão bonito como um arco-íris normal, mas só surge quando a Lua está cheia e há chuva no ar!"
+  ],
+  "au": {
+   "he": "audio/20261210-s-7c4a-he.ogg"
+  },
+  "img": {
+   "src": "img/20261210-s-7c4a.jpg",
+   "href": "https://en.wikipedia.org/wiki/Moonbow"
+  },
+  "src": {
+   "title": "Moonbow",
+   "url": "https://en.wikipedia.org/wiki/Moonbow"
+  },
+  "quote": "A moonbow (also known as a moon rainbow or lunar rainbow) is a rainbow produced by moonlight rather than direct sunlight.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261210-b-8cde",
+  "at": "2026-12-10",
+  "age": "big",
+  "topic": "dinos",
+  "idea": "The dinosaur Miragaia, discovered in Portugal, had the longest neck of any known stegosaur, made up of at least 17 neck vertebrae.",
+  "he": [
+   "הסטגוזאור עם הצוואר הכי ארוך!",
+   "כשאתם חושבים על סטגוזאור, אתם בטח מדמיינים דינוזאור משוריין עם צוואר קצר. אבל בפורטוגל גילו חוקרים את המירגאיה, סטגוזאור מיוחד במינו. בצוואר הארוך שלו היו לפחות 17 חוליות, ממש כמו ג'ירפה ענקית עם לוחות שריון על הגב. היו לו אפילו יותר עצמות צוואר מרוב הדינוזאורים הענקיים בעלי צוואר ארוך!"
+  ],
+  "hn": [
+   "הַסְּטֶגּוֹזָאוּר עִם הַצַּוָּאר הֲכִי אָרֹךְ!",
+   "כְּשֶׁאַתֶּם חוֹשְׁבִים עַל סְטֶגּוֹזָאוּר, אַתֶּם בֶּטַח מְדַמְיְנִים דִּינוֹזָאוּר מְשֻׁרְיָן עִם צַוָּאר קָצָר. אֲבָל בְּפוֹרְטוּגָל גִּלּוּ חוֹקְרִים אֶת הַמִּירָגָאיָה, סְטֶגּוֹזָאוּר מְיֻחָד בְּמִינוֹ. בַּצַּוָּאר הָאָרֹךְ שֶׁלּוֹ הָיוּ לְפָחוֹת 17 חֻלְיוֹת, מַמָּשׁ כְּמוֹ גִ'ירָפָה עֲנָקִית עִם לוּחוֹת שִׁרְיוֹן עַל הַגַּב. הָיוּ לוֹ אֲפִילּוּ יוֹתֵר עַצְמוֹת צַוָּאר מֵרֹב הַדִּינוֹזָאוּרִים הָעֲנָקִיִּים בַּעֲלֵי צַוָּאר אָרֹךְ!"
+  ],
+  "pt": [
+   "O estegossauro de pescoço comprido!",
+   "Quando pensas num estegossauro, imaginas logo um dinossauro com placas nas costas e um pescoço curto, certo? Mas em Portugal foi descoberto o Miragaia, um estegossauro muito diferente! O pescoço dele tinha pelo menos 17 vértebras, quase como se fosse uma girafa com espigões. Tinha até mais ossos no pescoço do que a maioria dos maiores dinossauros pescoçudos!"
+  ],
+  "au": {
+   "he": "audio/20261210-b-8cde-he.ogg"
+  },
+  "img": {
+   "src": "img/20261210-b-8cde.jpg",
+   "href": "https://en.wikipedia.org/wiki/Miragaia_longicollum"
+  },
+  "src": {
+   "title": "Miragaia longicollum",
+   "url": "https://en.wikipedia.org/wiki/Miragaia_longicollum"
+  },
+  "quote": "Miragaia has the longest neck known for any stegosaurian, which included at least seventeen vertebrae.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261210-b-681b",
+  "at": "2026-12-10",
+  "age": "big",
+  "topic": "ocean",
+  "idea": "The mimic octopus can protect itself from predators by changing its colour and shape to impersonate creatures like a flatfish, a lionfish, or a sea snake.",
+  "he": [
+   "תמנון שהוא שחקן בתיאטרון?",
+   "הכירו את תמנון החקיין, אחד היצורים הכי מדהימים בים! כדי להתחמק מטורפים, הוא משנה את צבעו ומעקם את גופו הגמיש לצורות של חיות אחרות. הוא יודע להיראות בדיוק כמו דג זהרון קוצני, דג שטוח ואפילו נחש ים מפוספס. זה ממש כמו ללבוש תחפושת של גיבור-על ברגע!"
+  ],
+  "hn": [
+   "תַּמְנוּן שֶׁהוּא שַׂחְקָן בְּתֵיאַטְרוֹן?",
+   "הַכִּירוּ אֶת תַּמְנוּן הַחַקְיָן, אֶחָד הַיְּצוּרִים הֲכִי מַדְהִימִים בַּיָּם! כְּדֵי לְהִתְחַמֵּק מִטּוֹרְפִים, הוּא מְשַׁנֶּה אֶת צִבְעוֹ וּמְעַקֵּם אֶת גּוּפוֹ הַגָּמִישׁ לְצוּרוֹת שֶׁל חַיּוֹת אַחֲרוֹת. הוּא יוֹדֵעַ לְהֵרָאוֹת בְּדִיּוּק כְּמוֹ דַּג זַהֲרוֹן קוֹצָנִי, דַּג שָׁטוּחַ וַאֲפִלּוּ נְחַשׁ יָם מְפֻסְפָּס. זֶה מַמָּשׁ כְּמוֹ לִלְבֹּשׁ תַּחְפֹּשֶׂת שֶׁל גִּבּוֹר-עַל בְּרֶגַע!"
+  ],
+  "pt": [
+   "Um polvo mestre dos disfarces?",
+   "Conhece o polvo-mímico, um dos animais mais surpreendentes dos oceanos! Para escapar aos predadores, ele muda de cor e molda o seu corpo elástico para imitar outras criaturas marinhas. Consegue transformar-se num peixe-leão cheio de espinhos, num peixe-chato e até numa serpente-do-mar às riscas. É tão incrível como vestires um disfarce de super-herói num instante!"
+  ],
+  "au": {
+   "he": "audio/20261210-b-681b-he.ogg"
+  },
+  "img": {
+   "src": "img/20261210-b-681b.jpg",
+   "href": "https://en.wikipedia.org/wiki/Mimic_octopus"
+  },
+  "src": {
+   "title": "Mimic octopus",
+   "url": "https://en.wikipedia.org/wiki/Mimic_octopus"
+  },
+  "quote": "Among the animals mimicked are lionfish (the octopus holds its arms out radially to mimic the fish's spines), sea snake (hiding 6 of its arms, it holds the remaining 2 parallel to each other), jellyfish (by inflating its mantle and trailing its arms behind it), and zebra sole",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261210-b-732e",
+  "at": "2026-12-10",
+  "age": "big",
+  "topic": "football",
+  "idea": "The Estádio Municipal de Braga in Portugal was carved from a rock quarry, so it has spectator stands on only two sides and a rock wall behind one goal.",
+  "he": [
+   "אצטדיון כדורגל חצוב בסלע?",
+   "הידעתם שיש בפורטוגל אצטדיון כדורגל שנחצב ישירות מתוך מחצבת סלע ענקית? קוראים לו האצטדיון העירוני של בראגה, ובגלל מבנה ההר יש בו יציעים רק בשני צדדים של המגרש. מאחורי אחד השערים אין מושבים בכלל, אלא קיר סלע עצום ומרשים. לשחק שם זה כמעט כמו להבקיע שער בתוך מערה ענקית פתוחה לשמיים!"
+  ],
+  "hn": [
+   "אִצְטַדְיוֹן כַּדּוּרֶגֶל חָצוּב בְּסֶלַע?",
+   "הֲיְדַעְתֶּם שֶׁיֵּשׁ בְּפוֹרְטוּגָל אִצְטַדְיוֹן כַּדּוּרֶגֶל שֶׁנֶּחְצַב יְשִׁירוֹת מִתּוֹךְ מַחְצֶבֶת סֶלַע עֲנָקִית? קוֹרְאִים לוֹ הָאִצְטַדְיוֹן הָעִירוֹנִי שֶׁל בְּרָאגָה, וּבִגְלַל מִבְנֵה הָהָר יֵשׁ בּוֹ יְצִיעִים רַק בִּשְׁנֵי צְדָדִים שֶׁל הַמִּגְרָשׁ. מֵאַחֲרֵי אֶחָד הַשְּׁעָרִים אֵין מוֹשָׁבִים בִּכְלָל, אֶלָּא קִיר סֶלַע עָצוּם וּמַרְשִׁים. לְשַׂחֵק שָׁם זֶה כִּמְעַט כְּמוֹ לְהַבְקִיעַ שַׁעַר בְּתוֹךְ מְעָרָה עֲנָקִית פְּתוּחָה לַשָּׁמַיִם!"
+  ],
+  "pt": [
+   "Um estádio dentro da rocha?",
+   "Sabias que em Portugal existe um estádio de futebol construído numa antiga pedreira? É o Estádio Municipal de Braga, e tem bancadas para os adeptos apenas em dois lados do relvado. Atrás de uma das balizas não há bancada nenhuma, mas sim uma enorme parede de rocha natural! Jogar ali e marcar um golo deve parecer como jogar no meio de uma montanha."
+  ],
+  "au": {
+   "he": "audio/20261210-b-732e-he.ogg"
+  },
+  "img": {
+   "src": "img/20261210-b-732e.jpg",
+   "href": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Municipal_de_Braga"
+  },
+  "src": {
+   "title": "Estádio Municipal de Braga",
+   "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Municipal_de_Braga"
+  },
+  "quote": "stands were constructed on either side of the pitch, while one of the goal backdrops was carved from the rock walls of the quarry.",
+  "wow": 7,
   "origin": "daily"
  }
 ]
