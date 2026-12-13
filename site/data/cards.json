@@ -1097,7 +1097,9 @@
    "Um poço sem água em Sintra",
    "Na Quinta da Regaleira, em Sintra, há um poço fundo com uma escada em espiral de 27 metros. Não foi feito para tirar água, mas para cerimónias secretas. Lá em baixo há túneis escondidos!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-46-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -1121,7 +1123,9 @@
    "O que têm em comum a banana e o tomate?",
    "Para os cientistas das plantas, a banana, o tomate e a uva são o mesmo tipo de fruto: uma baga. E o morango? Esse não é baga nenhuma!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-47-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -1145,7 +1149,9 @@
    "A torre que cresce no verão",
    "A Torre Eiffel, em Paris, é feita de ferro, e o ferro estica com o calor. Nos dias quentes de verão, a torre fica cerca de 15 centímetros mais alta!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-48-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -1169,7 +1175,9 @@
    "A comida que não se estraga",
    "Os arqueólogos encontraram mel com milhares de anos em túmulos do Antigo Egito, e parecia quase novo. O mel tem muito açúcar e pouca água, e as bactérias não conseguem viver nele."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-49-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -1957,6 +1965,267 @@
    "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Municipal_de_Braga"
   },
   "quote": "stands were constructed on either side of the pitch, while one of the goal backdrops was carved from the rock walls of the quarry.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261213-s-e484",
+  "at": "2026-12-13",
+  "age": "small",
+  "topic": "plants",
+  "idea": "Cork oak bark can be removed to make corks, and the tree naturally grows a brand new layer in about 9 years without being harmed.",
+  "he": [
+   "עץ שמצמיח מעיל חדש!",
+   "ידעתם שלעץ אלון השעם יש קליפה מיוחדת? מקלפים ממנה פקקים לבקבוקים בלי לפגוע בעץ בכלל! בערך כל 9 שנים צומחת לו קליפה חדשה לגמרי, כמו מעיל חמים שמתחדש מעצמו."
+  ],
+  "hn": [
+   "עֵץ שֶׁמַּצְמִיחַ מְעִיל חָדָשׁ!",
+   "יָדַעְתֶּם שֶׁלְּעֵץ אַלּוֹן הַשַּׁעַם יֵשׁ קְלִפָּה מְיֻחֶדֶת? מְקַלְּפִים מִמֶּנָּה פְּקָקִים לְבַקְבּוּקִים בְּלִי לִפְגֹּעַ בָּעֵץ בִּכְלָל! בְּעֵרֶךְ כָּל 9 שָׁנִים צוֹמַחַת לוֹ קְלִפָּה חֲדָשָׁה לְגַמְרֵי, כְּמוֹ מְעִיל חָמִים שֶׁמִּתְחַדֵּשׁ מֵעַצְמוֹ."
+  ],
+  "pt": [
+   "Uma árvore com casca mágica?",
+   "Sabias que o sobreiro tem uma casca muito especial que serve para fazer rolhas? As pessoas retiram a casca sem magoar a árvore. Depois, ela faz crescer uma casca nova em cerca de 9 anos, tal como um casaco quentinho!"
+  ],
+  "au": {
+   "he": "audio/20261213-s-e484-he.ogg"
+  },
+  "img": {
+   "src": "img/20261213-s-e484.jpg",
+   "href": "https://en.wikipedia.org/wiki/Quercus_suber"
+  },
+  "src": {
+   "title": "Quercus suber",
+   "url": "https://en.wikipedia.org/wiki/Quercus_suber"
+  },
+  "quote": "Typically, once it reaches 25 years old, its thick bark can be harvested for cork every 9 to 12 years without causing harm to the tree.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261213-s-6e14",
+  "at": "2026-12-13",
+  "age": "small",
+  "topic": "plants",
+  "idea": "The giant Amazon water lily produces floating leaves so strong they can hold the weight of a young child.",
+  "he": [
+   "עלה ענקי שמחזיק ילד!",
+   "בנהר האמזונס גדל שושן מים עם עלי ענק שצפים על המים. העלה כל כך רחב וחזק, שהוא יכול להחזיק עליו ילד בלי לשקוע, ממש כמו סירה ירוקה וטבעית!"
+  ],
+  "hn": [
+   "עֲלֵה עֲנָקִי שֶׁמַּחְזִיק יֶלֶד!",
+   "בִּנְהַר הָאַמָּזוֹנָס גָּדֵל שׁוֹשַׁן מַיִם עִם עֲלֵי עֲנָק שֶׁצָּפִים עַל הַמַּיִם. הֶעָלֶה כָּל כָּךְ רָחָב וְחָזָק, שֶׁהוּא יָכוֹל לְהַחְזִיק עָלָיו יֶלֶד בְּלִי לִשְׁקֹעַ, מַמָּשׁ כְּמוֹ סִירָה יְרוֹקָה וְטִבְעִית!"
+  ],
+  "pt": [
+   "Uma folha do tamanho dum barco?",
+   "No rio Amazonas existe uma planta aquática com folhas gigantes que flutuam na água. Uma única folha é tão grande e resistente que aguenta o peso duma criança sem afundar, tal como um pequeno barco verde!"
+  ],
+  "au": {
+   "he": "audio/20261213-s-6e14-he.ogg"
+  },
+  "img": {
+   "src": "img/20261213-s-6e14.jpg",
+   "href": "https://en.wikipedia.org/wiki/Victoria_amazonica"
+  },
+  "src": {
+   "title": "Victoria amazonica",
+   "url": "https://en.wikipedia.org/wiki/Victoria_amazonica"
+  },
+  "quote": "In 1896 a V. amazonica leaf at Tower Grove Park, Saint Louis, Missouri bore the \"unprecedented\" weight of 110 kg (250 lb).",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261213-s-1470",
+  "at": "2026-12-13",
+  "age": "small",
+  "topic": "animals",
+  "idea": "A giraffe has a black tongue about 45 centimetres long that can grab leaves and may protect it from sunburn.",
+  "he": [
+   "הלשון השחורה של הג'ירפה",
+   "לג'ירפה יש לשון שחורה וארוכה באורך של 45 סנטימטרים, בערך כמו סרגל גדול של בית ספר! היא מושיטה אותה כדי לתפוס עלים גבוהים, והצבע הכהה אולי שומר עליה מפני השמש."
+  ],
+  "hn": [
+   "הַלָּשׁוֹן הַשְּׁחוֹרָה שֶׁל הַגִּ'ירָפָה",
+   "לַגִּ'ירָפָה יֵשׁ לָשׁוֹן שְׁחוֹרָה וַאֲרֻכָּה בְּאֹרֶךְ שֶׁל 45 סֶנְטִימֶטְרִים, בְּעֵרֶךְ כְּמוֹ סַרְגֵּל גָּדוֹל שֶׁל בֵּית סֵפֶר! הִיא מוֹשִׁיטָה אוֹתָהּ כְּדֵי לִתְפֹּס עָלִים גְּבוֹהִים, וְהַצֶּבַע הַכֵּהֶה אוּלַי שׁוֹמֵר עָלֶיהָ מִפְּנֵי הַשֶּׁמֶשׁ."
+  ],
+  "pt": [
+   "A língua comprida da girafa!",
+   "A girafa tem uma língua preta com cerca de 45 centímetros, quase do tamanho duma régua grande da escola! Ela usa a língua para apanhar folhas bem no alto, e a cor escura talvez ajude a protegê-la do sol."
+  ],
+  "au": {
+   "he": "audio/20261213-s-1470-he.ogg"
+  },
+  "img": {
+   "src": "img/20261213-s-1470.jpg",
+   "href": "https://en.wikipedia.org/wiki/Giraffe"
+  },
+  "src": {
+   "title": "Giraffe",
+   "url": "https://en.wikipedia.org/wiki/Giraffe"
+  },
+  "quote": "A giraffe's tongue is about 45 cm (18 in) long. It is black, perhaps to protect against sunburn, and can grasp foliage and delicately pick off leaves.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261213-s-1f4d",
+  "at": "2026-12-13",
+  "age": "small",
+  "topic": "space",
+  "idea": "Astronauts eat tortillas instead of regular bread because tortillas do not create floating crumbs in space.",
+  "he": [
+   "למה אסטרונאוטים אוכלים טורטיות בחלל?",
+   "כשמכינים כריך מלחם רגיל, פירורים קטנים מתפזרים ומרחפים בכל החללית כמו גשם של אבק! לכן אסטרונאוטים משתמשים בטורטיות עגולות ורכות. הן מחזיקות את האוכל נהדר ובכלל לא מתפוררות."
+  ],
+  "hn": [
+   "לָמָּה אַסְטְרוֹנָאוּטִים אוֹכְלִים טוֹרְטִיּוֹת בֶּחָלָל?",
+   "כְּשֶׁמְּכִינִים כָּרִיךְ מִלֶּחֶם רָגִיל, פֵּרוּרִים קְטַנִּים מִתְפַּזְּרִים וּמְרַחֲפִים בְּכָל הַחֲלָלִית כְּמוֹ גֶּשֶׁם שֶׁל אָבָק! לָכֵן אַסְטְרוֹנָאוּטִים מִשְׁתַּמְּשִׁים בְּטוֹרְטִיּוֹת עֲגֻלּוֹת וְרַכּוֹת. הֵן מַחְזִיקוֹת אֶת הָאֹכֶל נֶהֱדָר וּבִכְלָל לֹא מִתְפּוֹרְרוֹת."
+  ],
+  "pt": [
+   "Porque comem tortilhas no espaço?",
+   "Se comesses pão normal no espaço, as migalhas flutuavam pela nave como poeira no ar e podiam estragar as máquinas! Por isso, os astronautas usam tortilhas redondas e macias. Elas guardam o recheio e não largam migalhas nenhumas."
+  ],
+  "au": {
+   "he": "audio/20261213-s-1f4d-he.ogg"
+  },
+  "img": {
+   "src": "img/20261213-s-1f4d.jpg",
+   "href": "https://en.wikipedia.org/wiki/Space_food"
+  },
+  "src": {
+   "title": "Space food",
+   "url": "https://en.wikipedia.org/wiki/Space_food"
+  },
+  "quote": "Tortillas are a practical alternative to bread in space because they do not create crumbs in microgravity.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261213-b-a36e",
+  "at": "2026-12-13",
+  "age": "big",
+  "topic": "earth",
+  "idea": "Salar de Uyuni in Bolivia becomes the world's largest mirror when a thin layer of rainwater covers its vast, flat salt surface.",
+  "he": [
+   "המראה הכי גדולה בעולם?",
+   "דמיינו מראה ענקית שנמתחת עד קצה האופק! בבוליביה יש משטח מלח עצום בשם סלאר דה אויוני, שמשתרע על פני יותר מ-10,000 קילומטרים רבועים. כשיורד שם גשם, שכבה דקה של מים מכסה את המלח השטוח והופכת אותו למראה טבעית מדהימה. אם תעמדו שם, תרגישו כאילו אתם צועדים ישירות בתוך העננים והשמיים."
+  ],
+  "hn": [
+   "הַמַּרְאָה הֲכִי גְּדוֹלָה בָּעוֹלָם?",
+   "דַּמְיְנוּ מַרְאָה עֲנָקִית שֶׁנִּמְתַּחַת עַד קְצֵה הָאֹפֶק! בְּבּוֹלִיבְיָה יֵשׁ מִשְׁטַח מֶלַח עָצוּם בְּשֵׁם סָלָאר דֶּה אוּיוּנִי, שֶׁמִּשְׂתָּרֵעַ עַל פְּנֵי יוֹתֵר מִ-10,000 קִילוֹמֶטְרִים רְבוּעִים. כְּשֶׁיּוֹרֵד שָׁם גֶּשֶׁם, שִׁכְבָה דַּקָּה שֶׁל מַיִם מְכַסָּה אֶת הַמֶּלַח הַשָּׁטוּחַ וְהוֹפֶכֶת אוֹתוֹ לְמַרְאָה טִבְעִית מַדְהִימָה. אִם תַּעַמְדוּ שָׁם, תַּרְגִּישׁוּ כְּאִלּוּ אַתֶּם צוֹעֲדִים יְשִׁירוֹת בְּתוֹךְ הָעֲנָנִים וְהַשָּׁמַיִם."
+  ],
+  "pt": [
+   "O maior espelho do mundo?",
+   "Imagina um espelho tão gigante que parece não ter fim! Na Bolívia, existe um deserto de sal chamado Salar de Uyuni com mais de 10.000 quilómetros quadrados. Quando chove, uma fina camada de água cobre o chão super liso e transforma-o no maior espelho natural da Terra. Se lá passeasses, sentirias que estavas a caminhar em cima das próprias nuvens!"
+  ],
+  "au": {
+   "he": "audio/20261213-b-a36e-he.ogg"
+  },
+  "img": {
+   "src": "img/20261213-b-a36e.jpg",
+   "href": "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+  },
+  "src": {
+   "title": "Salar de Uyuni",
+   "url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+  },
+  "quote": "Following rain, a thin layer of dead calm water transforms the flat into the world's largest mirror, 129 km (80 miles) across.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261213-b-40a0",
+  "at": "2026-12-13",
+  "age": "big",
+  "topic": "football",
+  "idea": "Spinning a football makes air move faster on one side, which lowers the air pressure and curls the ball's path.",
+  "he": [
+   "איך כדורגל מסתובב באוויר?",
+   "ראיתם פעם שחקן בועט כדור שמסתובב ועוקף את השוער בקשת מושלמת? זה נקרא אפקט מגנוס! כשהכדור מסתחרר בבעיטה, הוא גורר את האוויר סביבו וגורם לו לנוע מהר יותר בצד אחד. זה יוצר לחץ אוויר נמוך שדוחף את הכדור הצידה, ממש כמו כנף של מטוס שמרימה אותו לאוויר."
+  ],
+  "hn": [
+   "אֵיךְ כַּדּוּרֶגֶל מִסְתּוֹבֵב בָּאֲוִיר?",
+   "רְאִיתֶם פַּעַם שַׂחְקָן בּוֹעֵט כַּדּוּר שֶׁמִּסְתּוֹבֵב וְעוֹקֵף אֶת הַשּׁוֹעֵר בְּקֶשֶׁת מֻשְׁלֶמֶת? זֶה נִקְרָא אֶפֶקְט מַגְנוּס! כְּשֶׁהַכַּדּוּר מִסְתַּחְרֵר בִּבְעִיטָה, הוּא גּוֹרֵר אֶת הָאֲוִיר סְבִיבוֹ וְגוֹרֵם לוֹ לָנוּעַ מַהֵר יוֹתֵר בְּצַד אֶחָד. זֶה יוֹצֵר לַחַץ אֲוִיר נָמוּךְ שֶׁדּוֹחֵף אֶת הַכַּדּוּר הַצִּדָּה, מַמָּשׁ כְּמוֹ כְּנַף שֶׁל מָטוֹס שֶׁמְּרִימָה אוֹתוֹ לָאֲוִיר."
+  ],
+  "pt": [
+   "Como faz a bola curvas incríveis?",
+   "Já viste um jogador rematar e a bola fazer uma curva incrível antes de entrar na baliza? Isso acontece graças a uma regra da física chamada efeito Magnus! Ao girar no ar, a bola puxa o ar mais depressa por um dos lados, criando menos pressão aí. Essa força empurra a bola de lado, tal como a asa de um avião o faz voar!"
+  ],
+  "au": {
+   "he": "audio/20261213-b-40a0-he.ogg"
+  },
+  "img": null,
+  "src": {
+   "title": "Magnus effect",
+   "url": "https://en.wikipedia.org/wiki/Magnus_effect"
+  },
+  "quote": "This adds to the air velocity on one side of the object and decreases the velocity on the other side. Bernoulli's principle states that under certain conditions increased flow speed is associated with reduced pressure, implying that there is lower air pressure on one side than the other.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261213-b-0121",
+  "at": "2026-12-13",
+  "age": "big",
+  "topic": "brain",
+  "idea": "Contagious yawning does not happen only between people; dogs can also catch yawns from seeing humans yawn.",
+  "he": [
+   "גם הכלב שלכם מפהק אחריכם?",
+   "כשמישהו לידכם מפהק, פתאום גם אתם חייבים לפהק, נכון? מדענים גילו שהפיהוק המידבק הזה לא עובד רק בין בני אדם, אלא עובר גם לכלבים! אם תפהקו מול הכלב שלכם, יש סיכוי גדול שהוא יפתח את הפה ויפהק בחזרה. זה קורה ממש כמו חיוך שעובר מחבר לחבר ומראה שהכלב מחובר אליכם."
+  ],
+  "hn": [
+   "גַּם הַכֶּלֶב שֶׁלָּכֶם מְפַהֵק אַחֲרֵיכֶם?",
+   "כְּשֶׁמִּישֶׁהוּ לְיֶדְכֶם מְפַהֵק, פִּתְאוֹם גַּם אַתֶּם חַיָּבִים לְפַהֵק, נָכוֹן? מַדְעָנִים גִּלּוּ שֶׁהַפִּהוּק הַמִּדַּבֵּק הַזֶּה לֹא עוֹבֵד רַק בֵּין בְּנֵי אָדָם, אֶלָּא עוֹבֵר גַּם לִכְלָבִים! אִם תְּפַהֲקוּ מוּל הַכֶּלֶב שֶׁלָּכֶם, יֵשׁ סִכּוּי גָּדוֹל שֶׁהוּא יִפְתַּח אֶת הַפֶּה וִיפַהֵק בְּחֲזָרָה. זֶה קוֹרֶה מַמָּשׁ כְּמוֹ חִיּוּךְ שֶׁעוֹבֵר מֵחָבֵר לְחָבֵר וּמַרְאֶה שֶׁהַכֶּלֶב מְחֻבָּר אֲלֵיכֶם."
+  ],
+  "pt": [
+   "Os cães apanham os nossos bocejos?",
+   "Quando vês alguém a bocejar, também ficas logo com vontade de abrir a boca, não é? Os cientistas descobriram que este bocejo contagioso não acontece apenas entre pessoas, mas também passa para os cães! Se bocejares à frente do teu cão, ele pode responder com outro bocejo bem aberto. É quase como um riso contagioso entre amigos que se espalha num instante."
+  ],
+  "au": {
+   "he": "audio/20261213-b-0121-he.ogg"
+  },
+  "img": {
+   "src": "img/20261213-b-0121.jpg",
+   "href": "https://en.wikipedia.org/wiki/Yawn"
+  },
+  "src": {
+   "title": "Yawn",
+   "url": "https://en.wikipedia.org/wiki/Yawn"
+  },
+  "quote": "Dogs, and occasionally cats, often yawn after seeing people yawn and when they feel uncertain. Dogs demonstrate contagious yawning when exposed to human yawning.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261213-b-bf2f",
+  "at": "2026-12-13",
+  "age": "big",
+  "topic": "records",
+  "idea": "Cabo da Roca in Portugal is the westernmost point of mainland Europe, sitting on cliffs over 100 metres high.",
+  "he": [
+   "איפה נמצא הקצה של אירופה?",
+   "דמיינו שאתם עומדים על צוק ענק ורואים רק את הים האינסופי! המקום הזה נקרא קאבו דה רוקה, והוא הנקודה המערבית ביותר בכל יבשת אירופה. הצוקים המרשימים שלו מתנשאים לגובה של יותר מ-100 מטרים מעל הגלים, ממש כמו מגדל מגורים ענקי בן 30 קומות. מעבר לנקודה הזאת אין עוד פיסת יבשה אירופית, אלא רק מים פתוחים."
+  ],
+  "hn": [
+   "אֵיפֹה נִמְצָא הַקָּצֶה שֶׁל אֵירוֹפָּה?",
+   "דַּמְיְנוּ שֶׁאַתֶּם עוֹמְדִים עַל צוּק עֲנָק וְרוֹאִים רַק אֶת הַיָּם הָאֵינְסוֹפִי! הַמָּקוֹם הַזֶּה נִקְרָא קָאבּוֹ דֶה רוֹקָה, וְהוּא הַנְּקֻדָּה הַמַּעֲרָבִית בְּיוֹתֵר בְּכָל יַבֶּשֶׁת אֵירוֹפָּה. הַצּוּקִים הַמַּרְשִׁימִים שֶׁלּוֹ מִתְנַשְּׂאִים לְגֹבַהּ שֶׁל יוֹתֵר מִ-100 מֶטְרִים מֵעַל הַגַּלִּים, מַמָּשׁ כְּמוֹ מִגְדַּל מְגוּרִים עֲנָקִי בֶּן 30 קוֹמוֹת. מֵעֵבֶר לַנְּקֻדָּה הַזֹּאת אֵין עוֹד פִּסַּת יַבָּשָׁה אֵירוֹפִית, אֶלָּא רַק מַיִם פְּתוּחִים."
+  ],
+  "pt": [
+   "Onde acaba o continente europeu?",
+   "Imagina que estás no cimo de uma escarpa gigante a olhar para o oceano sem fim. Esse sítio chama-se Cabo da Roca, em Sintra, e é o ponto mais ocidental de toda a Europa continental! As suas arribas têm mais de 100 metros de altura, sendo tão altas como um prédio de 30 andares. Depois dali, para a frente, só existe mar aberto."
+  ],
+  "au": {
+   "he": "audio/20261213-b-bf2f-he.ogg"
+  },
+  "img": {
+   "src": "img/20261213-b-bf2f.jpg",
+   "href": "https://en.wikipedia.org/wiki/Cabo_da_Roca"
+  },
+  "src": {
+   "title": "Cabo da Roca",
+   "url": "https://en.wikipedia.org/wiki/Cabo_da_Roca"
+  },
+  "quote": "Cabo da Roca (Portuguese: [ˈkaβu dɐ ˈʁɔkɐ]) or Cape Roca is a cape which forms the westernmost point of the Sintra Mountain Range, of mainland Portugal, of continental Europe, and of the Eurasian landmass.",
   "wow": 7,
   "origin": "daily"
  }

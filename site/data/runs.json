@@ -144,5 +144,38 @@
    }
   ],
   "total": 73
+ },
+ {
+  "at": "2026-12-13T20:18:52.524Z",
+  "made": {
+   "small": 4,
+   "big": 4
+  },
+  "audio": 12,
+  "ai": "gemini/gemini-3.8-flash",
+  "notes": [],
+  "rejected": [
+   {
+    "band": "small",
+    "idea": "Hummingbirds are the only birds in the world that can fly backwards and even upside down.",
+    "reason": "The article mentions hummingbird flight and hovering mechanics, but does not mention that hummingbirds can fly backwards or upside down."
+   },
+   {
+    "band": "big",
+    "idea": "Because Lisbon's Vasco da Gama Bridge is over 12 kilometres long, engineers had to factor in the curvature of the Earth so the bridge pillars would stand perfectly upright.",
+    "reason": "The article does not mention the curvature of the Earth or engineers taking it into account for the bridge pillars."
+   },
+   {
+    "band": "big",
+    "idea": "The Great Pyramid of Giza was the tallest man-made structure in the world for more than 3,800 years until a cathedral spire surpassed it.",
+    "reason": "The article states the Great Pyramid was the world's tallest human-made structure for more than 3,700 years (not 3,800), and it does not mention a cathedral spire surpassing it."
+   },
+   {
+    "band": "big",
+    "idea": "The Burj Khalifa in Dubai is so tall at 828 metres that you can watch the sun set from the ground, ride the high-speed elevator to the top, and watch the sun set a second time.",
+    "reason": "The provided article text does not mention watching the sunset twice or seeing sunsets from the building."
+   }
+  ],
+  "total": 81
  }
 ]
