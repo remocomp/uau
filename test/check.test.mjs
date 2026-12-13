@@ -69,6 +69,8 @@ test("starter cards are complete and their nikud matches", () => {
     for (const k of ["he", "pt"]) assert.equal(c[k].length, 2, c.id);
     assert.ok(["small", "big", "all"].includes(c.age));
     // Starter cards: plain text is exactly the vowelled text. Daily cards may spell a few words shorter with vowels.
-    if (c.hn && c.origin === "seed") assert.equal(stripNikud(c.hn.join(" ")), c.he.join(" "), c.id);
+    // Starter cards not yet respelled: plain text is exactly the vowelled text. Respelled and daily cards
+    // may spell a few words differently (full spelling), which the run checks when it writes them.
+    if (c.hn && c.origin === "seed" && !c.spelled) assert.equal(stripNikud(c.hn.join(" ")), c.he.join(" "), c.id);
   }
 });

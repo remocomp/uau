@@ -10,7 +10,7 @@ const root = mkdtempSync(join(tmpdir(), "uau-"));
 cpSync(new URL("../config", import.meta.url), join(root, "config"), { recursive: true });
 mkdirSync(join(root, "site", "data"), { recursive: true });
 // Only the starter cards, so the run behaves like a first morning.
-writeFileSync(join(root, "site", "data", "cards.json"), JSON.stringify(JSON.parse(readFileSync(new URL("../site/data/cards.json", import.meta.url))).filter((c) => c.origin === "seed")));
+writeFileSync(join(root, "site", "data", "cards.json"), JSON.stringify(JSON.parse(readFileSync(new URL("../site/data/cards.json", import.meta.url))).filter((c) => c.origin === "seed").map((c) => ({ ...c, au: {} }))));
 process.env.UAU_ROOT = root;
 
 let hasFfmpeg = true;
