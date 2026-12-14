@@ -1001,7 +1001,9 @@
    "Um deserto de gelo",
    "A Antártida é o maior deserto do mundo! Um deserto é um sítio onde quase não chove nem neva, mesmo que seja muito frio."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-42-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -1025,7 +1027,9 @@
    "Mais quente que o Sol",
    "Um relâmpago é cinco vezes mais quente do que a superfície do Sol! Esse calor faz o ar expandir-se de repente, e é isso o trovão que ouvimos."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-43-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -1049,7 +1053,9 @@
    "A montanha mais alta a sério",
    "Todos pensam que o Evereste é a montanha mais alta. Mas, se medirmos desde o fundo do mar, o Mauna Kea, no Havai, é mais alto! A maior parte dele está debaixo de água."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-44-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -1073,7 +1079,9 @@
    "O sítio mais baixo do mundo",
    "O Mar Morto, entre Israel e a Jordânia, é o lugar mais baixo em terra firme: mais de 400 metros abaixo do nível do mar. A água é tão salgada que é muito difícil ir ao fundo. O corpo flutua sozinho!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-45-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -2227,6 +2235,270 @@
   },
   "quote": "Cabo da Roca (Portuguese: [ˈkaβu dɐ ˈʁɔkɐ]) or Cape Roca is a cape which forms the westernmost point of the Sintra Mountain Range, of mainland Portugal, of continental Europe, and of the Eurasian landmass.",
   "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261214-s-32ad",
+  "at": "2026-12-14",
+  "age": "small",
+  "topic": "animals",
+  "idea": "Honeybees communicate the direction and distance to flowers by performing a special waggle dance.",
+  "he": [
+   "איך דבורים מדברות בריקוד?",
+   "כשדבורה מוצאת שדה פרחים יפה, היא חוזרת לכוורת ורוקדת לחברות שלה! הריקוד המיוחד מראה להן בדיוק לאן לעוף וכמה זה רחוק, ממש כמו מפת אוצר סודית."
+  ],
+  "hn": [
+   "אֵיךְ דְּבוֹרִים מְדַבְּרוֹת בְּרִיקּוּד?",
+   "כְּשֶׁדְּבוֹרָה מוֹצֵאת שְׂדֵה פְרָחִים יָפֶה, הִיא חוֹזֶרֶת לַכַּוֶּרֶת וְרוֹקֶדֶת לַחֲבֵרוֹת שֶׁלָּהּ! הָרִיקּוּד הַמְּיוּחָד מַרְאֶה לָהֶן בְּדִיּוּק לְאָן לָעוּף וְכַמָּה זֶה רָחוֹק, מַמָּשׁ כְּמוֹ מַפַּת אוֹצָר סוֹדִית."
+  ],
+  "pt": [
+   "As abelhas falam a dançar?",
+   "Quando uma abelha encontra flores cheias de néctar, volta à colmeia e faz uma dança especial para as amigas! Essa dança mostra exatamente a direção e a distância do caminho, como se fosse um mapa do tesouro."
+  ],
+  "au": {
+   "he": "audio/20261214-s-32ad-he.ogg"
+  },
+  "img": {
+   "src": "img/20261214-s-32ad.png",
+   "href": "https://en.wikipedia.org/wiki/Waggle_dance"
+  },
+  "src": {
+   "title": "Waggle dance",
+   "url": "https://en.wikipedia.org/wiki/Waggle_dance"
+  },
+  "quote": "By performing this dance, successful foragers can share information about the direction and distance to patches of flowers yielding nectar and pollen",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261214-s-6fa6",
+  "at": "2026-12-14",
+  "age": "small",
+  "topic": "inventions",
+  "idea": "Velcro was invented after an engineer noticed prickly plant burrs sticking to his dog's fur.",
+  "he": [
+   "מי המציא את הסקוץ'?",
+   "מהנדס שיצא לטיול עם הכלב שלו גילה שקוצים קטנים של צמחים נדבקו לפרווה של הכלב. הוא בדק אותם וראה שיש להם ווים זעירים, וכך המציא את הסקוץ' שיש לכם בנעליים!"
+  ],
+  "hn": [
+   "מִי הִמְצִיא אֶת הַסְקוֹטְשׁ?",
+   "מְהַנְדֵּס שֶׁיָּצָא לְטִיּוּל עִם הַכֶּלֶב שֶׁלּוֹ גִּילָּה שֶׁקּוֹצִים קְטַנִּים שֶׁל צְמָחִים נִדְבְּקוּ לַפַּרְוָוה שֶׁל הַכֶּלֶב. הוּא בָּדַק אוֹתָם וְרָאָה שֶׁיֵּשׁ לָהֶם וָוִים זְעִירִים, וְכָךְ הִמְצִיא אֶת הַסְקוֹטְשׁ שֶׁיֵּשׁ לָכֶם בַּנַּעֲלַיִם!"
+  ],
+  "pt": [
+   "De onde veio o velcro?",
+   "Um engenheiro foi passear com o cão e reparou em pequenas plantas presas no pelo do animal. Ele descobriu que tinham ganchos minúsculos e inventou o velcro, que agora fecha as tuas sapatilhas num segundo!"
+  ],
+  "au": {
+   "he": "audio/20261214-s-6fa6-he.ogg"
+  },
+  "img": {
+   "src": "img/20261214-s-6fa6.jpg",
+   "href": "https://en.wikipedia.org/wiki/Velcro"
+  },
+  "src": {
+   "title": "Velcro",
+   "url": "https://en.wikipedia.org/wiki/Velcro"
+  },
+  "quote": "He took a close look at the burs of burdock that kept sticking to his clothes and his dog's fur.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261214-s-68ab",
+  "at": "2026-12-14",
+  "age": "small",
+  "topic": "dinos",
+  "idea": "Parasaurolophus had a long, hollow tube on its head that acted like a resonating chamber to make loud sounds.",
+  "he": [
+   "דינוזאור עם חצוצרה על הראש!",
+   "לדינוזאור שנקרא פרזאורולופוס הייתה כרבולת ארוכה וחלולה מעל הראש, ממש כמו חצוצרה ענקית. כשהוא נשף דרכה אוויר, הוא השמיע קולות תרועה חזקים כדי לקרוא לחברים שלו!"
+  ],
+  "hn": [
+   "דִּינוֹזָאוּר עִם חֲצוֹצְרָה עַל הָרֹאשׁ!",
+   "לַדִּינוֹזָאוּר שֶׁנִּקְרָא פָּרָזָאוּרוֹלוֹפוּס הָיְתָה כַּרְבֹּלֶת אֲרוּכָּה וַחֲלוּלָה מֵעַל הָרֹאשׁ, מַמָּשׁ כְּמוֹ חֲצוֹצְרָה עֲנָקִית. כְּשֶׁהוּא נָשַׁף דַּרְכָּהּ אֲוִיר, הוּא הִשְׁמִיעַ קוֹלוֹת תְּרוּעָה חֲזָקִים כְּדֵי לִקְרוֹא לַחֲבֵרִים שֶׁלּוֹ!"
+  ],
+  "pt": [
+   "Um dinossauro com trombeta?",
+   "O dinossauro Parassaurolofo tinha um tubo comprido e oco em cima da cabeça, parecido com uma trombeta. Quando soprava ar por ali, conseguia fazer sons altos e fortes para chamar os outros dinossauros do grupo!"
+  ],
+  "au": {
+   "he": "audio/20261214-s-68ab-he.ogg"
+  },
+  "img": {
+   "src": "img/20261214-s-68ab.jpg",
+   "href": "https://en.wikipedia.org/wiki/Parasaurolophus"
+  },
+  "src": {
+   "title": "Parasaurolophus",
+   "url": "https://en.wikipedia.org/wiki/Parasaurolophus"
+  },
+  "quote": "A large amount of material and data supports the hypothesis that the large, tubular crest of Parasaurolophus was a resonating chamber.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261214-s-44a4",
+  "at": "2026-12-14",
+  "age": "small",
+  "topic": "space",
+  "idea": "The International Space Station orbits Earth so fast that astronauts see about 16 sunrises and sunsets every day.",
+  "he": [
+   "16 זריחות ביום אחד?",
+   "תחנת החלל טסה סביב כדור הארץ מהר יותר ממטוס סילון! בגלל המהירות הזו, האסטרונאוטים רואים בערך 16 זריחות ו-16 שקיעות בכל יום. תארו לכם לראות בוקר וערב שוב ושוב!"
+  ],
+  "hn": [
+   "16 זְרִיחוֹת בְּיוֹם אֶחָד?",
+   "תַּחֲנַת הֶחָלָל טָסָה סְבִיב כַּדּוּר הָאָרֶץ מַהֵר יוֹתֵר מִמְּטוֹס סִילוֹן! בִּגְלַל הַמְּהִירוּת הַזּוֹ, הָאַסְטְרוֹנָאוּטִים רוֹאִים בְּעֵרֶךְ 16 זְרִיחוֹת וְ-16 שְׁקִיעוֹת בְּכָל יוֹם. תָּאֲרוּ לָכֶם לִרְאוֹת בֹּקֶר וָעֶרֶב שׁוּב וָשׁוּב!"
+  ],
+  "pt": [
+   "16 amanheceres num só dia?",
+   "A Estação Espacial voa à volta da Terra mais depressa do que um avião a jato! Por causa disso, os astronautas veem cerca de 16 amanheceres todos os dias. Imagina veres o Sol a nascer tantas vezes seguidas!"
+  ],
+  "au": {
+   "he": "audio/20261214-s-44a4-he.ogg"
+  },
+  "img": {
+   "src": "img/20261214-s-44a4.jpg",
+   "href": "https://en.wikipedia.org/wiki/International_Space_Station"
+  },
+  "src": {
+   "title": "International Space Station",
+   "url": "https://en.wikipedia.org/wiki/International_Space_Station"
+  },
+  "quote": "Its orbit takes it at 28,200 km/h (17,500 mph), roughly every 93 minutes around Earth, 15.5 times a day.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261214-b-5280",
+  "at": "2026-12-14",
+  "age": "big",
+  "topic": "body",
+  "idea": "A healthy person produces an estimated 1.5 litres of saliva every day.",
+  "he": [
+   "כמה רוק אתם מייצרים ביום?",
+   "הפה שלכם הוא בית חרושת קטן שתמיד עובד ומייצר רוק. מדענים מעריכים שאדם בריא מייצר כ-1.5 ליטרים של רוק בכל יום! הכמות הזו יכולה למלא בקבוק שתייה גדול לגמרי. הרוק שומר על הפה שלכם רטוב ועוזר לכם לטעום ולבלוע את האוכל."
+  ],
+  "hn": [
+   "כַּמָּה רוֹק אַתֶּם מְיַצְּרִים בְּיוֹם?",
+   "הַפֶּה שֶׁלָּכֶם הוּא בֵּית חֲרוֹשֶׁת קָטָן שֶׁתָּמִיד עוֹבֵד וּמְיַצֵּר רוֹק. מַדְּעָנִים מַעֲרִיכִים שֶׁאָדָם בָּרִיא מְיַצֵּר כְּ-1.5 לִיטְרִים שֶׁל רוֹק בְּכָל יוֹם! הַכַּמּוּת הַזּוֹ יְכוֹלָה לְמַלֵּא בַּקְבּוּק שְׁתִיָּה גָּדוֹל לְגַמְרֵי. הָרוֹק שׁוֹמֵר עַל הַפֶּה שֶׁלָּכֶם רָטֹב וְעוֹזֵר לָכֶם לִטְעֹם וְלִבְלֹעַ אֶת הָאֹכֶל."
+  ],
+  "pt": [
+   "Quanta saliva produzes por dia?",
+   "A tua boca é uma fábrica incrível que nunca para de trabalhar. Os cientistas calculam que uma pessoa saudável produz cerca de 1,5 litros de saliva todos os dias! Essa quantidade é suficiente para encher uma garrafa grande de água. A saliva protege a tua boca e ajuda-te a saborear e a engolir a comida."
+  ],
+  "au": {
+   "he": "audio/20261214-b-5280-he.ogg"
+  },
+  "img": {
+   "src": "img/20261214-b-5280.jpg",
+   "href": "https://en.wikipedia.org/wiki/Saliva"
+  },
+  "src": {
+   "title": "Saliva",
+   "url": "https://en.wikipedia.org/wiki/Saliva"
+  },
+  "quote": "Production is estimated at 1,500 mL per day and researchers generally accept that during sleep the amount drops significantly.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261214-b-b926",
+  "at": "2026-12-14",
+  "age": "big",
+  "topic": "body",
+  "idea": "Goose bumps happen when tiny muscles pull hairs straight up to trap heat and make animals look bigger.",
+  "he": [
+   "למה מופיע לנו עור ברווז?",
+   "כשקר לכם או שאתם מתרגשים, שרירים זעירים בעור מתכווצים ומושכים כל שערה כלפי מעלה. הפעולה הזו יוצרת בליטות קטנות שנקראות עור ברווז. אצל חיות עם פרווה, השערות הזקופות לוכדות אוויר חם כמו שמיכה נעימה וגורמות להן להיראות גדולות יותר. אצל בני אדם מדובר ברפלקס עתיק שנשאר מהעבר!"
+  ],
+  "hn": [
+   "לָמָּה מוֹפִיעַ לָנוּ עוֹר בַּרְוָז?",
+   "כְּשֶׁקַּר לָכֶם אוֹ שֶׁאַתֶּם מִתְרַגְּשִׁים, שְׁרִירִים זְעִירִים בָּעוֹר מִתְכַּוְּצִים וּמוֹשְׁכִים כָּל שַׂעֲרָה כְּלַפֵּי מַעְלָה. הַפְּעֻלָּה הַזּוֹ יוֹצֶרֶת בְּלִיטוֹת קְטַנּוֹת שֶׁנִּקְרָאוֹת עוֹר בַּרְוָז. אֵצֶל חַיּוֹת עִם פַּרְוָה, הַשְּׂעָרוֹת הַזְּקוּפוֹת לוֹכְדוֹת אֲוִיר חָם כְּמוֹ שְׂמִיכָה נְעִימָה וְגוֹרְמוֹת לָהֶן לְהֵרָאוֹת גְּדוֹלוֹת יוֹתֵר. אֵצֶל בְּנֵי אָדָם מְדֻבָּר בְּרֶפְלֶקְס עַתִּיק שֶׁנִּשְׁאַר מֵהֶעָבָר!"
+  ],
+  "pt": [
+   "Porque temos pele de galinha?",
+   "Quando sentes frio ou uma emoção forte, pequenos músculos na tua pele puxam cada pelo para cima. Isso faz surgir pequenos relevos conhecidos como pele de galinha. Nos animais com pelo, isso ajuda a reter o calor como um cobertor fofinho e faz o animal parecer maior. É um reflexo muito antigo que o teu corpo ainda guarda!"
+  ],
+  "au": {
+   "he": "audio/20261214-b-b926-he.ogg"
+  },
+  "img": {
+   "src": "img/20261214-b-b926.jpg",
+   "href": "https://en.wikipedia.org/wiki/Goose_bumps"
+  },
+  "src": {
+   "title": "Goose bumps",
+   "url": "https://en.wikipedia.org/wiki/Goose_bumps"
+  },
+  "quote": "In animals covered with fur or hair, the erect hairs trap air to create a layer of insulation. Goose bumps can also be a response to anger or fear: the erect hairs make the animal appear larger, in order to intimidate enemies.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261214-b-98dd",
+  "at": "2026-12-14",
+  "age": "big",
+  "topic": "dinos",
+  "idea": "Stegosaurus weighed over 4.5 tonnes, but its brain weighed no more than 80 grams.",
+  "he": [
+   "המוח הקטנטן של הסטגוזאורוס",
+   "תארו לעצמכם דינוזאור ענק וכבד ששקל יותר מ-4.5 טונות, ממש כמו פיל גדול. למרות הגוף העצום שלו, המוח של הסטגוזאורוס שקל לא יותר מ-80 גרמים בלבד! לשם השוואה, הוא היה קל יותר מתפוח קטן שאתם לוקחים לבית הספר. התיבה שהחזיקה את המוח שלו לא הייתה גדולה מזו של כלב רגיל."
+  ],
+  "hn": [
+   "הַמּוֹחַ הַקְּטַנְטַן שֶׁל הַסְּטֶגּוֹזָאוּרוּס",
+   "תַּאֲרוּ לְעַצְמְכֶם דִּינוֹזָאוּר עֲנָק וְכָבֵד שֶׁשָּׁקַל יוֹתֵר מִ-4.5 טוֹנוֹת, מַמָּשׁ כְּמוֹ פִּיל גָּדוֹל. לַמְרוֹת הַגּוּף הֶעָצוּם שֶׁלּוֹ, הַמּוֹחַ שֶׁל הַסְּטֶגּוֹזָאוּרוּס שָׁקַל לֹא יוֹתֵר מִ-80 גְּרָמִים בִּלְבַד! לְשֵׁם הַשְׁוָאָה, הוּא הָיָה קַל יוֹתֵר מִתַּפּוּחַ קָטָן שֶׁאַתֶּם לוֹקְחִים לְבֵית הַסֵּפֶר. הַתֵּבָה שֶׁהֶחְזִיקָה אֶת הַמּוֹחַ שֶׁלּוֹ לֹא הָיְתָה גְּדוֹלָה מִזּוֹ שֶׁל כֶּלֶב רָגִיל."
+  ],
+  "pt": [
+   "O cérebro minúsculo do Estegossauro",
+   "Imagina um dinossauro gigante e pesado que pesava mais de 4,5 toneladas, quase tanto como um elefante. Apesar do seu corpo enorme, o cérebro do Estegossauro não pesava mais de 80 gramas! Para teres uma ideia, era mais leve do que uma maçã pequena que levas para o lanche. O espaço para o cérebro nem sequer era maior do que o de um cão."
+  ],
+  "au": {
+   "he": "audio/20261214-b-98dd-he.ogg"
+  },
+  "img": {
+   "src": "img/20261214-b-98dd.jpg",
+   "href": "https://en.wikipedia.org/wiki/Stegosaurus"
+  },
+  "src": {
+   "title": "Stegosaurus",
+   "url": "https://en.wikipedia.org/wiki/Stegosaurus"
+  },
+  "quote": "The fact that an animal weighing over 4.5 metric tons (5 short tons) could have a brain of no more than 80 g (2.8 oz) contributed to the popular old idea that all dinosaurs were unintelligent, an idea now largely rejected.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261214-b-6a5d",
+  "at": "2026-12-14",
+  "age": "big",
+  "topic": "inventions",
+  "idea": "The microwave oven was discovered by accident when an engineer working near radar equipment noticed that a candy bar in his pocket started to melt.",
+  "he": [
+   "איך ממתק שנמס המציא תנור?",
+   "בשנת 1945, מהנדס בשם פרסי ספנסר עבד על מכשיר מכם מיוחד שפלט קרינה בלתי נראית. פתאום הוא הרגיש משהו מוזר בכיס המכנסיים שלו: חטיף הממתק שהחזיק שם התחיל להימס לגמרי מעצמו! הוא הבין שהגלים חיממו את הממתק בדיוק כמו מדורה קטנה ובלתי נראית, בלי אש ובלי לגעת בו בכלל. כך, בזכות ממתק שנמס בכיס, נולד תנור המיקרוגל שכולכם מכירים מהמטבח!"
+  ],
+  "hn": [
+   "אֵיךְ מַמְתָּק שֶׁנָּמַס הִמְצִיא תַּנּוּר?",
+   "בִּשְׁנַת 1945, מְהַנְדֵּס בְּשֵׁם פֶּרְסִי סְפֶּנְסֶר עָבַד עַל מַכְשִׁיר מַכָּם מְיֻחָד שֶׁפָּלַט קְרִינָה בִּלְתִּי נִרְאֵית. פִּתְאוֹם הוּא הִרְגִּישׁ מַשֶּׁהוּ מוּזָר בְּכִיס הַמִּכְנָסַיִם שֶׁלּוֹ: חֲטִיף הַמַּמְתָּק שֶׁהֶחֱזִיק שָׁם הִתְחִיל לְהִימֵס לְגַמְרֵי מֵעַצְמוֹ! הוּא הֵבִין שֶׁהַגַּלִּים חִמְּמוּ אֶת הַמַּמְתָּק בְּדִיּוּק כְּמוֹ מְדוּרָה קְטַנָּה וּבִלְתִּי נִרְאֵית, בְּלִי אֵשׁ וּבְלִי לָגַעַת בּוֹ בִּכְלָל. כָּךְ, בִּזְכוּת מַמְתָּק שֶׁנָּמַס בַּכִּיס, נוֹלַד תַּנּוּר הַמִּיקְרוֹגַל שֶׁכֻּלְּכֶם מַכִּירִים מֵהַמִּטְבָּח!"
+  ],
+  "pt": [
+   "Como um doce inventou o micro-ondas?",
+   "Em 1945, um engenheiro chamado Percy Spencer estava a testar um aparelho de radar quando sentiu algo estranho. Uma barra de doce que ele tinha no bolso começou a derreter sozinha! Ele percebeu que as ondas invisíveis aqueciam a comida como uma fogueira mágica, sem qualquer fogo. Foi assim que nasceu o micro-ondas que tu tens na cozinha!"
+  ],
+  "au": {
+   "he": "audio/20261214-b-6a5d-he.ogg"
+  },
+  "img": {
+   "src": "img/20261214-b-6a5d.jpg",
+   "href": "https://en.wikipedia.org/wiki/Microwave_oven"
+  },
+  "src": {
+   "title": "Microwave oven",
+   "url": "https://en.wikipedia.org/wiki/Microwave_oven"
+  },
+  "quote": "While employed at Raytheon, he noticed that microwaves from an active radar set he was working on started to melt a candy bar he had in his pocket.",
+  "wow": 8,
   "origin": "daily"
  }
 ]
