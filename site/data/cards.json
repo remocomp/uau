@@ -905,7 +905,9 @@
    "Dinossauros com penas",
    "Muitos dinossauros tinham penas, como as aves. Os cientistas descobriram até a cor de alguns, com a ajuda de um microscópio."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-38-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -929,7 +931,9 @@
    "Tão comprido como três autocarros",
    "O Argentinossauro foi um dos maiores dinossauros de sempre. Era quase tão comprido como três autocarros em fila, e só comia plantas."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-39-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -953,7 +957,9 @@
    "Quem está mais perto?",
    "O Estegossauro viveu muitos milhões de anos antes do T. rex. A diferença é tão grande que o T. rex viveu mais perto do nosso tempo do que do tempo do Estegossauro!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-40-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -977,7 +983,9 @@
    "As ondas mais altas do mundo",
    "Na Nazaré, aqui em Portugal, já se surfaram algumas das maiores ondas de sempre: mais de 26 metros, como um prédio de 8 andares!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-41-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -2498,6 +2506,270 @@
    "url": "https://en.wikipedia.org/wiki/Microwave_oven"
   },
   "quote": "While employed at Raytheon, he noticed that microwaves from an active radar set he was working on started to melt a candy bar he had in his pocket.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261216-s-7d4d",
+  "at": "2026-12-16",
+  "age": "small",
+  "topic": "food",
+  "idea": "Popcorn pops because a tiny drop of water inside turns into steam when heated, until the shell bursts.",
+  "he": [
+   "למה פופקורן קופץ?",
+   "בתוך כל גרגיר של פופקורן מתחבאת טיפת מים קטנטנה! כשמחממים את הגרגיר, המים הופכים לאדים חמים. האדים לוחצים חזק כמו בלון שמתנפח, עד שהגרגיר מתפוצץ והופך לחטיף טעים."
+  ],
+  "hn": [
+   "לָמָּה פּוֹפְּקוֹרְן קוֹפֵץ?",
+   "בְּתוֹךְ כָּל גַּרְגִּיר שֶׁל פּוֹפְּקוֹרְן מִתְחַבֵּאת טִפַּת מַיִם קְטַנְטַנָּה! כְּשֶׁמְּחַמְּמִים אֶת הַגַּרְגִּיר, הַמַּיִם הוֹפְכִים לְאֵדִים חַמִּים. הָאֵדִים לוֹחֲצִים חָזָק כְּמוֹ בָּלוֹן שֶׁמִּתְנַפֵּחַ, עַד שֶׁהַגַּרְגִּיר מִתְפּוֹצֵץ וְהוֹפֵךְ לַחֲטִיף טָעִים."
+  ],
+  "pt": [
+   "Porque salta as pipocas?",
+   "Sabias que dentro de cada grão de milho há uma gotinha de água? Quando aquece, a água vira vapor. O vapor faz tanta força, como um balão muito cheio, que o grão rebenta e vira uma pipoca fofa!"
+  ],
+  "au": {
+   "he": "audio/20261216-s-7d4d-he.ogg"
+  },
+  "img": {
+   "src": "img/20261216-s-7d4d.jpg",
+   "href": "https://en.wikipedia.org/wiki/Popcorn"
+  },
+  "src": {
+   "title": "Popcorn",
+   "url": "https://en.wikipedia.org/wiki/Popcorn"
+  },
+  "quote": "A popcorn kernel's strong hull contains the seed's hard, starchy shell endosperm with 14–20% moisture, which turns to steam as the kernel is heated. Pressure from the steam continues to build until the hull ruptures",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261216-s-a237",
+  "at": "2026-12-16",
+  "age": "small",
+  "topic": "history",
+  "idea": "Children in ancient Egypt were depicted with shaved heads except for a braided lock of hair on one side.",
+  "he": [
+   "תסרוקת מיוחדת במצרים העתיקה",
+   "במצרים העתיקה, לילדים הייתה תסרוקת מיוחדת במינה. גילחו להם את כל הראש לגמרי, והשאירו רק צמה אחת ארוכה בצד! הצמה הזו הראתה לכולם שהם עדיין ילדים צעירים."
+  ],
+  "hn": [
+   "תִּסְרֹקֶת מְיֻחֶדֶת בְּמִצְרַיִם הָעַתִּיקָה",
+   "בְּמִצְרַיִם הָעַתִּיקָה, לִילָדִים הָיְתָה תִּסְרֹקֶת מְיֻחֶדֶת בְּמִינָהּ. גִּלְּחוּ לָהֶם אֶת כָּל הָרֹאשׁ לְגַמְרֵי, וְהִשְׁאִירוּ רַק צַמָּה אַחַת אֲרֻכָּה בַּצַּד! הַצַּמָּה הַזּוֹ הֶרְאֲתָה לְכֻלָּם שֶׁהֵם עֲדַיִן יְלָדִים צְעִירִים."
+  ],
+  "pt": [
+   "Um penteado muito antigo!",
+   "No antigo Egito, as crianças tinham um penteado muito engraçado. Rapavam a cabeça toda com cuidado e deixavam apenas uma trança comprida num dos lados! Era assim que toda a gente sabia que ainda eram pequeninas."
+  ],
+  "au": {
+   "he": "audio/20261216-s-a237-he.ogg"
+  },
+  "img": {
+   "src": "img/20261216-s-a237.jpg",
+   "href": "https://en.wikipedia.org/wiki/Sidelock_of_youth"
+  },
+  "src": {
+   "title": "Sidelock of youth",
+   "url": "https://en.wikipedia.org/wiki/Sidelock_of_youth"
+  },
+  "quote": "In iconography, royal children were depicted naked and sucking on their finger, with their heads shaved entirely bald except for the sidelock.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261216-s-a098",
+  "at": "2026-12-16",
+  "age": "small",
+  "topic": "earth",
+  "idea": "Pumice is a volcanic rock full of tiny gas bubbles that is light enough to float on water.",
+  "he": [
+   "אבן שיודעת לצוף במים!",
+   "ידעתם שיש אבן מיוחדת שיכולה לצוף על המים? קוראים לה פומיס, והיא נוצרת מתוך הר געש. יש בתוכה המון בועות גז קטנטנות, ממש כמו בספוג, ולכן היא צפה בדיוק כמו ברווז אמבטיה!"
+  ],
+  "hn": [
+   "אֶבֶן שֶׁיּוֹדַעַת לָצוּף בַּמַּיִם!",
+   "יְדַעְתֶּם שֶׁיֵּשׁ אֶבֶן מְיֻחֶדֶת שֶׁיְּכוֹלָה לָצוּף עַל הַמַּיִם? קוֹרְאִים לָהּ פּוּמִיס, וְהִיא נוֹצֶרֶת מִתּוֹךְ הַר גַּעַשׁ. יֵשׁ בְּתוֹכָהּ הֲמוֹן בּוּעוֹת גַּז קְטַנְטַנּוֹת, מַמָּשׁ כְּמוֹ בִּסְפוֹג, וְלָכֵן הִיא צָפָה בְּדִיּוּק כְּמוֹ בַּרְוַז אַמְבַּטְיָה!"
+  ],
+  "pt": [
+   "Uma pedra que sabe boiar!",
+   "Sabias que existe uma rocha vulcânica que consegue flutuar na água? Chama-se pedra-pomes e tem tantas bolhas de ar lá dentro que parece uma esponja. Por isso, ela flutua na água como um patinho de borracha!"
+  ],
+  "au": {
+   "he": "audio/20261216-s-a098-he.ogg"
+  },
+  "img": {
+   "src": "img/20261216-s-a098.jpg",
+   "href": "https://en.wikipedia.org/wiki/Pumice"
+  },
+  "src": {
+   "title": "Pumice",
+   "url": "https://en.wikipedia.org/wiki/Pumice"
+  },
+  "quote": "Pumice has a porosity of 64–85% by volume and it floats on water, possibly for years, until it eventually becomes waterlogged and sinks.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261216-s-00bc",
+  "at": "2026-12-16",
+  "age": "small",
+  "topic": "food",
+  "idea": "The flowers and pods that produce chocolate beans grow directly on the tree's trunk and older branches.",
+  "he": [
+   "שוקולד שצומח ישר מהגזע!",
+   "ידעתם שהשוקולד מתחיל מפירות שגדלים ישר על גזע העץ? רוב הפירות גדלים בקצה של ענפים, אבל תרמילי השוקולד צומחים ממש על הגזע העבה. הם תלויים שם כמו כדורי משחק שמודבקים לגזע!"
+  ],
+  "hn": [
+   "שׁוֹקוֹלָד שֶׁצּוֹמֵחַ יָשָׁר מֵהַגֶּזַע!",
+   "יְדַעְתֶּם שֶׁהַשּׁוֹקוֹלָד מַתְחִיל מִפֵּרוֹת שֶׁגְּדֵלִים יָשָׁר עַל גֶּזַע הָעֵץ? רוֹב הַפֵּרוֹת גְּדֵלִים בִּקְצֵה שֶׁל עֲנָפִים, אֲבָל תַּרְמִילֵי הַשּׁוֹקוֹלָד צוֹמְחִים מַמָּשׁ עַל הַגֶּזַע הֶעָבֶה. הֵם תְּלוּיִים שָׁם כְּמוֹ כַּדּוּרֵי מִשְׂחָק שֶׁמֻּדְבָּקִים לַגֶּזַע!"
+  ],
+  "pt": [
+   "Chocolate a crescer no tronco!",
+   "Sabias que o chocolate vem de frutos que nascem diretamente no tronco da árvore? Quase todas as frutas crescem nas pontas dos ramos, mas estes frutos nascem no tronco grosso. Parecem bolas coloridas coladas à árvore!"
+  ],
+  "au": {
+   "he": "audio/20261216-s-00bc-he.ogg"
+  },
+  "img": {
+   "src": "img/20261216-s-00bc.jpg",
+   "href": "https://en.wikipedia.org/wiki/Theobroma_cacao"
+  },
+  "src": {
+   "title": "Theobroma cacao",
+   "url": "https://en.wikipedia.org/wiki/Theobroma_cacao"
+  },
+  "quote": "The flowers are produced in clusters directly on the trunk and older branches; this is known as cauliflory.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261216-b-fcf4",
+  "at": "2026-12-16",
+  "age": "big",
+  "topic": "ocean",
+  "idea": "Flashlight fish have glowing light organs under their eyes that they can turn on and off using a dark lid or by drawing them into a pouch.",
+  "he": [
+   "דג עם פנסים מתחת לעיניים?",
+   "הכירו את דג הפנס, ששוחה במעמקי האוקיינוס החשוכים עם פנסים אמיתיים מתחת לעיניים! האיברים המיוחדים האלה זוהרים בחושך בזכות חיידקים מנצנצים שחיים בתוכם. כשדג הפנס רוצה לכבות את האור, הוא פשוט מושך מעין מכסה כהה או מכניס את הפנס לכיס קטן. זה עובד בדיוק כמו להדליק ולכבות פנסי מכונית באמצע הלילה!"
+  ],
+  "hn": [
+   "דָּג עִם פָּנָסִים מִתַּחַת לָעֵינַיִם?",
+   "הַכִּירוּ אֶת דַּג הַפָּנָס, שֶׁשּׂוֹחֶה בְּמַעֲמַקֵּי הָאוֹקְיָנוֹס הַחֲשׁוּכִים עִם פָּנָסִים אֲמִתִּיִּים מִתַּחַת לָעֵינַיִם! הָאֵיבָרִים הַמְּיֻחָדִים הָאֵלֶּה זוֹהֲרִים בַּחֹשֶׁךְ בִּזְכוּת חַיְדַּקִּים מְנַצְנְצִים שֶׁחַיִּים בְּתוֹכָם. כְּשֶׁדַּג הַפָּנָס רוֹצֶה לְכַבּוֹת אֶת הָאוֹר, הוּא פָּשׁוּט מוֹשֵׁךְ מֵעֵין מִכְסֶה כֵּהֶה אוֹ מַכְנִיס אֶת הַפָּנָס לְכִיס קָטָן. זֶה עוֹבֵד בְּדִיּוּק כְּמוֹ לְהַדְלִיק וּלְכַבּוֹת פַּנְסֵי מְכוֹנִית בְּאֶמְצַע הַלַּיְלָה!"
+  ],
+  "pt": [
+   "Um peixe com faróis nos olhos?",
+   "Conhece o peixe-lanterna, que nada nas profundezas escuras do oceano com verdadeiros faróis debaixo dos olhos! Estes órgãos especiais brilham no escuro graças a bactérias luminosas que vivem lá dentro. Quando o peixe quer apagar a luz, usa uma pálpebra escura ou encolhe o órgão para uma pequena bolsa. Funciona como ligar e desligar os faróis de um carro a meio da noite!"
+  ],
+  "au": {
+   "he": "audio/20261216-b-fcf4-he.ogg"
+  },
+  "img": {
+   "src": "img/20261216-b-fcf4.jpg",
+   "href": "https://en.wikipedia.org/wiki/Anomalopidae"
+  },
+  "src": {
+   "title": "Anomalopidae",
+   "url": "https://en.wikipedia.org/wiki/Anomalopidae"
+  },
+  "quote": "These light organs contain luminous bacteria and can be \"shut off\" by the fish using either a dark lid or by being drawn into a pouch.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261216-b-e82a",
+  "at": "2026-12-16",
+  "age": "big",
+  "topic": "tiny",
+  "idea": "Weaver ants build nests in trees by pulling leaves together with their jaws and using their silk-spinning larvae to glue them.",
+  "he": [
+   "איך נמלים בונות בית מעלים?",
+   "נמלי האורג הן בנאיות מדהימות שחיות על עצים גבוהים. כדי לבנות קן, כמה נמלים תופסות עלה בלסתות שלהן ומושכות אותו בכל הכוח, ואפילו יוצרות שרשרת חיה כדי לחבר עלים רחוקים. אז מגיעות נמלים שמחזיקות זחלים קטנים, וטופחות עליהם בעדינות כדי שיפרישו קורי משי. המשי החזק מדביק את העלים יחד, ממש כמו שפופרת דבק של הטבע!"
+  ],
+  "hn": [
+   "אֵיךְ נְמָלִים בּוֹנוֹת בַּיִת מֵעָלִים?",
+   "נַמְלֵי הָאוֹרֵג הֵן בַּנָּאִיּוֹת מַדְהִימוֹת שֶׁחַיּוֹת עַל עֵצִים גְּבוֹהִים. כְּדֵי לִבְנוֹת קֵן, כַּמָּה נְמָלִים תּוֹפְסוֹת עָלֶה בַּלְּסָתוֹת שֶׁלָּהֶן וּמוֹשְׁכוֹת אוֹתוֹ בְּכָל הַכֹּחַ, וַאֲפִלּוּ יוֹצְרוֹת שַׁרְשֶׁרֶת חַיָּה כְּדֵי לְחַבֵּר עָלִים רְחוֹקִים. אָז מַגִּיעוֹת נְמָלִים שֶׁמַּחְזִיקוֹת זְחָלִים קְטַנִּים, וְטוֹפְחוֹת עֲלֵיהֶם בַּעֲדִינוּת כְּדֵי שֶׁיַּפְרִישׁוּ קוּרֵי מֶשִׁי. הַמֶּשִׁי הֶחָזָק מַדְבִּיק אֶת הֶעָלִים יַחַד, מַמָּשׁ כְּמוֹ שְׁפוֹפֶרֶת דֶּבֶק שֶׁל הַטֶּבַע!"
+  ],
+  "pt": [
+   "Formigas que colam folhas?",
+   "As formigas-tecelãs são construtoras incríveis que vivem no cimo das árvores. Para construírem a sua casa, várias formigas puxam as folhas com as mandíbulas e formam correntes com os corpos para alcançar folhas distantes. Depois, outras obreiras seguram pequenas larvas e tocam-lhes suavemente para que elas soltem fios de seda. Esta seda resistente cola as folhas todas, como se fosse um tubo de cola da natureza!"
+  ],
+  "au": {
+   "he": "audio/20261216-b-e82a-he.ogg"
+  },
+  "img": {
+   "src": "img/20261216-b-e82a.jpg",
+   "href": "https://en.wikipedia.org/wiki/Weaver_ant"
+  },
+  "src": {
+   "title": "Weaver ant",
+   "url": "https://en.wikipedia.org/wiki/Weaver_ant"
+  },
+  "quote": "Upon reaching a seam to be joined, these workers tap the head of the clutched larvae, which causes them to excrete silk.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261216-b-3baa",
+  "at": "2026-12-16",
+  "age": "big",
+  "topic": "dinos",
+  "idea": "Microraptor was a small dinosaur with flight feathers on both its arms and legs, giving it four wings to glide through the air.",
+  "he": [
+   "דינוזאור עם ארבע כנפיים?",
+   "הכירו את המיקרורפטור, דינוזאור מיוחד במינו שלא הסתפק בשתי כנפיים בלבד. היו לו נוצות תעופה ארוכות גם על הידיים וגם על הרגליים, כך שלמעשה היו לו 4 כנפיים! הוא שקל בערך 1 קילוגרם, ממש כמו שקית סוכר קטנה, ודאה באוויר בקלילות. דמיינו מטוס זעיר עם כנפיים כפולות שמרחף בין העצים!"
+  ],
+  "hn": [
+   "דִּינוֹזָאוּר עִם אַרְבַּע כְּנָפַיִם?",
+   "הַכִּירוּ אֶת הַמִּיקְרוֹרַפְּטוֹר, דִּינוֹזָאוּר מְיֻחָד בְּמִינוֹ שֶׁלֹּא הִסְתַּפֵּק בִּשְׁתֵּי כְּנָפַיִם בִּלְבַד. הָיוּ לוֹ נוֹצוֹת תְּעוּפָה אֲרֻכּוֹת גַּם עַל הַיָּדַיִם וְגַם עַל הָרַגְלַיִם, כָּךְ שֶׁלְּמַעֲשֶׂה הָיוּ לוֹ 4 כְּנָפַיִם! הוּא שָׁקַל בְּעֵרֶךְ 1 קִילוֹגְרָם, מַמָּשׁ כְּמוֹ שַׂקִּית סֻכָּר קְטַנָּה, וְדָאָה בָּאֲוִיר בְּקַלִּילוּת. דַּמְיְנוּ מָטוֹס זָעִיר עִם כְּנָפַיִם כְּפוּלוֹת שֶׁמְּרַחֵף בֵּין הָעֵצִים!"
+  ],
+  "pt": [
+   "Um dinossauro com quatro asas?",
+   "Conhece o Microraptor, um dinossauro voador muito especial que não tinha apenas duas asas! Ele tinha penas compridas nos braços e também nas pernas, funcionando como 4 asas verdadeiras. Pesava cerca de 1 quilo, quase o mesmo que um pacote de arroz, e conseguia planar pelo ar com facilidade. Imagina um pequeno avião de asas duplas a planar velozmente!"
+  ],
+  "au": {
+   "he": "audio/20261216-b-3baa-he.ogg"
+  },
+  "img": {
+   "src": "img/20261216-b-3baa.png",
+   "href": "https://en.wikipedia.org/wiki/Microraptor"
+  },
+  "src": {
+   "title": "Microraptor",
+   "url": "https://en.wikipedia.org/wiki/Microraptor"
+  },
+  "quote": "Microraptor had long pennaceous feathers that formed aerodynamic surfaces on the arms and tail but also on the legs. This led paleontologist Xu Xing in 2003 to describe the first specimen to preserve this feature as a \"four-winged dinosaur\" and to speculate that it may have glided using all four limbs for lift.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261216-b-9c85",
+  "at": "2026-12-16",
+  "age": "big",
+  "topic": "plants",
+  "idea": "A Venus flytrap snaps shut in a tenth of a second only when its trigger hairs are touched twice within about 20 seconds.",
+  "he": [
+   "הצמח שיודע לספור שניות!",
+   "מלכודת ונוס היא צמח ירוק מופלא שלא סוגר את העלים שלו סתם כך. בתוך המלכודת יש שערות זעירות ורגישות במיוחד. היא תיסגר רק אם נוגעים בשערות פעמיים בתוך 20 שניות, כדי שטיפת גשם תמימה לא תבזבז לה אנרגיה. כשזה קורה, העלה נטרק בעשירית השנייה, מהר יותר ממה שאתם מספיקים למחוא כף!"
+  ],
+  "hn": [
+   "הַצֶּמַח שֶׁיּוֹדֵעַ לִסְפֹּר שְׁנִיּוֹת!",
+   "מַלְכּוֹדֶת וֵנוּס הִיא צֶמַח יָרוֹק מֻפְלָא שֶׁלֹּא סוֹגֵר אֶת הֶעָלִים שֶׁלּוֹ סְתָם כָּךְ. בְּתוֹךְ הַמַּלְכּוֹדֶת יֵשׁ שַׂעֲרוֹת זְעִירוֹת וּרְגִישׁוֹת בִּמְיוּחָד. הִיא תִּסָּגֵר רַק אִם נוֹגְעִים בַּשַּׂעֲרוֹת פַּעֲמַיִם בְּתוֹךְ 20 שְׁנִיּוֹת, כְּדֵי שֶׁטִּפַּת גֶּשֶׁם תְּמִימָה לֹא תְּבַזְבֵּז לָהּ אֶנֶרְגְּיָה. כְּשֶׁזֶּה קוֹרֶה, הֶעָלֶה נִטְרָק בְּעֲשִׂירִית הַשְּׁנִיָּה, מַהֵר יוֹתֵר מִמַּה שֶׁאַתֶּם מַסְפִּיקִים לִמְחֹא כַּף!"
+  ],
+  "pt": [
+   "A planta que conta segundos!",
+   "A apanha-moscas é uma planta incrível que não fecha as suas folhas por acaso. No interior da armadilha existem pelos minúsculos e muito sensíveis. A folha só se fecha se estes pelos forem tocados duas vezes no espaço de 20 segundos, para evitar fechar com uma simples gota de chuva. Quando isso acontece, ela fecha num décimo de segundo, mais depressa do que consegues bater palmas!"
+  ],
+  "au": {
+   "he": "audio/20261216-b-9c85-he.ogg"
+  },
+  "img": {
+   "src": "img/20261216-b-9c85.jpg",
+   "href": "https://en.wikipedia.org/wiki/Venus_flytrap"
+  },
+  "src": {
+   "title": "Venus flytrap",
+   "url": "https://en.wikipedia.org/wiki/Venus_flytrap"
+  },
+  "quote": "two trigger hairs must be touched in succession within 20 seconds of each other or one hair touched twice in rapid succession, whereupon the lobes of the trap will snap shut, typically in about one-tenth of a second.",
   "wow": 8,
   "origin": "daily"
  }
