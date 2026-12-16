@@ -809,7 +809,9 @@
    "Mais altos de manhã",
    "De manhã és cerca de um centímetro mais alto do que à noite. Durante o dia, as almofadinhas entre os ossos das costas ficam um bocadinho apertadas."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-34-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -833,7 +835,9 @@
    "A galinha é prima do T. rex",
    "As aves são, na verdade, dinossauros que sobreviveram até hoje. Ou seja, a galinha e o Tiranossauro rex têm antepassados em comum!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-35-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -857,7 +861,9 @@
    "Dinossauros aqui ao lado",
    "Perto da Lourinhã, a cerca de uma hora de Sintra, encontraram-se muitos fósseis de dinossauros, e até ovos com bebés lá dentro. Um dinossauro tem o nome da vila, o Lourinhanossauro, e há lá um parque de dinossauros!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-36-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -881,7 +887,9 @@
    "Braços pequenos, dentada gigante",
    "O T. rex tinha braços muito curtos para o tamanho dele. Mas tinha uma das dentadas mais fortes de qualquer animal terrestre de sempre."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-37-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -2770,6 +2778,270 @@
    "url": "https://en.wikipedia.org/wiki/Venus_flytrap"
   },
   "quote": "two trigger hairs must be touched in succession within 20 seconds of each other or one hair touched twice in rapid succession, whereupon the lobes of the trap will snap shut, typically in about one-tenth of a second.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261216-s-e382",
+  "at": "2026-12-16",
+  "age": "small",
+  "topic": "ocean",
+  "idea": "A narwhal's long spiral tusk is actually an enormous tooth that can grow up to 3 metres long.",
+  "he": [
+   "שן באורך של מכונית?",
+   "לנרוואל יש חט ארוך ומסולסל שנראה כמו קרן של חד-קרן, אבל זו בעצם שן ענקית! השן הזו יכולה לצמוח לאורך של 3 מטרים, ממש כמו מכונית קטנה. תארו לעצמכם לצחצח שן כל כך ארוכה!"
+  ],
+  "hn": [
+   "שֵׁן בְּאֹרֶךְ שֶׁל מְכוֹנִית?",
+   "לַנַּרְווָאל יֵשׁ חַט אָרֹךְ וּמְסֻלְסָל שֶׁנִּרְאֶה כְּמוֹ קֶרֶן שֶׁל חַד־קֶרֶן, אֲבָל זוֹ בְּעֶצֶם שֵׁן עֲנָקִית! הַשֵּׁן הַזּוֹ יְכוֹלָה לִצְמֹחַ לְאֹרֶךְ שֶׁל 3 מֶטְרִים, מַמָּשׁ כְּמוֹ מְכוֹנִית קְטַנָּה. תַּאֲרוּ לָכֶם לְצַחְצֵחַ שֵׁן כָּל כָּךְ אֲרֻכָּה!"
+  ],
+  "pt": [
+   "Um dente comprido como um carro",
+   "O narval tem uma presa comprida e em espiral que parece um chifre de unicórnio, mas é na verdade um dente gigante! Pode crescer até 3 metros de comprimento, o tamanho de um carro pequeno. Imagina ter de escovar um dente tão grande!"
+  ],
+  "au": {
+   "he": "audio/20261216-s-e382-he.ogg"
+  },
+  "img": {
+   "src": "img/20261216-s-e382.jpg",
+   "href": "https://en.wikipedia.org/wiki/Narwhal"
+  },
+  "src": {
+   "title": "Narwhal",
+   "url": "https://en.wikipedia.org/wiki/Narwhal"
+  },
+  "quote": "The most conspicuous trait of male narwhals is a long, spiralled tusk, which is a canine tooth that projects from the left side of the upper jaw.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261216-s-967b",
+  "at": "2026-12-16",
+  "age": "small",
+  "topic": "football",
+  "idea": "At the 1950 World Cup final in Brazil, nearly 200,000 spectators packed into the Maracanã Stadium, setting an all-time football record.",
+  "he": [
+   "האצטדיון הכי מלא בעולם!",
+   "בשנת 1950 הגיעו כמעט 200,000 אנשים לראות את גמר גביע העולם בכדורגל בברזיל! זה היה באצטדיון מרקנה, וזהו שיא עולמי של כל הזמנים. הקהל העצום הזה היה כמו עיר שלמה של אנשים ביציע!"
+  ],
+  "hn": [
+   "הָאִצְטַדְיוֹן הֲכִי מָלֵא בָּעוֹלָם!",
+   "בִּשְׁנַת 1950 הִגִּיעוּ כִּמְעַט 200,000 אֲנָשִׁים לִרְאוֹת אֶת גְּמַר גְּבִיעַ הָעוֹלָם בְּכַדּוּרֶגֶל בִּבְרָזִיל! זֶה הָיָה בְּאִצְטַדְיוֹן מָרָקָנָה, וְזֶהוּ שִׂיא עוֹלָמִי שֶׁל כָּל הַזְּמַנִּים. הַקָּהָל הָעֲצוּם הַזֶּה הָיָה כְּמוֹ עִיר שְׁלֵמָה שֶׁל אֲנָשִׁים בַּיָּצִיעַ!"
+  ],
+  "pt": [
+   "O estádio mais cheio do mundo!",
+   "Em 1950, quase 200.000 pessoas encheram o famoso Estádio do Maracanã para ver a final do Campeonato do Mundo de futebol! Foi a maior multidão de sempre num jogo. Havia tanta gente junta que parecia uma cidade inteira a ver a partida!"
+  ],
+  "au": {
+   "he": "audio/20261216-s-967b-he.ogg"
+  },
+  "img": {
+   "src": "img/20261216-s-967b.jpg",
+   "href": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+  },
+  "src": {
+   "title": "Maracanã Stadium",
+   "url": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+  },
+  "quote": "The official attendance of the final game was 199,854, with the actual attendance estimated to be about 210,000. In any case, it was the largest crowd ever to see a football game",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261216-s-e945",
+  "at": "2026-12-16",
+  "age": "small",
+  "topic": "animals",
+  "idea": "A woodpecker's tongue bone is so long that it winds around the outside of its skull to cushion its brain.",
+  "he": [
+   "לאן נכנסת הלשון של הנקר?",
+   "לנקר יש עצם לשון ארוכה מאוד! כשהוא מכניס את הלשון פנימה, היא מתלפפת מסביב לגולגולת שלו מבחוץ, ממש כמו חגורת בטיחות. דמיינו לשון כל כך ארוכה שיכולה להקיף את כל הראש שלכם!"
+  ],
+  "hn": [
+   "לְאָן נִכְנֶסֶת הַלָּשׁוֹן שֶׁל הַנַּקָּר?",
+   "לַנַּקָּר יֵשׁ עֶצֶם לָשׁוֹן אֲרוּכָה מְאוֹד! כְּשֶׁהוּא מַכְנִיס אֶת הַלָּשׁוֹן פְּנִימָה, הִיא מִתְלַפֶּפֶת מִסָּבִיב לַגֻּלְגֹּלֶת שֶׁלּוֹ מִבַּחוּץ, מַמָּשׁ כְּמוֹ חֲגוֹרַת בְּטִיחוּת. דַּמְיְנוּ לָשׁוֹן כָּל כָּךְ אֲרוּכָה שֶׁיְּכוֹלָה לְהַקִּיף אֶת כָּל הָרֹאשׁ שֶׁלָּכֶם!"
+  ],
+  "pt": [
+   "Onde cabe a língua do pica-pau?",
+   "O pica-pau tem um osso da língua tão comprido que dá a volta por fora do crânio! Ele protege a cabeça da ave como se fosse um cinto de segurança. Imagina teres uma língua tão longa que desse a volta à tua cabeça!"
+  ],
+  "au": {
+   "he": "audio/20261216-s-e945-he.ogg"
+  },
+  "img": {
+   "src": "img/20261216-s-e945.jpg",
+   "href": "https://en.wikipedia.org/wiki/Woodpecker"
+  },
+  "src": {
+   "title": "Woodpecker",
+   "url": "https://en.wikipedia.org/wiki/Woodpecker"
+  },
+  "quote": "Furthermore, the tongue bone (or hyoid bone) of the woodpecker is very long, and winds around outside the skull through a special cavity, thereby cushioning the brain.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261216-s-0919",
+  "at": "2026-12-16",
+  "age": "small",
+  "topic": "tiny",
+  "idea": "Honeypot ants drink so much sweet liquid that their bellies swell into round balls to store food for the colony.",
+  "he": [
+   "נמלים שנראות כמו סוכריות עגולות?",
+   "בקן של נמלי הדבש, יש נמלים מיוחדות ששותות המון צוף מתוק. הבטן שלהן מתנפחת ונהיית עגולה ממש כמו ענב גדול! הן שומרות את האוכל בפנים כדי להאכיל את כל החברות שלהן."
+  ],
+  "hn": [
+   "נְמָלִים שֶׁנִּרְאוֹת כְּמוֹ סֻכָּרִיּוֹת עֲגֻלּוֹת?",
+   "בַּקֵּן שֶׁל נִמְלֵי הַדְּבַשׁ, יֵשׁ נְמָלִים מְיֻחָדוֹת שֶׁשּׁוֹתוֹת הָמוֹן צוּף מָתוֹק. הַבֶּטֶן שֶׁלָּהֶן מִתְנַפַּחַת וְנִהְיֵית עֲגֻלָּה מַמָּשׁ כְּמוֹ עֵנָב גָּדוֹל! הֵן שׁוֹמְרוֹת אֶת הָאֹכֶל בִּפְנִים כְּדֵי לְהַאֲכִיל אֶת כָּל הַחֲבֵרוֹת שֶׁלָּהֶן."
+  ],
+  "pt": [
+   "Formigas que parecem uvas doces?",
+   "No formigueiro, algumas formigas bebem tanto líquido doce que a barriga incha até parecer uma bola! Ficam redondas como uvas e guardam essa comida toda para alimentar as outras formigas da família."
+  ],
+  "au": {
+   "he": "audio/20261216-s-0919-he.ogg"
+  },
+  "img": {
+   "src": "img/20261216-s-0919.jpg",
+   "href": "https://en.wikipedia.org/wiki/Honeypot_ant"
+  },
+  "src": {
+   "title": "Honeypot ant",
+   "url": "https://en.wikipedia.org/wiki/Honeypot_ant"
+  },
+  "quote": "Repletes are fed by other worker ants until their abdomens become swollen with honey. This extreme growth causes the repletes to become mostly immobile as they act as the \"living pantry\" for the colony.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261216-b-88c2",
+  "at": "2026-12-16",
+  "age": "big",
+  "topic": "inventions",
+  "idea": "Post-it notes were created by accident when a scientist trying to make an ultra-strong adhesive created a weak, reusable one instead.",
+  "he": [
+   "הטעות שהפכה לפתקית המפורסמת בעולם!",
+   "מכירים את הפתקיות הצהובות שנדבקות לכל מקום? מדען בשם ספנסר סילבר ניסה בכלל להמציא דבק סופר-חזק, חזק כמעט כמו מלט. במקום זה יצא לו בטעות דבק חלש במיוחד, שאפשר לקלף בקלות בלי לקרוע את הנייר! לקח כמה שנים עד שמישהו הבין שהדבק הזה מושלם לפתקים קטנים."
+  ],
+  "hn": [
+   "הַטָּעוּת שֶׁהָפְכָה לַפִּתְקִית הַמְּפֻרְסֶמֶת בָּעוֹלָם!",
+   "מַכִּירִים אֶת הַפִּתְקִיּוֹת הַצְּהֻבּוֹת שֶׁנִּדְבָּקוֹת לְכָל מָקוֹם? מַדְּעָן בְּשֵׁם סְפֶּנְסֶר סִילְבֶר נִסָּה בִּכְלָל לְהַמְצִיא דֶּבֶק סוּפֶּר-חָזָק, חָזָק כִּמְעַט כְּמוֹ מֶלֶט. בִּמְקוֹם זֶה יָצָא לוֹ בְּטָעוּת דֶּבֶק חַלָּשׁ בִּמְיוּחָד, שֶׁאֶפְשָׁר לְקַלֵּף בְּקַלּוּת בְּלִי לִקְרֹעַ אֶת הַנְּיָר! לָקַח כַּמָּה שָׁנִים עַד שֶׁמִּישֶׁהוּ הֵבִין שֶׁהַדֶּבֶק הַזֶּה מֻשְׁלָם לִפְתָקִים קְטַנִּים."
+  ],
+  "pt": [
+   "O erro que virou papelinho!",
+   "Conheces aqueles pequenos papéis amarelos que colas nos cadernos para não te esqueceres de nada? Um cientista chamado Spencer Silver tentava inventar uma cola superforte, resistente como cimento. Por engano, acabou por criar uma cola muito fraquinha, que saía sem rasgar as folhas! Anos mais tarde, perceberam que este pequeno falhanço era afinal uma invenção genial para deixar recados."
+  ],
+  "au": {
+   "he": "audio/20261216-b-88c2-he.ogg"
+  },
+  "img": {
+   "src": "img/20261216-b-88c2.png",
+   "href": "https://en.wikipedia.org/wiki/Post-it_note"
+  },
+  "src": {
+   "title": "Post-it note",
+   "url": "https://en.wikipedia.org/wiki/Post-it_note"
+  },
+  "quote": "In 1968, Spencer Silver, a scientist at 3M in the United States, attempted to develop a super-strong adhesive. Instead, he accidentally created a \"low-tack\", reusable, pressure-sensitive adhesive",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261216-b-4b14",
+  "at": "2026-12-16",
+  "age": "big",
+  "topic": "records",
+  "idea": "The Burj Khalifa is so tall that residents on the highest floors see the sun set minutes later than people on the ground.",
+  "he": [
+   "הבניין שרואה שקיעה מאוחרת!",
+   "בורג' ח'ליפה הוא הבניין הגבוה ביותר בעולם, והוא מתנשא לגובה של כמעט 830 מטרים! המגדל כל כך עצום, שאם תעמדו בקומות הגבוהות, תוכלו לראות את השמש שוקעת 3 דקות שלמות אחרי האנשים שלמטה. זה כאילו קיבלתם הצצה קטנה אל העתיד! אם תעלו מהר במעלית, תוכלו לראות את השקיעה פעמיים באותו יום."
+  ],
+  "hn": [
+   "הַבִּנְיָן שֶׁרוֹאֶה שְׁקִיעָה מְאֻחֶרֶת!",
+   "בּוּרג' חָ'לִיפָה הוּא הַבִּנְיָן הַגָּבוֹהַּ בְּיוֹתֵר בָּעוֹלָם, וְהוּא מִתְנַשֵּׂא לְגֹבַהּ שֶׁל כִּמְעַט 830 מֶטְרִים! הַמִּגְדָּל כָּל כָּךְ עָצוּם, שֶׁאִם תַּעַמְדוּ בַּקּוֹמוֹת הַגְּבוֹהוֹת, תּוּכְלוּ לִרְאוֹת אֶת הַשֶּׁמֶשׁ שׁוֹקַעַת 3 דַּקּוֹת שְׁלֵמוֹת אַחֲרֵי הָאֲנָשִׁים שֶׁלְּמַטָּה. זֶה כְּאִלּוּ קִבַּלְתֶּם הֲצָצָה קְטַנָּה אֶל הֶעָתִיד! אִם תַּעֲלוּ מַהֵר בַּמַּעֲלִית, תּוּכְלוּ לִרְאוֹת אֶת הַשְּׁקִיעָה פַּעֲמַיִם בְּאוֹתוֹ יוֹם."
+  ],
+  "pt": [
+   "O prédio que vê o pôr do sol atrasado!",
+   "O Burj Khalifa é o edifício mais alto do mundo e mede quase 830 metros de altura! Esta torre é tão gigantesca que as pessoas nos pisos mais altos veem o pôr do sol cerca de 3 minutos mais tarde do que quem está no chão. É quase como espreitar o futuro! Se subires depressa no elevador, consegues até ver o sol desaparecer duas vezes no mesmo dia."
+  ],
+  "au": {
+   "he": "audio/20261216-b-4b14-he.ogg"
+  },
+  "img": {
+   "src": "img/20261216-b-4b14.jpg",
+   "href": "https://en.wikipedia.org/wiki/Burj_Khalifa"
+  },
+  "src": {
+   "title": "Burj Khalifa",
+   "url": "https://en.wikipedia.org/wiki/Burj_Khalifa"
+  },
+  "quote": "On the higher floors, the sun is seen for several minutes after it has set at ground level. Those living above the 80th floor wait two extra minutes to break their Ramadan fast, and those living above the 150th floor wait three minutes.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261216-b-d8db",
+  "at": "2026-12-16",
+  "age": "big",
+  "topic": "history",
+  "idea": "Senet is an ancient Egyptian board game played over 5,000 years ago on a grid of thirty squares.",
+  "he": [
+   "משחק הקופסה של מצרים העתיקה!",
+   "אוהבים לשחק במשחקי קופסה עם חברים? במצרים העתיקה, לפני יותר מ-5,000 שנה, אנשים שיחקו במשחק שנקרא סנת! לוח המשחק היה עשוי מעץ או משנהב, ומחולק ל-30 משבצות בדיוק כמו מסלול תחרויות של ימינו. אפילו בקברו של המלך תות ענח' אמון מצאו לוחות סנת מפוארים כדי שיוכל להמשיך לשחק."
+  ],
+  "hn": [
+   "מִשְׂחַק הַקֻּפְסָה שֶׁל מִצְרַיִם הָעַתִּיקָה!",
+   "אוֹהֲבִים לְשַׂחֵק בְּמִשְׂחֲקֵי קֻפְסָה עִם חֲבֵרִים? בְּמִצְרַיִם הָעַתִּיקָה, לִפְנֵי יוֹתֵר מִ-5,000 שָׁנָה, אֲנָשִׁים שִׂחֲקוּ בְּמִשְׂחָק שֶׁנִּקְרָא סֶנֶת! לוּחַ הַמִּשְׂחָק הָיָה עָשׂוּי מֵעֵץ אוֹ מִשֶּׁנְהָב, וּמְחֻלָּק לִ-30 מִשְׁבְּצוֹת בְּדִיּוּק כְּמוֹ מַסְלוּל תַּחֲרֻיּוֹת שֶׁל יָמֵינוּ. אֲפִלּוּ בְּקִבְרוֹ שֶׁל הַמֶּלֶךְ תּוּת עַנְחְ' אָמוֹן מָצְאוּ לוּחוֹת סֶנֶת מְפֹאָרִים כְּדֵי שֶׁיּוּכַל לְהַמְשִׁיךְ לְשַׂחֵק."
+  ],
+  "pt": [
+   "O jogo de tabuleiro dos faraós!",
+   "Gostas de jogar jogos de tabuleiro com os teus amigos? No antigo Egito, há mais de 5000 anos, as pessoas já se divertiam com um jogo chamado Senet! O tabuleiro tinha 30 casas de madeira ou marfim, muito parecido com os jogos de percurso modernos. Até no túmulo do famoso faraó Tutankamon encontraram este jogo para ele poder passar o tempo!"
+  ],
+  "au": {
+   "he": "audio/20261216-b-d8db-he.ogg"
+  },
+  "img": {
+   "src": "img/20261216-b-d8db.jpg",
+   "href": "https://en.wikipedia.org/wiki/Senet"
+  },
+  "src": {
+   "title": "Senet",
+   "url": "https://en.wikipedia.org/wiki/Senet"
+  },
+  "quote": "the layout of the board was a grid of 30 squares, called \"houses\", arranged in three rows of ten. A complete senet game set would have contained a distinct set of five pawns for each of the two players.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261216-b-7567",
+  "at": "2026-12-16",
+  "age": "big",
+  "topic": "tiny",
+  "idea": "Nymphs of the Issus coleoptratus insect have mechanical gear teeth on their hind legs that intermesh to synchronize their jump.",
+  "he": [
+   "חרק עם גלגלי שיניים אמיתיים?",
+   "כשאתם רוכבים על אופניים, יש בהם גלגלי שיניים שמסובבים את הגלגלים. למדענים חיכתה הפתעה ענקית כשגילו חרק קטנטן עם גלגלי שיניים אמיתיים ברגליים! הצעירים של החרק הזה משתמשים בשיניים הזעירות שמשתלבות זו בזו כדי לדייק בקפיצה. כך שתי הרגליים האחוריות מזנקות בדיוק באותה אלפית שנייה, והוא לא מסתחרר באוויר."
+  ],
+  "hn": [
+   "חֶרֶק עִם גַּלְגַּלֵּי שִׁנַּיִם אֲמִתִּיִּים?",
+   "כְּשֶׁאַתֶּם רוֹכְבִים עַל אוֹפַנַּיִם, יֵשׁ בָּהֶם גַּלְגַּלֵּי שִׁנַּיִם שֶׁמְּסוֹבְבִים אֶת הַגַּלְגַּלִּים. לַמַּדְעָנִים חִכְּתָה הַפְתָּעָה עֲנָקִית כְּשֶׁגִּלּוּ חֶרֶק קְטַנְטַן עִם גַּלְגַּלֵּי שִׁנַּיִם אֲמִתִּיִּים בָּרַגְלַיִם! הַצְּעִירִים שֶׁל הַחֶרֶק הַזֶּה מִשְׁתַּמְּשִׁים בַּשִּׁנַּיִם הַזְּעִירוֹת שֶׁמִּשְׁתַּלְּבוֹת זוֹ בָּזוֹ כְּדֵי לְדַיֵּק בַּקְּפִיצָה. כָּךְ שְׁתֵּי הָרַגְלַיִם הָאֲחוֹרִיּוֹת מְזַנְּקוֹת בְּדִיּוּק בְּאוֹתָהּ אַלְפִית שְׁנִיָּה, וְהוּא לֹא מִסְתַּחְרֵר בָּאֲוִיר."
+  ],
+  "pt": [
+   "Um inseto com engrenagens mecânicas?",
+   "Quando andas de bicicleta, usas rodas dentadas para fazer as rodas girar. Sabias que existe um pequeno inseto com engrenagens parecidas nas próprias pernas? As crias deste bichinho têm dentes minúsculos que encaixam na perfeição antes de saltar. Assim, as patas traseiras movem-se ao mesmo tempo e o inseto não se descontrola no ar!"
+  ],
+  "au": {
+   "he": "audio/20261216-b-7567-he.ogg"
+  },
+  "img": {
+   "src": "img/20261216-b-7567.jpg",
+   "href": "https://en.wikipedia.org/wiki/Issus_coleoptratus"
+  },
+  "src": {
+   "title": "Issus coleoptratus",
+   "url": "https://en.wikipedia.org/wiki/Issus_coleoptratus"
+  },
+  "quote": "These gear-like structures have teeth that intermesh, keeping the legs synchronized when the insect jumps, preventing it from spiraling.",
   "wow": 8,
   "origin": "daily"
  }
