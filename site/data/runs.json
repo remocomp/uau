@@ -278,5 +278,28 @@
    }
   ],
   "total": 105
+ },
+ {
+  "at": "2026-12-17T11:45:23.937Z",
+  "made": {
+   "small": 4,
+   "big": 4
+  },
+  "audio": 12,
+  "ai": "gemini/gemini-3.8-flash, gemini/gemini-3.6-flash",
+  "notes": [],
+  "rejected": [
+   {
+    "band": "small",
+    "idea": "The Vasco da Gama Bridge in Lisbon is so long, stretching over 12 kilometres, that engineers had to factor in the curvature of the Earth when building it.",
+    "reason": "The article does not state that engineers had to factor in the curvature of the Earth when building the bridge."
+   },
+   {
+    "band": "big",
+    "idea": "Sunsets on Mars look blue instead of red because fine Martian dust scatters red light away while allowing blue light to pass directly through.",
+    "reason": "The article confirms that sunsets on Mars appear blue, but does not support the explanation that Martian dust scatters red light away while letting blue light pass directly through."
+   }
+  ],
+  "total": 113
  }
 ]

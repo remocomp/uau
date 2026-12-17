@@ -713,7 +713,9 @@
    "Os bebés têm mais ossos",
    "Um bebé nasce com cerca de 300 ossos, e um adulto tem só 206. Para onde foram? Ao crescer, alguns ossos juntam-se uns aos outros."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-30-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -737,7 +739,9 @@
    "O coração que nunca descansa",
    "O teu coração bate mais de cem mil vezes por dia, mesmo quando estás a dormir. Põe a mão no peito e sente-o a trabalhar!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-31-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -761,7 +765,9 @@
    "O estômago que não se come a si próprio",
    "O estômago tem um ácido tão forte que desfaz a comida. Para se proteger, cobre-se de muco e renova a sua parede de poucos em poucos dias."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-32-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -785,7 +791,9 @@
    "Dedos únicos",
    "Ninguém no mundo tem impressões digitais iguais às tuas, nem mesmo os gémeos verdadeiros. Formaram-se ainda antes de nasceres."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-33-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -3042,6 +3050,267 @@
    "url": "https://en.wikipedia.org/wiki/Issus_coleoptratus"
   },
   "quote": "These gear-like structures have teeth that intermesh, keeping the legs synchronized when the insect jumps, preventing it from spiraling.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261217-s-c2eb",
+  "at": "2026-12-17",
+  "age": "small",
+  "topic": "earth",
+  "idea": "Mount Sodom near the Dead Sea is made mostly of salt and continues to grow taller by about 3.5 millimetres every year.",
+  "he": [
+   "ההר שעשוי ממלח!",
+   "ידעתם שליד ים המלח יש הר מיוחד שכמעט כולו עשוי ממלח? ההר המדהים הזה אפילו גדל כל שנה בכמה מילימטרים, ממש כמו שאתם גובהים קצת בכל שנה!"
+  ],
+  "hn": [
+   "הָהָר שֶׁעָשׂוּי מִמֶּלַח!",
+   "יְדַעְתֶּם שֶׁלְּיַד יַם הַמֶּלַח יֵשׁ הַר מְיֻחָד שֶׁכִּמְעַט כֻּלּוֹ עָשׂוּי מִמֶּלַח? הָהָר הַמַּדְהִים הַזֶּה אֲפִלּוּ גָּדֵל כָּל שָׁנָה בְּכַמָּה מִילִימֶטְרִים, מַמָּשׁ כְּמוֹ שֶׁאַתֶּם גּוֹבְהִים קְצָת בְּכָל שָׁנָה!"
+  ],
+  "pt": [
+   "Uma montanha feita de sal!",
+   "Sabias que perto do Mar Morto existe uma montanha feita quase toda de sal? O mais incrível é que ela continua a crescer alguns milímetros todos os anos, tal como tu quando ficas mais alto!"
+  ],
+  "au": {
+   "he": "audio/20261217-s-c2eb-he.ogg"
+  },
+  "img": {
+   "src": "img/20261217-s-c2eb.jpg",
+   "href": "https://en.wikipedia.org/wiki/Mount_Sodom"
+  },
+  "src": {
+   "title": "Mount Sodom",
+   "url": "https://en.wikipedia.org/wiki/Mount_Sodom"
+  },
+  "quote": "Mount Sodom began its rise hundreds of thousands of years ago and continues to grow taller at a rate of 3.5 millimetres (0.14 in) a year.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261217-s-6a1c",
+  "at": "2026-12-17",
+  "age": "small",
+  "topic": "body",
+  "idea": "Tooth enamel is the hardest substance created in the human body.",
+  "he": [
+   "השריון הסודי של השיניים",
+   "הציפוי הלבן והמבריק שמכסה את השיניים שלכם נקרא אמייל, והוא החומר הכי קשה בכל גוף האדם! הוא אפילו חזק יותר מהעצמות שלכם, ומגן על השיניים שלכם כמו קסדה קטנה."
+  ],
+  "hn": [
+   "הַשִּׁרְיוֹן הַסּוֹדִי שֶׁל הַשִּׁנַּיִם",
+   "הַצִּפּוּי הַלָּבָן וְהַמַּבְרִיק שֶׁמְּכַסֶּה אֶת הַשִּׁנַּיִם שֶׁלָּכֶם נִקְרָא אֵמַיְל, וְהוּא הַחֹמֶר הֲכִי קָשֶׁה בְּכָל גּוּף הָאָדָם! הוּא אֲפִלּוּ חָזָק יוֹתֵר מֵהַעֲצָמוֹת שֶׁלָּכֶם, וּמָגֵן עַל הַשִּׁנַּיִם שֶׁלָּכֶם כְּמוֹ קַסְדָּה קְטַנָּה."
+  ],
+  "pt": [
+   "A armadura dos teus dentes",
+   "A camada brilhante que cobre os teus dentes chama-se esmalte e é a substância mais dura de todo o corpo humano! É ainda mais forte do que os teus ossos e protege cada dente como um pequeno capacete."
+  ],
+  "au": {
+   "he": "audio/20261217-s-6a1c-he.ogg"
+  },
+  "img": {
+   "src": "img/20261217-s-6a1c.jpg",
+   "href": "https://en.wikipedia.org/wiki/Tooth_enamel"
+  },
+  "src": {
+   "title": "Tooth enamel",
+   "url": "https://en.wikipedia.org/wiki/Tooth_enamel"
+  },
+  "quote": "Enamel is the hardest substance in the human body and contains the highest percentage of minerals (at 96%), with water and organic material composing the rest.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261217-s-7732",
+  "at": "2026-12-17",
+  "age": "small",
+  "topic": "body",
+  "idea": "Your eyes blink an average of about 17 times every minute to keep them clean and moist without you even thinking about it.",
+  "he": [
+   "כמה פעמים אתם ממצמצים?",
+   "העיניים שלכם ממצמצות בערך 17 פעמים בכל דקה! המצמוץ שוטף ומנקה את העין במהירות, ממש כמו המגבים של המכונית בגשם, בלי שבכלל תצטרכו לחשוב על זה."
+  ],
+  "hn": [
+   "כַּמָּה פְּעָמִים אַתֶּם מְמַצְמְצִים?",
+   "הָעֵינַיִם שֶׁלָּכֶם מְמַצְמְצוֹת בְּעֵרֶךְ 17 פְּעָמִים בְּכָל דַּקָּה! הַמִּצְמוּץ שׁוֹטֵף וּמְנַקֶּה אֶת הָעַיִן בִּמְהִירוּת, מַמָּשׁ כְּמוֹ הַמַּגָּבִים שֶׁל הַמְּכוֹנִית בַּגֶּשֶׁם, בְּלִי שֶׁבִּכְלָל תִּצְטָרְכוּ לַחְשׁב עַל זֶה."
+  ],
+  "pt": [
+   "Quantas vezes piscas os olhos?",
+   "Os teus olhos piscam em média cerca de 17 vezes por minuto! Este movimento limpa e molha os olhos num instante, tal como os limpa-para-brisas de um carro na chuva, sem precisares de pensar nisso."
+  ],
+  "au": {
+   "he": "audio/20261217-s-7732-he.ogg"
+  },
+  "img": null,
+  "src": {
+   "title": "Blinking",
+   "url": "https://en.wikipedia.org/wiki/Blinking"
+  },
+  "quote": "Generally, between each blink is an interval of 2–10 seconds; actual rates vary by individual, averaging around 17 blinks per minute in a laboratory setting.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261217-s-9cf6",
+  "at": "2026-12-17",
+  "age": "small",
+  "topic": "football",
+  "idea": "Before whistles were introduced, football referees waved a white handkerchief to show their decisions.",
+  "he": [
+   "מטפחת במקום משרוקית?",
+   "פעם, לפני שהיו משרוקיות במשחקי כדורגל, השופט היה מנופף במטפחת לבנה כדי לעצור את המשחק! זה נראה כמו מישהו שנפרד לשלום מרכבת. רק מאוחר יותר המציאו את השריקה החזקה שאתם מכירים היום."
+  ],
+  "hn": [
+   "מִטְפַּחַת בִּמְקוֹם מַשְׁרוֹקִית?",
+   "פַּעַם, לִפְנֵי שֶׁהָיוּ מַשְׁרוֹקִיּוֹת בְּמִשְׂחֲקֵי כַּדּוּרֶגֶל, הַשּׁוֹפֵט הָיָה מְנוֹפֵף בְּמִטְפַּחַת לְבָנָה כְּדֵי לַעֲצֹר אֶת הַמִּשְׂחָק! זֶה נִרְאָה כְּמוֹ מִישֶׁהוּ שֶׁנִּפְרָד לְשָׁלוֹם מֵרַכֶּבֶת. רַק מְאֻחָר יוֹתֵר הִמְצִיאוּ אֶת הַשְּׁרִיקָה הַחֲזָקָה שֶׁאַתֶּם מַכִּירִים הַיּוֹם."
+  ],
+  "pt": [
+   "Um lenço em vez de apito?",
+   "Sabias que, antigamente, os árbitros de futebol não tinham apito? Para parar o jogo, abanavam um lenço branco no ar, como quem se despede de um comboio. Só mais tarde começaram a apitar bem alto, como ouves hoje nos jogos!"
+  ],
+  "au": {
+   "he": "audio/20261217-s-9cf6-he.ogg"
+  },
+  "img": {
+   "src": "img/20261217-s-9cf6.jpg",
+   "href": "https://en.wikipedia.org/wiki/Referee_(association_football)"
+  },
+  "src": {
+   "title": "Referee (association football)",
+   "url": "https://en.wikipedia.org/wiki/Referee_(association_football)"
+  },
+  "quote": "Before the introduction of the whistle, referees indicated their decisions by waving a white handkerchief.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261217-b-fabe",
+  "at": "2026-12-17",
+  "age": "big",
+  "topic": "dinos",
+  "idea": "Lusotitan, a giant dinosaur discovered in Portugal, reached an estimated length of 25 metres.",
+  "he": [
+   "דינוזאור ענק באורך שני אוטובוסים!",
+   "הכירו את לוזוטיטן, דינוזאור ענק שהתגלה בפורטוגל. אורכו הגיע לכ-25 מטרים, ממש כמו שני אוטובוסים עירוניים שעומדים זה אחר זה! הוא שקל כמו עדר שלם של פילים והיה צמחוני רגוע שאכל עלים מצמרות העצים. דמיינו יצור כזה הולך ליד הבית שלכם!"
+  ],
+  "hn": [
+   "דִּינוֹזָאוּר עֲנָק בְּאֹרֶךְ שְׁנֵי אוֹטוֹבּוּסִים!",
+   "הַכִּירוּ אֶת לוּזוֹטִיטָן, דִּינוֹזָאוּר עֲנָק שֶׁהִתְגַּלָּה בְּפוֹרְטוּגָל. אָרְכּוֹ הִגִּיעַ לְכַ-25 מֶטְרִים, מַמָּשׁ כְּמוֹ שְׁנֵי אוֹטוֹבּוּסִים עִירוֹנִיִּים שֶׁעוֹמְדִים זֶה אַחַר זֶה! הוּא שָׁקַל כְּמוֹ עֵדֶר שָׁלֵם שֶׁל פִּילִים וְהָיָה צִמְחוֹנִי רָגוּעַ שֶׁאָכַל עָלִים מִצַּמְּרוֹת הָעֵצִים. דַּמְיְנוּ יְצוּר כָּזֶה הוֹלֵךְ לְיַד הַבַּיִת שֶׁלָּכֶם!"
+  ],
+  "pt": [
+   "Um dinossauro do tamanho de autocarros!",
+   "Já ouviste falar do Lusotitan? Este dinossauro gigante foi descoberto em Portugal e podia medir 25 metros de comprimento, o mesmo que dois autocarros alinhados! Ele pesava tanto como uma manada de elefantes, mas só comia folhas no cimo das árvores. Imagina como seria ver este gigante a passear na tua rua!"
+  ],
+  "au": {
+   "he": "audio/20261217-b-fabe-he.ogg"
+  },
+  "img": {
+   "src": "img/20261217-b-fabe.png",
+   "href": "https://en.wikipedia.org/wiki/Lusotitan"
+  },
+  "src": {
+   "title": "Lusotitan",
+   "url": "https://en.wikipedia.org/wiki/Lusotitan"
+  },
+  "quote": "A partial skeleton from the Bombarral Formation came from a 25 m (82 ft) long animal and, according to its describers, it comes from Lusotitan.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261217-b-3d7e",
+  "at": "2026-12-17",
+  "age": "big",
+  "topic": "food",
+  "idea": "Eating miracle fruit makes sour foods taste sweet for up to 30 minutes by binding to taste receptors on the tongue.",
+  "he": [
+   "הפרי שהופך לימון חמוץ למתוק!",
+   "תארו לעצמכם שאתם נוגסים בלימון חמוץ, אבל מרגישים טעם של סוכרייה מתוקה! זה בדיוק מה שעושה \"פרי הפלא\", פרי יער אדום ומיוחד מאפריקה. הוא נצמד ללשון שלכם וגורם לדברים חמוצים להרגיש מתוקים למשך כ-30 דקות. איזה קסם טעים!"
+  ],
+  "hn": [
+   "הַפְּרִי שֶׁהוֹפֵךְ לִימוֹן חָמוּץ לְמָתוֹק!",
+   "תָּאֲרוּ לְעַצְמְכֶם שֶׁאַתֶּם נוֹגְסִים בְּלִימוֹן חָמוּץ, אֲבָל מַרְגִּישִׁים טַעַם שֶׁל סוּכָּרִיָּה מְתוּקָה! זֶה בְּדִיּוּק מָה שֶׁעוֹשֶׂה \"פְּרִי הַפֶּלֶא\", פְּרִי יַעַר אָדֹם וּמְיֻחָד מֵאַפְרִיקָה. הוּא נִצְמָד לַלָּשׁוֹן שֶׁלָּכֶם וְגוֹרֵם לִדְבָרִים חֲמוּצִים לְהַרְגִּישׁ מְתוּקִים לְמֶשֶׁךְ כַּ-30 דַּקּוֹת. אֵיזֶה קֶסֶם טָעִים!"
+  ],
+  "pt": [
+   "O fruto que torna tudo doce!",
+   "Imagina morderes um limão super azedo e sentires o sabor de um rebuçado doce! É isso que acontece quando provas o \"fruto milagroso\", uma pequena baga vermelha de África. Uma substância especial agarra-se à tua língua e faz com que a comida azeda pareça doce durante cerca de 30 minutos. Parece magia, mas é pura ciência!"
+  ],
+  "au": {
+   "he": "audio/20261217-b-3d7e-he.ogg"
+  },
+  "img": {
+   "src": "img/20261217-b-3d7e.jpg",
+   "href": "https://en.wikipedia.org/wiki/Synsepalum_dulcificum"
+  },
+  "src": {
+   "title": "Synsepalum dulcificum",
+   "url": "https://en.wikipedia.org/wiki/Synsepalum_dulcificum"
+  },
+  "quote": "When the fleshy part of the fruit is eaten, this molecule binds to the tongue's taste buds, causing sour foods to taste sweet.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261217-b-98e1",
+  "at": "2026-12-17",
+  "age": "big",
+  "topic": "food",
+  "idea": "Carrots were originally purple and yellow before orange carrots were developed in Europe.",
+  "he": [
+   "ידעתם שגזרים היו פעם סגולים?",
+   "כשאתם חושבים על גזר, אתם בטח מדמיינים צבע כתום בוהק. אבל במשך מאות שנים, רוב הגזרים בעולם היו בכלל סגולים או צהובים, ממש כמו סלק צבעוני! רק לפני כ-400 שנה, חקלאים באירופה פיתחו את הגזרים הכתומים והמתוקים שאנחנו מכירים היום. בפעם הבאה שתאכלו גזר, תחשבו על ההיסטוריה הצבעונית שלו!"
+  ],
+  "hn": [
+   "יְדַעְתֶּם שֶׁגְּזָרִים הָיוּ פַּעַם סְגוּלִים?",
+   "כְּשֶׁאַתֶּם חוֹשְׁבִים עַל גֶּזֶר, אַתֶּם בֶּטַח מְדַמְיְנִים צֶבַע כָּתוֹם בּוֹהֵק. אֲבָל בְּמֶשֶׁךְ מֵאוֹת שָׁנִים, רוֹב הַגְּזָרִים בָּעוֹלָם הָיוּ בִּכְלָל סְגוּלִים אוֹ צְהוּבִים, מַמָּשׁ כְּמוֹ סֶלֶק צִבְעוֹנִי! רַק לִפְנֵי כַּ-400 שָׁנָה, חַקְלָאִים בְּאֵירוֹפָּה פִּתְּחוּ אֶת הַגְּזָרִים הַכְּתוּמִים וְהַמְּתוּקִים שֶׁאֲנַחְנוּ מַכִּירִים הַיּוֹם. בַּפַּעַם הַבָּאָה שֶׁתֹּאכְלוּ גֶּזֶר, תַּחְשְׁבוּ עַל הַהִיסְטוֹרְיָה הַצִּבְעוֹנִית שֶׁלּוֹ!"
+  ],
+  "pt": [
+   "As cenouras nem sempre foram laranjas!",
+   "Quando pensas numa cenoura, imaginas logo uma cor laranja viva, não é? Mas durante centenas de anos, quase todas as cenouras eram roxas ou amarelas, parecendo beterrabas coloridas! Só por volta do século XVII é que agricultores criaram as cenouras cor-de-laranja e doces que conheces hoje. Que surpresa tão colorida no teu prato!"
+  ],
+  "au": {
+   "he": "audio/20261217-b-98e1-he.ogg"
+  },
+  "img": {
+   "src": "img/20261217-b-98e1.jpg",
+   "href": "https://en.wikipedia.org/wiki/Carrot"
+  },
+  "src": {
+   "title": "Carrot",
+   "url": "https://en.wikipedia.org/wiki/Carrot"
+  },
+  "quote": "Specimens of the Eastern carrot that survive to the present day are commonly purple or yellow, and often have branched roots.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261217-b-e003",
+  "at": "2026-12-17",
+  "age": "big",
+  "topic": "space",
+  "idea": "Neptune has the fastest winds in the Solar System, blowing at speeds of over 2,000 kilometres per hour—faster than the speed of sound on Earth.",
+  "he": [
+   "הרוחות הכי מהירות בחלל!",
+   "תדמיינו רוח חזקה כל כך שהיא עפה מהר יותר ממטוס סילון! בכוכב לכת נפטון מנשבות הרוחות הכי מהירות במערכת השמש, במהירות של יותר מ-2,000 קילומטרים בשעה. זה מהיר יותר ממהירות הקול על כדור הארץ! אם הייתם עומדים שם, הרוח הייתה מעיפה אתכם בשנייה אחת."
+  ],
+  "hn": [
+   "הָרוּחוֹת הֲכִי מְהִירוֹת בַּחֲלָל!",
+   "תְּדַמְיְנוּ רוּחַ חֲזָקָה כָּל כָּךְ שֶׁהִיא עָפָה מַהֵר יוֹתֵר מִמָּטוֹס סִילוֹן! בְּכוֹכַב לֶכֶת נֶפְטוּן מְנַשְׁבוֹת הָרוּחוֹת הֲכִי מְהִירוֹת בְּמַעֲרֶכֶת הַשֶּׁמֶשׁ, בִּמְהִירוּת שֶׁל יוֹתֵר מִ-2,000 קִילוֹמֶטְרִים בְּשָׁעָה. זֶה מָהִיר יוֹתֵר מִמְּהִירוּת הַקּוֹל עַל כַּדּוּר הָאָרֶץ! אִם הֱיִיתֶם עוֹמְדִים שָׁם, הָרוּחַ הָיְתָה מְעִיפָה אֶתְכֶם בְּשְׁנִיָּה אַחַת."
+  ],
+  "pt": [
+   "Ventos mais rápidos do espaço!",
+   "Imagina um vento tão forte que sopra mais depressa do que um avião a jato! No planeta Neptuno existem os ventos mais rápidos de todo o Sistema Solar, a mais de 2000 quilómetros por hora. É até mais rápido do que a velocidade do som na Terra! Se estivesses lá, serias soprado num piscar de olhos."
+  ],
+  "au": {
+   "he": "audio/20261217-b-e003-he.ogg"
+  },
+  "img": {
+   "src": "img/20261217-b-e003.png",
+   "href": "https://en.wikipedia.org/wiki/Neptune"
+  },
+  "src": {
+   "title": "Neptune",
+   "url": "https://en.wikipedia.org/wiki/Neptune"
+  },
+  "quote": "These weather patterns are driven by the strongest sustained winds of any planet in the Solar System, as high as 2,100 km/h (580 m/s; 1,300 mph).",
   "wow": 8,
   "origin": "daily"
  }
