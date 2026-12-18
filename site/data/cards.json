@@ -617,7 +617,9 @@
    "O planeta que flutua",
    "Saturno é feito sobretudo de gases leves. Se houvesse uma banheira gigante que chegasse, ele flutuaria lá dentro!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-26-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -641,7 +643,9 @@
    "Luz que saiu há 8 minutos",
    "A luz do Sol demora cerca de 8 minutos a chegar até nós. Quando sentes o sol na cara, essa luz saiu de lá há 8 minutos!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-27-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -665,7 +669,9 @@
    "O planeta enferrujado",
    "Marte é vermelho porque o solo está cheio de ferrugem, como um prego velho. E tem o maior vulcão de todo o Sistema Solar."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-28-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -689,7 +695,9 @@
    "Porque não conseguimos fazer cócegas a nós próprios?",
    "O teu cérebro sabe antes o que a tua mão vai fazer, por isso não fica surpreendido. As cócegas só funcionam quando são uma surpresa!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-29-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -3311,6 +3319,270 @@
    "url": "https://en.wikipedia.org/wiki/Neptune"
   },
   "quote": "These weather patterns are driven by the strongest sustained winds of any planet in the Solar System, as high as 2,100 km/h (580 m/s; 1,300 mph).",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261218-s-9f41",
+  "at": "2026-12-18",
+  "age": "small",
+  "topic": "dinos",
+  "idea": "Compsognathus was one of the smallest known dinosaurs, growing to only about the size of a modern chicken.",
+  "he": [
+   "דינוזאור בגודל של תרנגולת?",
+   "הידעתם שלא כל הדינוזאורים היו ענקיים? הקומפסוגנתוס היה דינוזאור קטנטן! הוא היה בערך בגודל של תרנגולת מצויה. דמיינו מפלצתון קטן כזה רץ בגינה שלכם!"
+  ],
+  "hn": [
+   "דִּינוֹזָאוֹר בְּגֹדֶל שֶׁל תַּרְנְגֹלֶת?",
+   "הַיְדַעְתֶּם שֶׁלֹּא כָּל הַדִּינוֹזָאוֹרִים הָיוּ עֲנָקִיִּים? הַקּוֹמְפְּסוֹגְנָתוּס הָיָה דִּינוֹזָאוֹר קְטַנְטַן! הוּא הָיָה בְּעֵרֶךְ בְּגֹדֶל שֶׁל תַּרְנְגֹלֶת מְצוּיָה. דַּמְיְנוּ מִפְלַצְתּוֹן קָטָן כָּזֶה רָץ בַּגִּנָּה שֶׁלָּכֶם!"
+  ],
+  "pt": [
+   "Um dinossauro do tamanho duma galinha?",
+   "Sabias que nem todos os dinossauros eram gigantes? O Compsognathus era um dinossauro muito pequeno! Ele tinha praticamente o mesmo tamanho de uma galinha. Imagina ter um dinossauro desse tamanho no teu jardim!"
+  ],
+  "au": {
+   "he": "audio/20261218-s-9f41-he.ogg"
+  },
+  "img": {
+   "src": "img/20261218-s-9f41.jpg",
+   "href": "https://en.wikipedia.org/wiki/Compsognathus"
+  },
+  "src": {
+   "title": "Compsognathus",
+   "url": "https://en.wikipedia.org/wiki/Compsognathus"
+  },
+  "quote": "Members of its single species Compsognathus longipes could grow to around the size of a chicken.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261218-s-4774",
+  "at": "2026-12-18",
+  "age": "small",
+  "topic": "inventions",
+  "idea": "The Slinky toy was invented by accident when an engineer watched a fallen spring step across a surface.",
+  "he": [
+   "איך הומצא קפיץ הסלינקי?",
+   "הצעצוע המפורסם סלינקי הומצא לגמרי במקרה! מהנדס אחד הזיז בטעות קפיץ ממדף וראה אותו יורד מדרגה אחר מדרגה, ממש כמו סולם. הוא מיד הבין שזה יכול להיות משחק נפלא!"
+  ],
+  "hn": [
+   "אֵיךְ הוּמְצָא קְפִיץ הַסְּלִינְקִי?",
+   "הַצַּעֲצוּעַ הַמְּפֻרְסָם סְלִינְקִי הוּמְצָא לְגַמְרֵי בְּמִקְרֶה! מְהַנְדֵּס אֶחָד הֵזִיז בְּטָעוּת קְפִיץ מִמַּדָּף וְרָאָה אוֹתוֹ יוֹרֵד מַדְרֵגָה אַחַר מַדְרֵגָה, מַמָּשׁ כְּמוֹ סֻלָּם. הוּא מִיָּד הֵבִין שֶׁזֶּה יָכוֹל לִהְיוֹת מִשְׂחָק נִפְלָא!"
+  ],
+  "pt": [
+   "Como nasceu a mola Slinky?",
+   "Sabias que a mola Slinky foi inventada por acaso? Um engenheiro deixou cair uma mola de uma prateleira e viu-a a \"caminhar\" para baixo, como se descivesse escadas. Ele achou tanta piada que criou este brinquedo!"
+  ],
+  "au": {
+   "he": "audio/20261218-s-4774-he.ogg"
+  },
+  "img": {
+   "src": "img/20261218-s-4774.jpg",
+   "href": "https://en.wikipedia.org/wiki/Slinky"
+  },
+  "src": {
+   "title": "Slinky",
+   "url": "https://en.wikipedia.org/wiki/Slinky"
+  },
+  "quote": "In 1943, Richard T. James, a naval mechanical engineer, observed a spring \"stepping\" downward after being knocked off a shelf, then coming to rest in a vertical position.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261218-s-bc95",
+  "at": "2026-12-18",
+  "age": "small",
+  "topic": "records",
+  "idea": "The peregrine falcon is the fastest animal on Earth, diving through the air at speeds over 300 kilometres per hour.",
+  "he": [
+   "מי בעל החיים הכי מהיר?",
+   "בז נודד הוא בעל החיים הכי מהיר בעולם! כשהוא צולל למטה, הוא טס במהירות של יותר מ-300 קילומטרים בשעה – מהיר יותר ממכונית מרוץ! אם תסתכלו לשמיים, תראו אותו עף כמו מטוס סילון קטן."
+  ],
+  "hn": [
+   "מִי בַּעַל הַחַיִּים הֲכִי מָהִיר?",
+   "בַּז נוֹדֵד הוּא בַּעַל הַחַיִּים הֲכִי מָהִיר בָּעוֹלָם! כְּשֶׁהוּא צוֹלֵל לְמַטָּה, הוּא טָס בִּמְהִירוּת שֶׁל יוֹתֵר מִ-300 קִילוֹמֶטְרִים בְּשָׁעָה – מָהִיר יוֹתֵר מִמְּכוֹנִית מֵרוֹץ! אִם תִּסְתַּכְּלוּ לַשָּׁמַיִם, תִּרְאוּ אוֹתוֹ עָף כְּמוֹ מָטוֹס סִילוֹן קָטָן."
+  ],
+  "pt": [
+   "Qual é o animal mais rápido?",
+   "O falcão-peregrino é o animal mais rápido do mundo! Quando mergulha pelo ar, voa a mais de 300 quilómetros por hora, mais rápido do que um carro de corrida. Imagina só voares tão depressa como um avião!"
+  ],
+  "au": {
+   "he": "audio/20261218-s-bc95-he.ogg"
+  },
+  "img": {
+   "src": "img/20261218-s-bc95.jpg",
+   "href": "https://en.wikipedia.org/wiki/Peregrine_falcon"
+  },
+  "src": {
+   "title": "Peregrine falcon",
+   "url": "https://en.wikipedia.org/wiki/Peregrine_falcon"
+  },
+  "quote": "Some sources state that the peregrine falcon can reach over 320 km/h (200 mph) during its stoop, which would make it the fastest animal on the planet.",
+  "wow": 9,
+  "origin": "daily"
+ },
+ {
+  "id": "20261218-s-52cc",
+  "at": "2026-12-18",
+  "age": "small",
+  "topic": "dinos",
+  "idea": "Ankylosaurus had a large club made of solid bone at the end of its tail that could be up to 57 centimeters wide.",
+  "he": [
+   "זנב כמו פטיש ענקי!",
+   "הידעתם שלאנקילוזאורוס היה כדור עצם ענקי בקצה הזנב? הכדור הזה היה ברוחב של 57 סנטימטרים, ממש כמו כדור פיזיו גדול! הוא יכול היה לנענע את הזנב כדי להגן על עצמו."
+  ],
+  "hn": [
+   "זָנָב כְּמוֹ פַּטִּישׁ עֲנָקִי!",
+   "הֲיְדַעְתֶּם שֶׁלְּאַנְקִילוֹזָאוּרוּס הָיָה כַּדּוּר עֶצֶם עֲנָקִי בִּקְצֵה הַזָּנָב? הַכַּדּוּר הַזֶּה הָיָה בְּרוֹחַב שֶׁל 57 סַנְטִימֶטְרִים, מַמָּשׁ כְּמוֹ כַּדּוּר פִיזְיוֹ גָּדוֹל! הוּא יָכוֹל הָיָה לְנַעֲנֵעַ אֶת הַזָּנָב כְּדֵי לְהָגֵן עַל עַצְמוֹ."
+  ],
+  "pt": [
+   "Uma cauda com um martelo gigante!",
+   "Sabias que o Anquilosauro tinha uma grande bola de osso no fim da cauda? Essa bola podia ter 57 centímetros de largura, quase tão grande como uma bola de praia! Ele abanava a cauda para se proteger."
+  ],
+  "au": {
+   "he": "audio/20261218-s-52cc-he.ogg"
+  },
+  "img": {
+   "src": "img/20261218-s-52cc.jpg",
+   "href": "https://en.wikipedia.org/wiki/Ankylosaurus"
+  },
+  "src": {
+   "title": "Ankylosaurus",
+   "url": "https://en.wikipedia.org/wiki/Ankylosaurus"
+  },
+  "quote": "The tail club of AMNH 5214 is 60 cm (23+1⁄2 in) long, 49 cm (19+1⁄2 in) wide, and 19 cm (7+1⁄2 in) tall.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261218-b-aafa",
+  "at": "2026-12-18",
+  "age": "big",
+  "topic": "ocean",
+  "idea": "The colossal squid has the largest eyes of any living creature, measuring up to 27–30 centimetres across—about the size of a dinner plate.",
+  "he": [
+   "עיניים בגודל של צלחת!",
+   "האם ידעתם שלדיונון הענקי יש את העיניים הכי גדולות בעולם החי? לעין של הדיונון הזה יש קוטר של עד 30 סנטימטרים. זה כמעט בול בגודל של צלחת אוכל גדולה שיש לכם במטבח! העיניים הענקיות האלו עוזרות לו לראות בחושך המוחלט של האוקיינוס העמוק."
+  ],
+  "hn": [
+   "עֵינַיִם בְּגוֹדֶל שֶׁל צַלַּחַת!",
+   "הַאִם יְדַעְתֶּם שֶׁלַּדְּיוֹנוֹן הָעֲנָקִי יֵשׁ אֶת הָעֵינַיִם הֲכִי גְּדוֹלוֹת בְּעוֹלַם הַחַי? לָעַיִן שֶׁל הַדְּיוֹנוֹן הַזֶּה יֵשׁ קוֹטֶר שֶׁל עַד 30 סַנְטִימֶטְרִים. זֶה כִּמְעַט בּוּל בְּגוֹדֶל שֶׁל צַלַּחַת אֹכֶל גְּדוֹלָה שֶׁיֵּשׁ לָכֶם בַּמִּטְבָּח! הָעֵינַיִם הָעֲנָקִיּוֹת הָאֵלּוּ עוֹזְרוֹת לוֹ לִרְאוֹת בַּחֹשֶׁךְ הַמֻּחְלָט שֶׁל הָאוֹקְיָנוֹס הָעָמֹק."
+  ],
+  "pt": [
+   "Olhos do tamanho de um prato!",
+   "Sabias que a lula-colossal tem os maiores olhos de todo o reino animal? Os olhos desta criatura gigante podem medir até 30 centímetros de diâmetro. Isso é quase exatamente o tamanho de um prato de refeição grande que tens na tua cozinha! Estes olhos gigantescos ajudam a lula a ver no escuro absoluto do fundo do oceano."
+  ],
+  "au": {
+   "he": "audio/20261218-b-aafa-he.ogg"
+  },
+  "img": {
+   "src": "img/20261218-b-aafa.png",
+   "href": "https://en.wikipedia.org/wiki/Colossal_squid"
+  },
+  "src": {
+   "title": "Colossal squid",
+   "url": "https://en.wikipedia.org/wiki/Colossal_squid"
+  },
+  "quote": "The colossal squid also has the largest eyes documented in the animal kingdom, with a diameter of 27–30 cm (11–12 in).",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261218-b-7c25",
+  "at": "2026-12-18",
+  "age": "big",
+  "topic": "animals",
+  "idea": "The axolotl is a rare salamander that can regrow missing legs, its tail, and even parts of its heart and brain.",
+  "he": [
+   "האקסולוטל: סופר-גיבור של הטבע!",
+   "הכירו את האקסולוטל, סלמנדרה חמודה ומיוחדת במינה שחי במים! אם הוא מאבד רגל, זנב, או אפילו חלק מהלב או המוח, הגוף שלו פשוט מצמיח אותם מחדש! זה ממש כמו לשחק בלגו – אם חסר חלק, פשוט מחברים חלק חדש לגמרי. הוא נראה כאילו הוא תמיד מחייך עם זימים צבעוניים שיוצאים לו מהראש."
+  ],
+  "hn": [
+   "הָאֶקְסוֹלוֹטְל: סוּפֶּר-גִּבּוֹר שֶׁל הַטֶּבַע!",
+   "הַכִּירוּ אֶת הָאֶקְסוֹלוֹטְל, סָלָמַנְדְּרָה חֲמוּדָה וּמְיֻחֶדֶת בְּמִינָהּ שֶׁחַי בַּמַּיִם! אִם הוּא מְאַבֵּד רֶגֶל, זָנָב, אוֹ אֲפִילּוּ חֵלֶק מֵהַלֵּב אוֹ הַמֹּחַ, הַגּוּף שֶׁלּוֹ פָּשׁוּט מַצְמִיחַ אוֹתָם מֵחָדָשׁ! זֶה מַמָּשׁ כְּמוֹ לְשַׂחֵק בְּלֶגוֹ – אִם חָסֵר חֵלֶק, פָּשׁוּט מְחַבְּרִים חֵלֶק חָדָשׁ לְגַמְרֵי. הוּא נִרְאֶה כְּאִלּוּ הוּא תָּמִיד מְחַיֵּךְ עִם זִימִים צִבְעוֹנִיִּים שֶׁיּוֹצְאִים לוֹ מֵהָרֹאשׁ."
+  ],
+  "pt": [
+   "O axolote: o super-herói da natureza!",
+   "Conhece o axolote, uma salamandra fantástica que vive na água! Se ele perder uma pata, a cauda ou até partes do coração e do cérebro, o seu corpo consegue fazer crescer tudo de novo! É exatamente como construir com peças de Lego, onde podes sempre pôr uma peça nova se faltar alguma. Além disso, ele parece estar sempre a sorrir com as suas guelras coloridas!"
+  ],
+  "au": {
+   "he": "audio/20261218-b-7c25-he.ogg"
+  },
+  "img": {
+   "src": "img/20261218-b-7c25.jpg",
+   "href": "https://en.wikipedia.org/wiki/Axolotl"
+  },
+  "src": {
+   "title": "Axolotl",
+   "url": "https://en.wikipedia.org/wiki/Axolotl"
+  },
+  "quote": "Entire lost appendages, such as the limbs and tail, can regrow over a period of weeks to months.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261218-b-2c7c",
+  "at": "2026-12-18",
+  "age": "big",
+  "topic": "dinos",
+  "idea": "Carnotaurus was a dinosaur with arms proportionally shorter than any other large meat-eating dinosaur, including T. rex, and fused, immobile fingers.",
+  "he": [
+   "הדינוזאור עם הידיים הכי קטנות!",
+   "מכירים את הטי-רקס והידיים הקטנות שלו? לדינוזאור קרנוטאורוס היו ידיים קטנות עוד יותר מכל דינוזאור ענק אחר! האצבעות שלו היו מחוברות יחד ולא יכלו לזוז כלל. הידיים שלו היו קצרות בערך כמו סרגל של 30 סנטימטרים, כך שהוא לא יכול היה להביא אוכל לפה."
+  ],
+  "hn": [
+   "הַדִּינוֹזָאוּר עִם הַיָּדַיִם הֲכִי קְטַנּוֹת!",
+   "מַכִּירִים אֶת הַטִּי-רֶקְס וְהַיָּדַיִם הַקְּטַנּוֹת שֶׁלּוֹ? לַדִּינוֹזָאוּר קַרְנוֹטָאוּרוּס הָיוּ יָדַיִם קְטַנּוֹת עוֹד יוֹתֵר מִכָּל דִּינוֹזָאוּר עֲנָק אַחֵר! הָאֶצְבָּעוֹת שֶׁלּוֹ הָיוּ מְחֻבָּרוֹת יַחַד וְלֹא יָכְלוּ לָזוּז כְּלָל. הַיָּדַיִם שֶׁלּוֹ הָיוּ קְצָרוֹת בְּעֶרֶךְ כְּמוֹ סַרְגֵּל שֶׁל 30 סַנְטִימֶטְרִים, כָּךְ שֶׁהוּא לֹא יָכוֹל הָיָה לְהָבִיא אֹכֶל לַפֶּה."
+  ],
+  "pt": [
+   "O dinossauro com os braços mais pequeninos!",
+   "Conheces o T-Rex e os seus braços curtos? O dinossauro Carnotauro tinha braços ainda menores do que qualquer outro grande dinossauro! As suas mãos eram tão pequenas que os dedos estavam colados e nem se podiam mexer. Os braços dele eram do tamanho de uma regra escolar de 30 centímetros, por isso nem sequer conseguiam levar comida à boca!"
+  ],
+  "au": {
+   "he": "audio/20261218-b-2c7c-he.ogg"
+  },
+  "img": {
+   "src": "img/20261218-b-2c7c.jpg",
+   "href": "https://en.wikipedia.org/wiki/Carnotaurus"
+  },
+  "src": {
+   "title": "Carnotaurus",
+   "url": "https://en.wikipedia.org/wiki/Carnotaurus"
+  },
+  "quote": "The forelimbs were proportionally shorter than in any other large carnivorous dinosaurs, including tyrannosaurids.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261218-b-94f6",
+  "at": "2026-12-18",
+  "age": "big",
+  "topic": "space",
+  "idea": "The Voyager 1 space probe carries a golden record containing sounds of Earth, music, and spoken greetings as it travels into interstellar space.",
+  "he": [
+   "תקליט הזהב שנוסע בין הכוכבים!",
+   "החללית וויאג'ר 1 טסה עמוק בחלל הרחוק, והיא נושאת עמה תקליט מוזהב מיוחד במינו. התקליט מכיל קולות מתוצרת כדור הארץ, כמו שירת לווייתנים, מוזיקה וברכות ב-55 שפות שונות! התקליט הזה שמור בתוך החללית כמו גלויה קסומה שנשלחה לחלל החיצון. אם יצורים בחלל ימצאו אותו יום אחד, הם יוכלו לשמוע איך נשמע הבית שלנו."
+  ],
+  "hn": [
+   "תַּקְלִיט הַזָּהָב שֶׁנּוֹסֵעַ בֵּין הַכּוֹכָבִים!",
+   "הַחֲלָלִית וּוִיאָגְ'ר 1 טָסָה עָמֹק בַּחֲלָל הָרָחוֹק, וְהִיא נוֹשֵׂאת עִמָּהּ תַּקְלִיט מֻזְהָב מְיֻחָד בְּמִינוֹ. הַתַּקְלִיט מְכִיל קוֹלוֹת מִתּוֹצֶרֶת כַּדּוּר הָאָרֶץ, כְּמוֹ שִׁירַת לִוְיָתָנִים, מוּזִיקָה וּבְרָכוֹת בְּ-55 שָׂפוֹת שוֹנוֹת! הַתַּקְלִיט הַזֶּה שָׁמוּר בְּתוֹךְ הַחֲלָלִית כְּמוֹ גְּלוּיָה קְסוּמָה שֶׁנִּשְׁלְחָה לַחֲלָל הַחִיצוֹן. אִם יְצוּרִים בַּחֲלָל יִמְצְאוּ אוֹתוֹ יוֹם אֶחָד, הֵם יוּכְלוּ לִשְׁמֹעַ אֵיךְ נִשְׁמָע הַבַּיִת שֶׁלָּנוּ."
+  ],
+  "pt": [
+   "O disco de ouro que viaja pelo espaço!",
+   "A sonda espacial Voyager 1 está a viajar no espaço distante e leva consigo um disco de ouro muito especial. Este disco contém sons da Terra, como o canto das baleias, música e saudações em 55 línguas diferentes! É como uma mensagem numa garrafa lançada num oceano gigante de estrelas. Se algum extraterrestre o encontrar um dia, poderá ouvir como é o nosso planeta!"
+  ],
+  "au": {
+   "he": "audio/20261218-b-94f6-he.ogg"
+  },
+  "img": {
+   "src": "img/20261218-b-94f6.jpg",
+   "href": "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
+  },
+  "src": {
+   "title": "Voyager Golden Record",
+   "url": "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
+  },
+  "quote": "Both Voyager 1 and Voyager 2 have reached interstellar space, the region between stars where the galactic plasma is present.",
   "wow": 8,
   "origin": "daily"
  }
