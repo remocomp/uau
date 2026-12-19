@@ -521,7 +521,9 @@
    "Um dia mais comprido que um ano",
    "Em Vénus, um dia dura mais do que um ano inteiro! O planeta roda sobre si mesmo tão devagar que dá a volta ao Sol primeiro."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-22-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -545,7 +547,9 @@
    "Pegadas que nunca desaparecem",
    "Na Lua não há vento nem chuva. Por isso, as pegadas dos astronautas podem ficar lá milhões de anos."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-23-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -569,7 +573,9 @@
    "Quantas Terras cabem no Sol?",
    "O Sol é tão grande que caberiam lá dentro mais de um milhão de planetas Terra!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-24-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -593,7 +599,9 @@
    "Mais altos no espaço",
    "No espaço quase não há gravidade a apertar as costas, por isso os astronautas ficam uns centímetros mais altos. Quando voltam à Terra, encolhem outra vez."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-25-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -3584,6 +3592,267 @@
   },
   "quote": "Both Voyager 1 and Voyager 2 have reached interstellar space, the region between stars where the galactic plasma is present.",
   "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261219-s-65ff",
+  "at": "2026-12-19",
+  "age": "small",
+  "topic": "animals",
+  "idea": "Beavers have bright orange front teeth because their enamel contains iron, making them strong enough to chew through trees.",
+  "he": [
+   "שיניים כתומות כמו גזר?",
+   "ידעתם שלבונים יש שיניים קדמיות בצבע כתום מבריק? השיניים שלהם מכילות ברזל חזק, ממש כמו מתכת! בזכות הברזל הזה, הבונים יכולים לכרסם גזעי עץ עבים ולבנות סכרים במים."
+  ],
+  "hn": [
+   "שִׁינַּיִם כְּתֻמּוֹת כְּמוֹ גֶּזֶר?",
+   "יְדַעְתֶּם שֶׁלַּבּוֹנִים יֵשׁ שִׁינַּיִם קַדְמִיּוֹת בְּצֶבַע כָּתֹם מַבְרִיק? הַשִּׁינַּיִם שֶׁלָּהֶם מְכִילוֹת בַּרְזֶל חָזָק, מַמָּשׁ כְּמוֹ מַתֶּכֶת! בִּזְכוּת הַבַּרְזֶל הַזֶּה, הַבּוֹנִים יְכוֹלִים לִכְרְסֵם גִּזְעֵי עֵץ עָבִים וְלִבְנוֹת סְכָרִים בַּמַּיִם."
+  ],
+  "pt": [
+   "Dentes cor-de-laranja?",
+   "Sabias que os castores têm os dentes da frente cor-de-laranja? Os dentes deles têm ferro, por isso são fortes como metal! Assim, eles conseguem roer troncos de árvores inteiros para construir as suas casas na água."
+  ],
+  "au": {
+   "he": "audio/20261219-s-65ff-he.ogg"
+  },
+  "img": {
+   "src": "img/20261219-s-65ff.jpg",
+   "href": "https://en.wikipedia.org/wiki/Beaver"
+  },
+  "src": {
+   "title": "Beaver",
+   "url": "https://en.wikipedia.org/wiki/Beaver"
+  },
+  "quote": "The incisors are covered in a thick enamel that is colored orange or reddish-brown by iron compounds.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261219-s-fecb",
+  "at": "2026-12-19",
+  "age": "small",
+  "topic": "animals",
+  "idea": "The wood frog can freeze solid during winter weather, stopping its heartbeat, and thaw out healthy in the spring.",
+  "he": [
+   "הצפרדע שהופכת לארטיק?",
+   "הכירו את צפרדע העץ! בחורף המושלג, הגוף שלה קופא לחלוטין וגם הלב שלה מפסיק לפעום, ממש כמו ארטיק קרח. באביב, כשהשלג נמס, היא מפשירה, קמה על הרגליים וממשיכה לקפוץ בשמחה!"
+  ],
+  "hn": [
+   "הַצְפַרְדֵּעַ שֶׁהוֹפֶכֶת לְאַרְטִיק?",
+   "הַכִּירוּ אֶת צְפַרְדֵּעַ הָעֵץ! בַּחוֹרֶף הַמּוּשְׁלָג, הַגּוּף שֶׁלָּהּ קוֹפֵא לַחֲלוּטִין וְגַם הַלֵּב שֶׁלָּהּ מַפְסִיק לִפְעוֹם, מַמָּשׁ כְּמוֹ אַרְטִיק קֶרַח. בָּאָבִיב, כְּשֶׁהַשֶּׁלֶג נָמֵס, הִיא מַפְשִׁירָה, קָמָה עַל הָרַגְלַיִם וּמַמְשִׁיכָה לִקְפּוֹץ בְּשִׂמְחָה!"
+  ],
+  "pt": [
+   "Uma rã que vira gelado?",
+   "Já imaginas virar gelado no inverno? A rã-da-madeira congela quase por completo quando faz muito frio e o seu coração até pára de bater. Na primavera, quando o gelo derrete, ela acorda e volta a saltar feliz!"
+  ],
+  "au": {
+   "he": "audio/20261219-s-fecb-he.ogg"
+  },
+  "img": {
+   "src": "img/20261219-s-fecb.jpg",
+   "href": "https://en.wikipedia.org/wiki/Wood_frog"
+  },
+  "src": {
+   "title": "Wood frog",
+   "url": "https://en.wikipedia.org/wiki/Wood_frog"
+  },
+  "quote": "When frozen, wood frogs have no detectable vital signs: no heartbeat, breathing, blood circulation, muscle movement, or detectable brain activity.",
+  "wow": 9,
+  "origin": "daily"
+ },
+ {
+  "id": "20261219-s-a04e",
+  "at": "2026-12-19",
+  "age": "small",
+  "topic": "food",
+  "idea": "A pineapple is actually a large cluster of many small berries that grew and fused together.",
+  "he": [
+   "הידעתם? אננס הוא מסיבת פירות!",
+   "אננס הוא לא פרי אחד בודד, אלא המון פירות קטנים שצמחו יחד והתחברו לפרי אחד גדול! זה כמו קוביות לגו קטנות שמתחברות לארמון מתוק וטעים."
+  ],
+  "hn": [
+   "הַיְדַעְתֶּם? אָנָנָס הוּא מְסִבַּת פֵּרוֹת!",
+   "אָנָנָס הוּא לֹא פְּרִי אֶחָד בּוֹדֵד, אֶלָּא הֲמוֹן פֵּרוֹת קְטַנִּים שֶׁצָּמְחוּ יַחַד וְהִתְחַבְּרוּ לִפְרִי אֶחָד גָּדוֹל! זֶה כְּמוֹ קֻבִּיּוֹת לֶגוֹ קְטַנּוֹת שֶׁמִּתְחַבְּרוֹת לְאַרְמוֹן מָתוֹק וְטָעִים."
+  ],
+  "pt": [
+   "O ananás é muitos frutos!",
+   "Sabias que o ananás não é só um fruto? Na verdade, é uma grande família de pequenas bagas que cresceram e se colaram todas! É como se fossem peças de Lego a juntarem-se num sumo delicioso."
+  ],
+  "au": {
+   "he": "audio/20261219-s-a04e-he.ogg"
+  },
+  "img": {
+   "src": "img/20261219-s-a04e.jpg",
+   "href": "https://en.wikipedia.org/wiki/Pineapple"
+  },
+  "src": {
+   "title": "Pineapple",
+   "url": "https://en.wikipedia.org/wiki/Pineapple"
+  },
+  "quote": "The ovaries develop into berries, which coalesce into a large, compact, multiple fruit.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261219-s-756d",
+  "at": "2026-12-19",
+  "age": "small",
+  "topic": "history",
+  "idea": "In ancient Roman cities, people often ate lunch at street counters called thermopolia, which served hot, ready-made food.",
+  "he": [
+   "מסעדת אוכל מהיר ברומא העתיקה!",
+   "לפני המון שנים, לרומאים העתיקים לא תמיד הייתה מסעדה או מטבח בבית. אז הם הלכו לדוכן ברחוב שנקרא תרמופוליום וקנו אוכל חם ומוכן! זה היה ממש כמו ללכת לקנות פיצה בדוכן היום."
+  ],
+  "hn": [
+   "מִסְעָדַת אוֹכֵל מָהִיר בְּרוֹמָא הָעַתִּיקָה!",
+   "לִפְנֵי הֲמוֹן שָׁנִים, לָרוֹמָאִים הָעַתִּיקִים לֹא תָּמִיד הָיְתָה מִסְעָדָה אוֹ מִטְבָּח בַּבַּיִת. אָז הֵם הָלְכוּ לְדוּכָן בָּרְחוֹב שֶׁנִּקְרָא תֶּרְמוֹפּוֹלְיוּם וְקָנוּ אוֹכֵל חַם וּמוּכָן! זֶה הָיָה מַמָּשׁ כְּמוֹ לָלֶכֶת לִקְנוֹת פִּיצָה בְּדוּכָן הַיּוֹם."
+  ],
+  "pt": [
+   "O \"fast food\" da antiga Roma!",
+   "Sabias que os antigos romanos já comiam comida rápida na rua? Eles iam a balcões chamados termopólios para comprar refeições quentes e prontas. Era exatamente como quando vais comprar uma fatia de pizza num balcão!"
+  ],
+  "au": {
+   "he": "audio/20261219-s-756d-he.ogg"
+  },
+  "img": {
+   "src": "img/20261219-s-756d.jpg",
+   "href": "https://en.wikipedia.org/wiki/Thermopolium"
+  },
+  "src": {
+   "title": "Thermopolium",
+   "url": "https://en.wikipedia.org/wiki/Thermopolium"
+  },
+  "quote": "In the ancient Greco-Roman world, a Thermopolium (pl.: Thermopolia), from Greek θερמוπώλειον (thermopōlion), i.e. cook-shop, literally \"a place where something hot is sold\", was a commercial establishment where it was possible to purchase ready-to-eat food.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261219-b-a3b0",
+  "at": "2026-12-19",
+  "age": "big",
+  "topic": "inventions",
+  "idea": "The ice cream cone became mainstream at the 1904 St. Louis World's Fair when an ice cream vendor ran out of paper cups and rolled up waffles to hold the ice cream.",
+  "he": [
+   "איך הומצא גביע הגלידה?",
+   "מדמיינים אכילת גלידה טעימה בלי כפית ובלי קערה? ביריד גדול בשנת 1904, למוכר גלידה אחד נגמרו כוסיות הנייר. השכן שלו בדוכן, שמכר וופלים פריכים, גילגל וופל לצורת קונוס והציע לשים בתוכו את הגלידה! הרעיון המתוק הזה הפך ללהיט ענקי שכולנו אוהבים עד היום."
+  ],
+  "hn": [
+   "אֵיךְ הוּמְצָא גְּבִיעַ הַגְּלִידָה?",
+   "מְדַמְיְנִים אֲכִילַת גְּלִידָה טְעִימָה בְּלִי כַּפִּית וּבְלִי קְעָרָה? בִּיְרִיד גָּדוֹל בִּשְׁנַת 1904, לְמוֹכֵר גְּלִידָה אֶחָד נִגְמְרוּ כּוֹסִיּוֹת הַנְּיָר. הַשָּׁכֵן שֶׁלּוֹ בַּדּוּכָן, שֶׁמָּכַר וַוֹפְלִים פְּרִיכִים, גִּלְגֵּל וַוֹפֶל לְצוּרַת קוֹנוֹס וְהִצִּיעַ לָשִׂים בְּתוֹכוֹ אֶת הַגְּלִידָה! הָרַעְיוֹן הַמָּתוֹק הַזֶּה הָפַךְ לְלָהִיט עֲנָקִי שֶׁכֻּלָּנוּ אוֹהֲבִים עַד הַיּוֹם."
+  ],
+  "pt": [
+   "Como nasceu o cone de gelado?",
+   "Consegues imaginar comer um gelado sem usar uma colher ou uma taça? Numa grande feira em 1904, um vendedor de gelados ficou sem copos de papel. O seu vizinho de banca enrolou um waffle crocante em forma de cone e colocou o gelado lá dentro! Esta ideia deliciosa tornou-se um sucesso mundial que tu adoras até hoje."
+  ],
+  "au": {
+   "he": "audio/20261219-b-a3b0-he.ogg"
+  },
+  "img": {
+   "src": "img/20261219-b-a3b0.jpg",
+   "href": "https://en.wikipedia.org/wiki/Ice_cream_cone"
+  },
+  "src": {
+   "title": "Ice cream cone",
+   "url": "https://en.wikipedia.org/wiki/Ice_cream_cone"
+  },
+  "quote": "At the St. Louis World's Fair in 1904, after an ice cream vendor ran out of paper cups, a Syrian concessionaire named Ernest A. Hamwi offered a solution by curling a waffle cookie into a receptacle for the ice cream.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261219-b-effa",
+  "at": "2026-12-19",
+  "age": "big",
+  "topic": "records",
+  "idea": "The Danyang–Kunshan Grand Bridge in China is 164.8 kilometres long, holding the Guinness World Record for the longest bridge in the world.",
+  "he": [
+   "הגשר הארוך ביותר בעולם!",
+   "הייתם רוצים לנסוע על גשר שלא נגמר? הגשר הגדול דניאנג-קונשאן בסין הוא באורך של כמעט 165 קילומטרים! זה ארוך יותר מהמרחק שבין תל אביב לחיפה ובחזרה. רכבות מהירות טסות עליו מעל אגמים ושדות, והוא מחזיק בשיא גינס כגשר הארוך בתבל."
+  ],
+  "hn": [
+   "הַגֶּשֶׁר הָאָרֹךְ בְּיוֹתֵר בָּעוֹלָם!",
+   "הֱיִיתֶם רוֹצִים לִנְסֹעַ עַל גֶּשֶׁר שֶׁלֹּא נִגְמָר? הַגֶּשֶׁר הַגָּדוֹל דַּנְיָאנְג-קוּנְשָׁאן בְּסִין הוּא בְּאֹרֶךְ שֶׁל כִּמְעַט 165 קִילוֹמֶטְרִים! זֶה אָרֹךְ יוֹתֵר מֵהַמֶּרְחָק שֶׁבֵּין תֵּל אָבִיב לְחֵיפָה וּבַחֲזָרָה. רַכָּבוֹת מְהִירוֹת טָסוֹת עָלָיו מַעַל אֲגַמִּים וְשָׂדוֹת, וְהוּא מַחֲזִיק בְּשִׂיא גִּינֶס כַּגֶּשֶׁר הָאָרֹךְ בַּתֵּבֵל."
+  ],
+  "pt": [
+   "A ponte mais longa do mundo!",
+   "Gostavas de andar de comboio numa ponte quase sem fim? A Grande Ponte de Danyang-Kunshan, na China, tem 164,8 quilómetros de comprimento! É tão comprida que é como cruzar a tua cidade de uma ponta à outra dezenas de vezes. Comboios superrápidos passam por cima dela a atravessar lagos e campos."
+  ],
+  "au": {
+   "he": "audio/20261219-b-effa-he.ogg"
+  },
+  "img": {
+   "src": "img/20261219-b-effa.jpg",
+   "href": "https://en.wikipedia.org/wiki/Danyang%E2%80%93Kunshan_Grand_Bridge"
+  },
+  "src": {
+   "title": "Danyang–Kunshan Grand Bridge",
+   "url": "https://en.wikipedia.org/wiki/Danyang%E2%80%93Kunshan_Grand_Bridge"
+  },
+  "quote": "The bridge currently holds the Guinness World Record for the longest bridge in the world in any category as of June 2011.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261219-b-b03b",
+  "at": "2026-12-19",
+  "age": "big",
+  "topic": "dinos",
+  "idea": "Yi qi was a small dinosaur that glided through the air using bat-like wings made of skin stretched between long fingers.",
+  "he": [
+   "דינוזאור עם כנפי עטלף?",
+   "חשבתם שכל הדינוזאורים המעופפים היו בעלי נוצות? תכירו את יי צ'י, דינוזאור קטן ומוזר שחי לפני מיליוני שנים. היו לו כנפיים עשויות מקרום עור שנמתח בין אצבעות ארוכות, ממש כמו של עטלף. הוא לא עף כמו ציפור, אלא דאה מעץ לעץ בערך כמו סנאי מעופף!"
+  ],
+  "hn": [
+   "דִּינוֹזָאוּר עִם כַּנְפֵי עֲטַלֵּף?",
+   "חֲשַׁבְתֶּם שֶׁכָּל הַדִּינוֹזָאוּרִים הַמְּעוֹפְפִים הָיוּ בַּעֲלֵי נוֹצוֹת? תַּכִּירוּ אֶת יִי צִ'י, דִּינוֹזָאוּר קָטָן וּמוּזָר שֶׁחַי לִפְנֵי מִילְיוֹנֵי שָׁנִים. הָיוּ לוֹ כַּנְפַיִם עֲשׂוּיוֹת מִקְרוּם עוֹר שֶׁנִּמְתַּח בֵּין אֶצְבָּעוֹת אֲרֻכּוֹת, מַמָּשׁ כְּמוֹ שֶׁל עֲטַלֵּף. הוּא לֹא עָף כְּמוֹ צִפּוֹר, אֶלָּא דָּאָה מֵעֵץ לְעֵץ בְּעֵרֶךְ כְּמוֹ סְנַאי מְעוֹפֵף!"
+  ],
+  "pt": [
+   "Um dinossauro com asas de morcego?",
+   "Pensavas que todos os dinossauros que voavam tinham penas? Conhece o Yi qi, um dinossauro pequenino que viveu há milhões de anos. Ele tinha asas feitas de uma membrana de pele esticada entre dedos compridos, parecidas com as de um morcego. Ele não voava como os pássaros, mas descia a planar de árvore em árvore!"
+  ],
+  "au": {
+   "he": "audio/20261219-b-b03b-he.ogg"
+  },
+  "img": {
+   "src": "img/20261219-b-b03b.jpg",
+   "href": "https://en.wikipedia.org/wiki/Yi_(dinosaur)"
+  },
+  "src": {
+   "title": "Yi (dinosaur)",
+   "url": "https://en.wikipedia.org/wiki/Yi_(dinosaur)"
+  },
+  "quote": "The membrane stretched between the shorter fingers, the elongated third finger, the styliform bone, and possibly connected to the torso",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261219-b-1c13",
+  "at": "2026-12-19",
+  "age": "big",
+  "topic": "earth",
+  "idea": "The village of Mawsynram in India is the wettest place on Earth, receiving nearly 12 metres of rain every year.",
+  "he": [
+   "המקום הכי גשום בעולם!",
+   "אוהבים ימי גשם? בכפר מואסינראם שבהודו הגשם כמעט לא מפסיק לרדת! זהו המקום הכי גשום על פני כדור הארץ. בכל שנה יורדים שם כמעט 12 מטרים של גשם. זה גובה של בניין בן ארבע קומות מלא כולו במים!"
+  ],
+  "hn": [
+   "הַמָּקוֹם הֲכִי גָּשׁוּם בָּעוֹלָם!",
+   "אוֹהֲבִים יְמֵי גֶּשֶׁם? בַּכְּפָר מוֹאַסִינְרָאם שֶׁבְּהוֹדּוּ הַגֶּשֶׁם כִּמְעַט לֹא מַפְסִיק לָרֶדֶת! זֶהוּ הַמָּקוֹם הֲכִי גָּשׁוּם עַל פְּנֵי כַּדּוּר הָאָרֶץ. בְּכָל שָׁנָה יוֹרְדִים שָׁם כִּמְעַט 12 מְטָרִים שֶׁל גֶּשֶׁם. זֶה גֹּבַהּ שֶׁל בִּנְיָן בֶּן אַרְבַּע קוֹמוֹת מָלֵא כֻּלּוֹ בְּמַיִם!"
+  ],
+  "pt": [
+   "O lugar mais chuvoso do mundo!",
+   "Gostas de dias de chuva? Na aldeia de Mawsynram, na Índia, a chuva quase nunca para! Este é o lugar mais chuvoso do planeta Terra. Todos os anos caem lá quase 12 metros de chuva. É tanta água que daria para cobrir um prédio de quatro andares!"
+  ],
+  "au": {
+   "he": "audio/20261219-b-1c13-he.ogg"
+  },
+  "img": null,
+  "src": {
+   "title": "Mawsynram",
+   "url": "https://en.wikipedia.org/wiki/Mawsynram"
+  },
+  "quote": "It is reportedly the wettest place on Earth, with an average annual rainfall of 11,872 millimetres (467.4 in).",
+  "wow": 7,
   "origin": "daily"
  }
 ]

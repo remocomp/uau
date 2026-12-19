@@ -359,5 +359,48 @@
    }
   ],
   "total": 121
+ },
+ {
+  "at": "2026-12-19T10:52:02.284Z",
+  "made": {
+   "small": 4,
+   "big": 4
+  },
+  "audio": 12,
+  "ai": "gemini/gemini-3.7-flash, gemini/gemini-3.6-flash",
+  "notes": [],
+  "rejected": [
+   {
+    "band": "small",
+    "idea": "The Saturn V rocket that carried astronauts to the Moon was taller than the Statue of Liberty and weighed as much as 400 elephants.",
+    "reason": "The article does not mention the Statue of Liberty or 400 elephants to support these comparisons."
+   },
+   {
+    "band": "small",
+    "idea": "The femur, or thigh bone, is the longest and strongest bone in the human body, capable of supporting up to 30 times an adult's weight.",
+    "reason": "The article does not state that the femur can support up to 30 times an adult's weight."
+   },
+   {
+    "band": "small",
+    "idea": "Apples float in water because about a quarter of their entire volume is made up of trapped air pockets.",
+    "reason": "The article text does not mention that apples float in water or contain air pockets."
+   },
+   {
+    "band": "big",
+    "idea": "Lake Maracaibo in Venezuela experiences non-stop lightning storms for up to nine hours a night, with flashes occurring up to 40 times every minute.",
+    "reason": "The article does not state that there are 280 lightning strikes per hour. Instead, it states that lightning flashes 16 to 40 times per minute (960 to 2,400 per hour) for up to nine hours per day."
+   },
+   {
+    "band": "big",
+    "idea": "In association football, a goal is scored when the ball passes completely over the goal line between the two posts and under the crossbar.",
+    "reason": "The provided article text does not mention the history of football goals, 1875, wooden crossbars, or the use of ribbons or strings between posts."
+   },
+   {
+    "band": "big",
+    "idea": "The archerfish hunts by shooting a precise stream of water out of its mouth to knock insects off plants into the water.",
+    "reason": "a word not for small children"
+   }
+  ],
+  "total": 129
  }
 ]
