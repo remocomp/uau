@@ -402,5 +402,78 @@
    }
   ],
   "total": 129
+ },
+ {
+  "at": "2026-12-20T10:55:02.311Z",
+  "made": {
+   "small": 4,
+   "big": 4
+  },
+  "audio": 12,
+  "ai": "gemini/gemini-3.8-flash, gemini/gemini-3.7-flash",
+  "notes": [],
+  "rejected": [
+   {
+    "band": "small",
+    "idea": "A blue whale's tongue weighs about the same as an entire adult elephant.",
+    "reason": "The provided text does not mention the blue whale's tongue or compare its weight to an elephant."
+   },
+   {
+    "band": "small",
+    "idea": "Angel Falls is so tall that its falling water turns into mist before reaching the ground.",
+    "reason": "The provided text does not state that the water of Angel Falls turns into a cloud of mist before reaching the ground."
+   },
+   {
+    "band": "small",
+    "idea": "Hummingbirds are the only birds that can fly backwards.",
+    "reason": "The provided text does not mention hummingbirds flying backwards."
+   },
+   {
+    "band": "small",
+    "idea": "Fresh cranberries have tiny air pockets that let them bounce like rubber balls.",
+    "reason": "The provided text does not mention that cranberries bounce like rubber balls or contain air pockets that allow them to do so."
+   },
+   {
+    "band": "small",
+    "idea": "Astronauts use liquid salt and pepper in space because dry grains would float away into the air and get in their eyes.",
+    "reason": "The provided article does not mention astronauts using liquid salt or pepper."
+   },
+   {
+    "band": "small",
+    "idea": "Before penalty shoot-outs were invented, tied football matches were sometimes decided by flipping a coin.",
+    "reason": "The provided article does not mention coin flips being used to decide tied matches."
+   },
+   {
+    "band": "big",
+    "idea": "A blue whale's tongue can weigh around 2.7 tonnes, about as much as an adult elephant.",
+    "reason": "The provided article does not mention the blue whale's tongue or its weight."
+   },
+   {
+    "band": "big",
+    "idea": "Until the goal net was invented in 1891, football games had completely open goalposts, leading to frequent arguments over whether a goal had actually been scored.",
+    "reason": "The article does not state that goal nets were invented in 1891, nor does it mention arguments occurring before their introduction."
+   },
+   {
+    "band": "big",
+    "idea": "The Vasco da Gama Bridge in Lisbon stretches over 12 kilometres across the Tagus River, making it the longest bridge in the European Union.",
+    "reason": "The article does not state that the bridge stretches over 12 kilometres across the Tagus River."
+   },
+   {
+    "band": "big",
+    "idea": "In 2001, the gymnastics vault apparatus was completely redesigned from a narrow horse into a wide, curved table to give gymnasts a safer, bouncier surface to push off.",
+    "reason": "The article states that the vaulting table has a larger and more cushioned surface for safety, but it does not support that it is bouncier or curved."
+   },
+   {
+    "band": "big",
+    "idea": "Angel Falls in Venezuela is the world's tallest waterfall at 979 metres, dropping from so high that much of the falling water turns into a cloud of mist before reaching the ground.",
+    "reason": "The article does not state that falling water turns into a cloud of mist before reaching the ground."
+   },
+   {
+    "band": "big",
+    "idea": "Fresh, ripe cranberries can bounce like rubber balls because they contain four tiny air pockets inside, which also allow them to float on water.",
+    "reason": "The article mentions that cranberries float in water, but it does not mention that they have four air pockets or that they bounce like rubber balls."
+   }
+  ],
+  "total": 137
  }
 ]

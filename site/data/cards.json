@@ -425,7 +425,9 @@
    "Provar com os pés",
    "As borboletas sentem o sabor com os pés! Quando pousam numa flor, sabem logo se vale a pena ficar ali."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-18-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -449,7 +451,9 @@
    "O animal que não salta",
    "Um elefante adulto pesa tanto como vários carros e não consegue saltar. Mas sente vibrações pelas patas, e assim «ouve» outros elefantes ao longe!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-19-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -473,7 +477,9 @@
    "O gato ginasta",
    "Quando um gato cai, roda o corpo no ar e aterra de pé, como um ginasta. Aprende a fazer isto ainda bebé."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-20-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -497,7 +503,9 @@
    "O campeão do sono",
    "O coala dorme até 20 horas por dia! As folhas que come dão muito pouca energia, por isso ele poupa forças."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-21-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -3853,6 +3861,270 @@
   },
   "quote": "It is reportedly the wettest place on Earth, with an average annual rainfall of 11,872 millimetres (467.4 in).",
   "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261220-s-be9b",
+  "at": "2026-12-20",
+  "age": "small",
+  "topic": "animals",
+  "idea": "A species of electric eel can produce an electric shock of up to 860 volts.",
+  "he": [
+   "דג עם כוח של סוללה?",
+   "הידעתם שיש דג שיכול לייצר חשמל בתוך הגוף שלו? קוראים לו צלופח חשמלי, והוא יכול לתת מכת חשמל חזקה מאוד של עד 860 וולט! זה כמו המון סוללות קטנות שמחוברות יחד בבת אחת."
+  ],
+  "hn": [
+   "דָּג עִם כֹּחַ שֶׁל סוֹלְלָה?",
+   "הַיְדַעְתֶּם שֶׁיֵּשׁ דָּג שֶׁיָּכוֹל לְיַצֵּר חַשְׁמַל בְּתוֹךְ הַגּוּף שֶׁלּוֹ? קוֹרְאִים לוֹ צְלוֹפָחַ חַשְׁמַלִּי, וְהוּא יָכוֹל לָתֵת מַכַּת חַשְׁמַל חֲזָקָה מְאֹד שֶׁל עַד 860 ווֹלְט! זֶה כְּמוֹ הֲמוֹן סוֹלְלוֹת קְטַנּוֹת שֶׁמְּחֻבָּרוֹת יַחַד בְּבַת אַחַת."
+  ],
+  "pt": [
+   "Um peixe com eletricidade?",
+   "Sabias que existe um peixe que consegue criar eletricidade no seu corpo? É o peixe-elétrico e pode soltar um choque muito forte de 860 volts! É tanta energia que parece um monte de pilhas a funcionar ao mesmo tempo."
+  ],
+  "au": {
+   "he": "audio/20261220-s-be9b-he.ogg"
+  },
+  "img": {
+   "src": "img/20261220-s-be9b.jpg",
+   "href": "https://en.wikipedia.org/wiki/Electrophorus_electricus"
+  },
+  "src": {
+   "title": "Electrophorus electricus",
+   "url": "https://en.wikipedia.org/wiki/Electrophorus_electricus"
+  },
+  "quote": "Despite being the first described species in the genus and thus the most famous example, E. electricus actually has the weakest maximum voltage of the three species in the genus, at only 480 volts (as opposed to 572 volts in E. varii and 860 volts in E. voltai).",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261220-s-b59f",
+  "at": "2026-12-20",
+  "age": "small",
+  "topic": "ocean",
+  "idea": "Sea cucumbers breathe underwater by pumping water in and out through their anuses.",
+  "he": [
+   "מאיפה נושם מלפפון הים?",
+   "מלפפון ים הוא יצור מיוחד שחי בקרקעית הים. ידעתם שבמקום לנשום דרך הפה כמוכם, הוא שואב מים דרך הטוסיק שלו? הוא מתנפח ומתרוקן ממש כמו בלון קטן!"
+  ],
+  "hn": [
+   "מֵאֵיפֹה נוֹשֵׁם מְלַפְפוֹן הַיָּם?",
+   "מְלַפְפוֹן יָם הוּא יְצוּר מְיֻחָד שֶׁחַי בְּקַרְקָעִית הַיָּם. יְדַעְתֶּם שֶׁבִּמְקוֹם לִנְשֹׁם דֶּרֶךְ הַפֶּה כְּמוֹכֶם, הוּא שׁוֹאֵב מַיִם דֶּרֶךְ הַטּוּסִיק שֶׁלּוֹ? הוּא מִתְנַפֵּחַ וּמִתְרוֹקֵן מַמָּשׁ כְּמוֹ בַּלּוֹן קָטָן!"
+  ],
+  "pt": [
+   "Como respira o pepino-do-mar?",
+   "Sabias que o pepino-do-mar tem uma forma muito esquisita de respirar debaixo de água? Em vez de usar a boca como tu, ele puxa e solta água pelo rabo! Ele enche-se e esvazia como se fosse um pequeno balão."
+  ],
+  "au": {
+   "he": "audio/20261220-s-b59f-he.ogg"
+  },
+  "img": {
+   "src": "img/20261220-s-b59f.png",
+   "href": "https://en.wikipedia.org/wiki/Sea_cucumber"
+  },
+  "src": {
+   "title": "Sea cucumber",
+   "url": "https://en.wikipedia.org/wiki/Sea_cucumber"
+  },
+  "quote": "Sea cucumbers use cloacal respiration via a pair of \"respiratory trees\" that branch in the cloaca just inside the anus, so that they \"breathe\" by drawing water in through the anus, extracting dissolved oxygen from water, and then expelling it.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261220-s-a543",
+  "at": "2026-12-20",
+  "age": "small",
+  "topic": "ocean",
+  "idea": "An octopus has no bones and can squeeze its soft body through tiny gaps just larger than 2.5 cm.",
+  "he": [
+   "איך תמנון עובר בחור קטנטן?",
+   "לתמנון אין אפילו עצם אחת בגוף, ולכן הוא רך וגמיש ממש כמו גומי! אפילו תמנון גדול יכול להידחס דרך פתח קטן בגודל של מטבע. אם הפה הקשה שלו עובר, כל הגוף מחליק פנימה בקלות."
+  ],
+  "hn": [
+   "אֵיךְ תַּמְנוּן עוֹבֵר בְּחוֹר קְטַנְטַן?",
+   "לְתַמְנוּן אֵין אֲפִילּוּ עֶצֶם אַחַת בַּגּוּף, וְלָכֵן הוּא רַךְ וְגָמִישׁ מַמָּשׁ כְּמוֹ גּוּמִי! אֲפִילּוּ תַּמְנוּן גָּדוֹל יָכוֹל לְהִידָּחֵס דֶּרֶךְ פֶּתַח קָטָן בְּגוֹדֶל שֶׁל מַטְבֵּעַ. אִם הַפֶּה הַקָּשֶׁה שֶׁלּוֹ עוֹבֵר, כָּל הַגּוּף מַחְלִיק פְּנִימָה בְּקַלּוּת."
+  ],
+  "pt": [
+   "Como cabe um polvo num buraquinho?",
+   "O polvo não tem ossos nenhuns e o seu corpo é tão mole como plasticina! Até um polvo grande consegue espremer-se por um buraco do tamanho de uma moeda. Se a sua boca rija passar, o resto do corpo desliza logo atrás."
+  ],
+  "au": {
+   "he": "audio/20261220-s-a543-he.ogg"
+  },
+  "img": {
+   "src": "img/20261220-s-a543.jpg",
+   "href": "https://en.wikipedia.org/wiki/Octopus"
+  },
+  "src": {
+   "title": "Octopus",
+   "url": "https://en.wikipedia.org/wiki/Octopus"
+  },
+  "quote": "Most of the body is made of soft tissue, allowing it to squeeze through tiny gaps; even the larger species can pass through a gap little more than 2.5 cm (1 in) in diameter.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261220-s-5b34",
+  "at": "2026-12-20",
+  "age": "small",
+  "topic": "earth",
+  "idea": "When seen from high in the sky, like from an airplane, a rainbow can appear as a complete circle.",
+  "he": [
+   "הקשת בענן היא בעצם עיגול?",
+   "מהקרקע אנחנו רואים בדרך כלל רק קשת צבעונית בשמיים. אבל אם תטוסו במטוס גבוה מעל העננים, תוכלו לראות לפעמים הפתעה קסומה: קשת שהיא עיגול שלם וזוהר, ממש כמו חישוק ענקי!"
+  ],
+  "hn": [
+   "הַקֶּשֶׁת בֶּעָנָן הִיא בְּעֶצֶם עִיגּוּל?",
+   "מֵהַקַּרְקַע אֲנַחְנוּ רוֹאִים בְּדֶרֶךְ כְּלָל רַק קֶשֶׁת צִבְעוֹנִית בַּשָּׁמַיִם. אֲבָל אִם תָּטוּסוּ בְּמָטוֹס גָּבוֹהַּ מֵעַל הָעֲנָנִים, תּוּכְלוּ לִרְאוֹת לִפְעָמִים הַפְתָּעָה קְסוּמָה: קֶשֶׁת שֶׁהִיא עִיגּוּל שָׁלֵם וְזוֹהֵר, מַמָּשׁ כְּמוֹ חִישׁוּק עֲנָקִי!"
+  ],
+  "pt": [
+   "Sabias que o arco-íris é redondo?",
+   "Do chão, nós só vemos uma curva colorida no céu. Mas se estiveres a voar num avião bem alto, podes ter uma surpresa incrível! De lá de cima, o arco-íris pode parecer um círculo brilhante e completo, como um arco gigante a flutuar."
+  ],
+  "au": {
+   "he": "audio/20261220-s-5b34-he.ogg"
+  },
+  "img": {
+   "src": "img/20261220-s-5b34.jpg",
+   "href": "https://en.wikipedia.org/wiki/Rainbow"
+  },
+  "src": {
+   "title": "Rainbow",
+   "url": "https://en.wikipedia.org/wiki/Rainbow"
+  },
+  "quote": "Rainbows when viewed from the ground typically appear as an illuminated arc, but when flying, if there is enough mist they can be seen as full circles.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261220-b-70b8",
+  "at": "2026-12-20",
+  "age": "big",
+  "topic": "food",
+  "idea": "Cashew nuts do not grow inside the fruit, but hang outside in a shell from the bottom of the cashew apple.",
+  "he": [
+   "אגוז שגדל מחוץ לפרי?",
+   "כשאתם אוכלים אגוז קשיו, אתם בטח חושבים שהוא גדל עמוק בתוך פרי, כמו רוב הזרעים בטבע. אבל לקשיו יש טריק מיוחד: הוא צומח לגמרי מבחוץ! האגוז מוגן בתוך קליפה קשה ותלוי בתחתית של פרי עסיסי שנקרא \"תפוח קשיו\". זה נראה ממש כמו אגס שחובש כפפת אגרוף קטנה בקצה שלו."
+  ],
+  "hn": [
+   "אֱגוֹז שֶׁגָּדֵל מִחוּץ לַפְּרִי?",
+   "כְּשֶׁאַתֶּם אוֹכְלִים אֱגוֹז קַשְׁיוּ, אַתֶּם בֶּטַח חוֹשְׁבִים שֶׁהוּא גָּדֵל עָמֹק בְּתוֹךְ פְּרִי, כְּמוֹ רוֹב הַזְּרָעִים בַּטֶּבַע. אֲבָל לַקַּשְׁיוּ יֵשׁ טְרִיק מְיֻחָד: הוּא צוֹמֵחַ לְגַמְרֵי מִבַּחוּץ! הָאֱגוֹז מוּגָן בְּתוֹךְ קְלִפָּה קָשָׁה וְתָלוּי בַּתַּחְתִּית שֶׁל פְּרִי עָסִיסִי שֶׁנִּקְרָא \"תַּפּוּחַ קַשְׁיוּ\". זֶה נִרְאֶה מַמָּשׁ כְּמוֹ אַגָּס שֶׁחוֹבֵשׁ כַּפְפַת אֶגְרוֹף קְטַנָּה בַּקָּצֶה שֶׁלּוֹ."
+  ],
+  "pt": [
+   "Uma noz fora do fruto?",
+   "Quando trincas um caju, podes pensar que ele cresceu bem escondido dentro de um fruto, como a maioria das sementes. Mas o caju tem uma surpresa fantástica: ele cresce totalmente do lado de fora! A noz fica dentro de uma casca rija, pendurada no fundo de um fruto chamado maçã de caju. Parece mesmo uma pera a usar uma pequena luva de boxe na ponta!"
+  ],
+  "au": {
+   "he": "audio/20261220-b-70b8-he.ogg"
+  },
+  "img": {
+   "src": "img/20261220-b-70b8.jpg",
+   "href": "https://en.wikipedia.org/wiki/Cashew"
+  },
+  "src": {
+   "title": "Cashew",
+   "url": "https://en.wikipedia.org/wiki/Cashew"
+  },
+  "quote": "The true fruit of the cashew tree is a kidney-shaped or boxing glove-shaped drupe that grows at the end of the cashew apple.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261220-b-94c3",
+  "at": "2026-12-20",
+  "age": "big",
+  "topic": "ocean",
+  "idea": "The Great Barrier Reef is the largest structure built by living things on Earth, stretching over 2,300 kilometres, and can be seen from space.",
+  "he": [
+   "ראיתם מבנה שרואים מהחלל?",
+   "שונית המחסום הגדולה באוסטרליה היא המבנה הכי גדול בעולם שנבנה על ידי יצורים חיים! היא נמתחת לאורך של יותר מ-2,300 קילומטרים, שזה בערך פי חמישה מכל האורך של ישראל. המבנה הזה כל כך עצום, שאסטרונאוטים יכולים לראות אותו ממש מהחלל החיצון. תארו לכם שמיליארדי יצורים קטנטנים בנו ביחד את כל הפלא הזה!"
+  ],
+  "hn": [
+   "רְאִיתֶם מִבְנֶה שֶׁרוֹאִים מֵהֶחָלָל?",
+   "שׁוּנִית הַמַּחְסוֹם הַגְּדוֹלָה בְּאוֹסְטְרַלְיָה הִיא הַמִּבְנֶה הֲכִי גָּדוֹל בָּעוֹלָם שֶׁנִּבְנָה עַל יְדֵי יְצוּרִים חַיִּים! הִיא נִמְתַּחַת לְאֹרֶךְ שֶׁל יוֹתֵר מִ-2,300 קִילוֹמֶטְרִים, שֶׁזֶּה בְּעֵרֶךְ פִּי חֲמִשָּׁה מִכָּל הָאֹרֶךְ שֶׁל יִשְׂרָאֵל. הַמִּבְנֶה הַזֶּה כָּל כָּךְ עָצוּם, שֶׁאֲסְטְרוֹנָאוּטִים יְכוֹלִים לִרְאוֹת אוֹתוֹ מַמָּשׁ מֵהֶחָלָל הַחִיצוֹן. תַּאֲרוּ לָכֶם שֶׁמִּילְיַארְדֵי יְצוּרִים קְטַנְטַנִּים בָּנוּ בְּיַחַד אֶת כָּל הַפֶּלֶא הַזֶּה!"
+  ],
+  "pt": [
+   "Consegues ver corais do espaço?",
+   "A Grande Barreira de Coral, na Austrália, é a maior estrutura do planeta construída por seres vivos! Ela tem mais de 2300 quilómetros de comprimento, o que é mais comprido do que atravessar Portugal de norte a sul quatro vezes seguidas. É tão gigantesca que os astronautas conseguem vê-la a partir do espaço. Imagina só: foram milhares de milhões de pequenos animais que criaram este monumento natural incrível!"
+  ],
+  "au": {
+   "he": "audio/20261220-b-94c3-he.ogg"
+  },
+  "img": {
+   "src": "img/20261220-b-94c3.jpg",
+   "href": "https://en.wikipedia.org/wiki/Great_Barrier_Reef"
+  },
+  "src": {
+   "title": "Great Barrier Reef",
+   "url": "https://en.wikipedia.org/wiki/Great_Barrier_Reef"
+  },
+  "quote": "The Great Barrier Reef can be seen from outer space and is the world's biggest single structure made by living organisms.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261220-b-31f2",
+  "at": "2026-12-20",
+  "age": "big",
+  "topic": "food",
+  "idea": "Peanuts develop underground because after fertilization, a stalk grows downwards into the soil where the pods mature.",
+  "he": [
+   "איפה בוטנים גדלים באמת?",
+   "כשאתם אוכלים חטיף בוטנים, אתם בטח חושבים שהם גדלים על עץ כמו תפוחים. אבל האמת שונה ומפתיעה לגמרי! אחרי ההפריה, גבעול קטן צומח ודוחף את עצמו ישר לתוך האדמה. שם, באדמה כמו במחבוא סודי, מתפתחים התרמילים הטעימים."
+  ],
+  "hn": [
+   "אֵיפֹה בּוֹטְנִים גְּדֵלִים בֶּאֱמֶת?",
+   "כְּשֶׁאַתֶּם אוֹכְלִים חֲטִיף בּוֹטְנִים, אַתֶּם בֶּטַח חוֹשְׁבִים שֶׁהֵם גְּדֵלִים עַל עֵץ כְּמוֹ תַּפּוּחִים. אֲבָל הָאֱמֶת שׁוֹנָה וּמַפְתִּיעָה לְגַמְרֵי! אַחֲרֵי הַהַפְרָיָה, גִּבְעוֹל קָטָן צוֹמֵחַ וְדוֹחֵף אֶת עַצְמוֹ יָשָׁר לְתוֹךְ הָאֲדָמָה. שָׁם, בָּאֲדָמָה כְּמוֹ בְּמַחֲבוֹא סוֹדִי, מִתְפַּתְּחִים הַתַּרְמִילִים הַטְּעִימִים."
+  ],
+  "pt": [
+   "Onde crescem os amendoins?",
+   "Quando comes amendoins, talvez penses que eles nascem em árvores altas como as maçãs. Na verdade, eles crescem debaixo da terra! Depois de a planta ser fertilizada, um ramo especial empurra-se para dentro do solo. É ali no escuro, como um tesouro escondido, que as cascas se formam e amadurecem."
+  ],
+  "au": {
+   "he": "audio/20261220-b-31f2-he.ogg"
+  },
+  "img": {
+   "src": "img/20261220-b-31f2.jpg",
+   "href": "https://en.wikipedia.org/wiki/Peanut"
+  },
+  "src": {
+   "title": "Peanut",
+   "url": "https://en.wikipedia.org/wiki/Peanut"
+  },
+  "quote": "After fertilization, a short stalk at the base of the ovary—often termed a gynophore, but which appears to be part of the ovary—elongates to form a thread-like structure known as a \"peg\". This peg grows into the soil, allowing the fruit to develop underground.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261220-b-3d82",
+  "at": "2026-12-20",
+  "age": "big",
+  "topic": "ocean",
+  "idea": "The deep-sea Dumbo octopus swims through the ocean depths using a pair of large, ear-like fins on its mantle.",
+  "he": [
+   "התמנון שנראה כמו פיל מעופף!",
+   "הכירו את תמנון הדמבו, יצור מופלא שחי במעמקי הים. במקום לשחות כמו שאר התמנונים, יש לו שני סנפירים שדומים לאזני פיל. הוא מנפנף בהם במים, בדיוק כמו דמבו הפיל המעופף. התנועה הזאת עוזרת לו לחסוך המון אנרגיה."
+  ],
+  "hn": [
+   "הַתַּמְנוּן שֶׁנִּרְאָה כְּמוֹ פִּיל מְעוֹפֵף!",
+   "הַכִּירוּ אֶת תַּמְנוּן הַדַּמְבּוֹ, יְצוּר מוּפְלָא שֶׁחַי בְּמַעֲמַקֵּי הַיָּם. בִּמְקוֹם לִשְׂחוֹת כְּמוֹ שְׁאָר הַתַּמְנוּנִים, יֵשׁ לוֹ שְׁנֵי סְנַפִּירִים שֶׁדּוֹמִים לְאָזְנֵי פִּיל. הוּא מְנַפְנֵף בָּהֶם בַּמַּיִם, בְּדִיּוּק כְּמוֹ דַּמְבּוֹ הַפִּיל הַמְּעוֹפֵף. הַתְּנוּעָה הַזֹּאת עוֹזֶרֶת לוֹ לַחְסֹךְ הֲמוֹן אֶנֶרְגִּיָּה."
+  ],
+  "pt": [
+   "O polvo parecido com um elefante!",
+   "Já imaginaste encontrar um polvo com orelhas gigantes no fundo do oceano? O polvo-dumbo tem duas barbatanas na cabeça que parecem as orelhas do famoso elefante dos desenhos animados. Em vez de se mover com jatos de água como os outros polvos, ele bate as barbatanas para nadar calmamente. Esta forma suave de viajar ajuda-o a poupar energia nas profundezas geladas!"
+  ],
+  "au": {
+   "he": "audio/20261220-b-3d82-he.ogg"
+  },
+  "img": {
+   "src": "img/20261220-b-3d82.jpg",
+   "href": "https://en.wikipedia.org/wiki/Grimpoteuthis"
+  },
+  "src": {
+   "title": "Grimpoteuthis",
+   "url": "https://en.wikipedia.org/wiki/Grimpoteuthis"
+  },
+  "quote": "The name \"dumbo\" originates from their resemblance to the title character of Disney's 1941 film Dumbo, having two prominent ear-like fins which extend from the mantle above each eye.",
+  "wow": 8,
   "origin": "daily"
  }
 ]
