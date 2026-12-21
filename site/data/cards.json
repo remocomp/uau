@@ -329,7 +329,9 @@
    "Uma fita de seis metros",
    "Na ginástica rítmica, a fita que as ginastas fazem rodar tem 6 metros. É como três adultos deitados em fila, e não pode cair nem fazer nós!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-14-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -353,7 +355,9 @@
    "Três corações e sangue azul",
    "O polvo tem três corações e sangue azul! E sabe mais um truque: muda de cor num segundo."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-15-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -377,7 +381,9 @@
    "De mãos dadas a dormir",
    "As lontras-marinhas dormem de barriga para cima, a boiar na água. Às vezes dão as mãos, para as ondas não as separarem."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-16-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -401,7 +407,9 @@
    "Porque é que o flamingo é cor-de-rosa?",
    "O flamingo nasce cinzento! Fica cor-de-rosa por causa do que come: camarões minúsculos e algas cheias de cor. Há milhares deles no estuário do Tejo, perto de Lisboa."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-17-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -4125,6 +4133,264 @@
   },
   "quote": "The name \"dumbo\" originates from their resemblance to the title character of Disney's 1941 film Dumbo, having two prominent ear-like fins which extend from the mantle above each eye.",
   "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261221-s-5622",
+  "at": "2026-12-21",
+  "age": "small",
+  "topic": "food",
+  "idea": "Fresh cranberries bounce like rubber balls when dropped because they have small pockets of air inside them.",
+  "he": [
+   "למה חמוציות קופצות?",
+   "חמוציות טריות הן כמו כדורי גומי קטנים! אם תפילו אותן, הן יקפצו לגובה. זה קורה כי בתוך כל חמוצית יש כיסי אוויר קטנים, ממש כמו בגלגל ים."
+  ],
+  "hn": [
+   "לָמָּה חֲמוּצִיּוֹת קוֹפְצוֹת?",
+   "חֲמוּצִיּוֹת טְרִיּוֹת הֵן כְּמוֹ כַּדּוּרֵי גּוּמִי קְטַנִּים! אִם תַּפִּילוּ אוֹתָן, הֵן יִקְפְּצוּ לַגֹּבַהּ. זֶה קוֹרֶה כִּי בְּתוֹךְ כָּל חֲמוּצִית יֵשׁ כִּיסֵי אֲוִיר קְטַנִּים, מַמָּשׁ כְּמוֹ בְּגַלְגַּל יָם."
+  ],
+  "pt": [
+   "Sabias que os arandos dão saltos?",
+   "Os arandos frescos saltam como bolas de borracha! Se os deixares cair, eles dão pulos. Isto acontece porque são ocos por dentro e têm ar, tal como as boias de brincar na praia."
+  ],
+  "au": {
+   "he": "audio/20261221-s-5622-he.ogg"
+  },
+  "img": {
+   "src": "img/20261221-s-5622.jpg",
+   "href": "https://en.wikipedia.org/wiki/Cranberry"
+  },
+  "src": {
+   "title": "Cranberry",
+   "url": "https://en.wikipedia.org/wiki/Cranberry"
+  },
+  "quote": "all of them hollow with sower [sic] astringent taste; they are ripe in August and September.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261221-s-3197",
+  "at": "2026-12-21",
+  "age": "small",
+  "topic": "dinos",
+  "idea": "The Torvosaurus was a giant meat-eating dinosaur found in Portugal that grew as long as a large school bus.",
+  "he": [
+   "הדינוזאור הכי גדול באירופה!",
+   "הכירו את הטורבוזאורוס, דינוזאור ענק שחי פעם בפורטוגל. הוא היה טורף שאכל בשר והיה ארוך מאוד. הגוף שלו הגיע לאורך של אוטובוס בית ספר גדול!"
+  ],
+  "hn": [
+   "הַדִּינוֹזָאוּר הֲכִי גָּדוֹל בְּאֵירוֹפָּה!",
+   "הַכִּירוּ אֶת הַטּוֹרְבוֹזָאוּרוּס, דִּינוֹזָאוּר עֲנָק שֶׁחַי פַּעַם בְּפוֹרְטוּגָל. הוּא הָיָה טוֹרֵף שֶׁאָכַל בָּשָׂר וְהָיָה אָרֹךְ מְאֹד. הַגּוּף שֶׁלּוֹ הִגִּיעַ לְאֹרֶךְ שֶׁל אוֹטוֹבּוּס בֵּית סֵפֶר גָּדוֹל!"
+  ],
+  "pt": [
+   "Um dinossauro gigante em Portugal!",
+   "Conhece o Torvossauro, um dinossauro enorme que viveu aqui em Portugal. Ele era um caçador que comia carne e era muito comprido. O seu corpo era do tamanho de um autocarro escolar grande!"
+  ],
+  "au": {
+   "he": "audio/20261221-s-3197-he.ogg"
+  },
+  "img": {
+   "src": "img/20261221-s-3197.jpg",
+   "href": "https://en.wikipedia.org/wiki/Torvosaurus"
+  },
+  "src": {
+   "title": "Torvosaurus",
+   "url": "https://en.wikipedia.org/wiki/Torvosaurus"
+  },
+  "quote": "It is estimated the Torvosaurus that produced the track was 12 metres (39 ft) in length and 3.5 metres (11 ft) in hip height.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261221-s-d55a",
+  "at": "2026-12-21",
+  "age": "small",
+  "topic": "brain",
+  "idea": "In the Hermann grid illusion, your brain tricks you into seeing grey blurry dots at the corners of white lines that aren't actually there.",
+  "he": [
+   "העיניים שלכם עובדות עליכם?",
+   "בציור של רשת קווים, המוח שלכם לפעמים רואה נקודות אפורות שלא באמת נמצאות שם. זה קורה בפינות שבהן הקווים נפגשים. זה קצת כמו קסם שהמוח עושה לעצמו!"
+  ],
+  "hn": [
+   "הַעֵינַיִים שֶׁלָּכֶם עוֹבְדוֹת עֲלֵיכֶם?",
+   "בְּצִיּוּר שֶׁל רֶשֶׁת קַוִּים, הַמּוֹחַ שֶׁלָּכֶם לִפְעָמִים רוֹאֶה נְקֻדּוֹת אֲפוֹרוֹת שֶׁלֹּא בֶּאֱמֶת נִמְצָאוֹת שָׁם. זֶה קוֹרֶה בַּפִּנּוֹת שֶׁבָּהֶן הַקַּוִּים נִפְגָּשִׁים. זֶה קְצָת כְּמוֹ קֶסֶם שֶׁהַמּוֹחַ עוֹשֶׂה לְעַצְמוֹ!"
+  ],
+  "pt": [
+   "O teu cérebro engana-te?",
+   "Quando olhas para uma rede de linhas, o teu cérebro às vezes vê pontos cinzentos que não existem. Eles aparecem nos cantos onde as linhas se cruzam. É como se o teu cérebro estivesse a fazer um truque de magia!"
+  ],
+  "au": {
+   "he": "audio/20261221-s-d55a-he.ogg"
+  },
+  "img": null,
+  "src": {
+   "title": "Grid illusion",
+   "url": "https://en.wikipedia.org/wiki/Grid_illusion"
+  },
+  "quote": "The illusion is characterized by \"ghostlike\" grey blobs perceived at the intersections of a white (or light-colored) grid on a black background.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261221-s-51e9",
+  "at": "2026-12-21",
+  "age": "small",
+  "topic": "space",
+  "idea": "Because there is no gravity to pull things down, astronauts use a special vacuum hose to go to the bathroom in space.",
+  "he": [
+   "איך עושים פיפי בחלל?",
+   "בחלל אין כוח משיכה, ולכן דברים פשוט מרחפים באוויר. כדי שהפיפי לא יטוס לכל עבר, האסטרונאוטים משתמשים בצינור מיוחד ששואב הכול פנימה. זה עובר ממש כמו שואב אבק חזק!"
+  ],
+  "hn": [
+   "אֵיךְ עוֹשִׂים פִּיפִּי בֶּחָלָל?",
+   "בֶּחָלָל אֵין כּוֹחַ מְשִׁיכָה, וְלָכֵן דְּבָרִים פָּשׁוּט מְרַחֲפִים בָּאֲוִיר. כְּדֵי שֶׁהַפִּיפִּי לֹא יָטוּס לְכָל עֵבֶר, הָאַסְטְרוֹנָאוּטִים מִשְׁתַּמְּשִׁים בְּצִנּוֹר מְיֻחָד שֶׁשּׁוֹאֵב הַכֹּל פְּנִימָה. זֶה עוֹבֵד מַמָּשׁ כְּמוֹ שׁוֹאֵב אָבָק חָזָק!"
+  ],
+  "pt": [
+   "A casa de banho no espaço",
+   "No espaço não há gravidade e tudo flutua. Para o chichi não voar por todo o lado, os astronauts usam um tubo especial que suga tudo para dentro. Funciona como se fosse um aspirador muito forte!"
+  ],
+  "au": {
+   "he": "audio/20261221-s-51e9-he.ogg"
+  },
+  "img": {
+   "src": "img/20261221-s-51e9.jpg",
+   "href": "https://en.wikipedia.org/wiki/Space_toilet"
+  },
+  "src": {
+   "title": "Space toilet",
+   "url": "https://en.wikipedia.org/wiki/Space_toilet"
+  },
+  "quote": "In the absence of gravity, space toilets use air flow to pull urine and feces away from the body and into the proper receptacles.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261221-b-115f",
+  "at": "2026-12-21",
+  "age": "big",
+  "topic": "plants",
+  "idea": "Great Basin bristlecone pine trees in California are over 4,800 years old, existing since the time of the Great Pyramid of Giza.",
+  "he": [
+   "העץ הכי זקן בעולם!",
+   "דמיינו עץ שחי כבר יותר מ-4,800 שנים! האורן המיוחד הזה התחיל לצמוח עוד לפני שבנו את הפירמידות במצרים. הוא חי בהרים הגבוהים של קליפורניה ונראה קצת כמו מברשת בקבוקים גדולה. זה כמעט כמו לפגוש מישהו שראה את כל ההיסטוריה של העולם בעצמו!"
+  ],
+  "hn": [
+   "הָעֵץ הֲכִי זָקֵן בָּעוֹלָם!",
+   "דַּמְייְנוּ עֵץ שֶׁחַי כְּבָר יוֹתֵר מִ-4,800 שָׁנִים! הָאֹרֶן הַמְּיוּחָד הַזֶּה הִתְחִיל לִצְמֹחַ עוֹד לִפְנֵי שֶׁבָּנוּ אֶת הַפִּירָמִידוֹת בְּמִצְרַיִם. הוּא חַי בֶּהָרִים הַגְּבוֹהִים שֶׁל קָלִיפוֹרְנְיָה וְנִרְאֶה קְצָת כְּמוֹ מִבְרֶשֶׁת בַּקְבּוּקִים גְּדוֹלָה. זֶה כִּמְעַט כְּמוֹ לִפְגֹּשׁ מִישֶׁהוּ שֶׁרָאָה אֶת כָּל הַהִיסְטוֹרְיָה שֶׁל הָעוֹלָם בְּעַצְמוֹ!"
+  ],
+  "pt": [
+   "O avô das árvores!",
+   "Imagina uma árvore que vive há mais de 4.800 anos! Este pinheiro já estava a crescer antes de as Pirâmides do Egito serem construídas. Ele vive nas montanhas da Califórnia e o seu aspeto faz lembrar uma escova de garrafas gigante. É como ter um ser vivo que é mais velho do que a própria história escrita!"
+  ],
+  "au": {
+   "he": "audio/20261221-b-115f-he.ogg"
+  },
+  "img": {
+   "src": "img/20261221-b-115f.jpg",
+   "href": "https://en.wikipedia.org/wiki/Pinus_longaeva"
+  },
+  "src": {
+   "title": "Pinus longaeva",
+   "url": "https://en.wikipedia.org/wiki/Pinus_longaeva"
+  },
+  "quote": "Methuselah is a Great Basin bristlecone pine that is 4,858 years old and has been credited as the oldest known living non-clonal organism on Earth.",
+  "wow": 9,
+  "origin": "daily"
+ },
+ {
+  "id": "20261221-b-af9a",
+  "at": "2026-12-21",
+  "age": "big",
+  "topic": "space",
+  "idea": "Uranus is tilted so far that it orbits the Sun on its side, looking like a rolling ball.",
+  "he": [
+   "כוכב הלכת ששוכב על הצד?",
+   "אורנוס הוא כוכב לכת ממש מצחיק כי הוא מסתובב סביב השמש כשהוא \"שוכב\". בזמן ששאר כוכבי הלכת עומדים כמו סביבונים, הוא נראה כמו כדור שמתגלגל על הצד שלו. בגלל השיפוע המוזר הזה, כל צד שלו מקבל אור שמש במשך 42 שנים רצופות! זהו יום אחד ארוך מאוד."
+  ],
+  "hn": [
+   "כּוֹכַב הַלֶּכֶת שֶׁשּׁוֹכֵב עַל הַצַּד?",
+   "אוּרָנוּס הוּא כּוֹכַב לֶכֶת מַמָּשׁ מַצְחִיק כִּי הוּא מִסְתּוֹבֵב סָבִיב הַשֶּׁמֶשׁ כְּשֶׁהוּא \"שׁוֹכֵב\". בִּזְמַן שֶׁשְּׁאָר כּוֹכְבֵי הַלֶּכֶת עוֹמְדִים כְּמוֹ סְבִיבוֹנִים, הוּא נִרְאֶה כְּמוֹ כַּדּוּר שֶׁמִּתְגַּלְגֵּל עַל הַצַּד שֶׁלּוֹ. בִּגְלַל הַשִּׁפּוּעַ הַמּוּזָר הַזֶּה, כָּל צַד שֶׁלּוֹ מְקַבֵּל אוֹר שֶׁמֶשׁ בְּמֶשֶׁךְ 42 שָׁנִים רְצוּפוֹת! זֶהוּ יוֹם אֶחָד אָרֹךְ מְאֹד."
+  ],
+  "pt": [
+   "O planeta que rebola!",
+   "Úrano é um planeta muito engraçado porque gira em torno do Sol \"deitado\". Enquanto os outros planetas parecem piões a girar de pé, ele parece uma bola a rebolar de lado. Por causa desta inclinação, cada lado do planeta recebe luz solar durante 42 anos seguidos! É como se tivesses um dia que nunca mais acaba."
+  ],
+  "au": {
+   "he": "audio/20261221-b-af9a-he.ogg"
+  },
+  "img": {
+   "src": "img/20261221-b-af9a.png",
+   "href": "https://en.wikipedia.org/wiki/Uranus"
+  },
+  "src": {
+   "title": "Uranus",
+   "url": "https://en.wikipedia.org/wiki/Uranus"
+  },
+  "quote": "The Uranian axis of rotation is approximately parallel to the plane of the Solar System, with an axial tilt that can be described either as 82.23° or as 97.77°.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261221-b-dee5",
+  "at": "2026-12-21",
+  "age": "big",
+  "topic": "history",
+  "idea": "Ancient Roman dolls had jointed limbs and were made of ivory or clay, similar to modern action figures.",
+  "he": [
+   "בובות מהעבר הרחוק",
+   "גם לילדים ברומא העתיקה היו צעצועים מגניבים, בדיוק כמו לכם! הם שיחקו עם בובות שהיו עשויות משנהב או מחימר, והיו להן ידיים ורגליים שזזות. זה ממש מזכיר את בובות המשחק או דמויות הפעולה שאתם מכירים היום. דמיינו שילד שחי לפני 2,000 שנה שיחק בבובה כמעט כמו שלכם!"
+  ],
+  "hn": [
+   "בֻּבּוֹת מֵהֶעָבָר הָרָחוֹק",
+   "גַּם לִילָדִים בְּרוֹמָא הָעַתִּיקָה הָיוּ צַעֲצוּעִים מַגְנִיבִים, בְּדִיוק כְּמוֹ לָכֶם! הֵם שִׂחֲקוּ עִם בֻּבּוֹת שֶׁהָיוּ עֲשׂוּיוֹת מִשֶּׁנְהָב אוֹ מֵחֵימָר, וְהָיוּ לָהֶן יָדַיִם וְרַגְלַיִם שֶׁזָּזוֹת. זֶה מַמָּשׁ מַזְכִּיר אֶת בֻּבּוֹת הַמִּשְׂחָק אוֹ דְּמוּיוֹת הַפְּעֻלָּה שֶׁאַתֶּם מַכִּירִים הַיּוֹם. דַּמְייְנוּ שֶׁיֶּלֶד שֶׁחַי לִפְנֵי 2,000 שָׁנָה שִׂחֵק בְּבֻבָּה כִּמְעַט כְּמוֹ שֶׁלָּכֶם!"
+  ],
+  "pt": [
+   "Bonecos com 2.000 anos!",
+   "Sabias que as crianças na Roma Antiga já tinham brinquedos parecidos com os teus? Elas brincavam com bonecos feitos de marfim ou barro que tinham braços e pernas que se mexiam. São muito parecidos com os bonecos de ação com que tu brincas hoje em dia. Imagina um miúdo romano a brincar de forma igual a ti!"
+  ],
+  "au": {
+   "he": "audio/20261221-b-dee5-he.ogg"
+  },
+  "img": {
+   "src": "img/20261221-b-dee5.jpg",
+   "href": "https://en.wikipedia.org/wiki/Toys_and_games_in_ancient_Rome"
+  },
+  "src": {
+   "title": "Toys and games in ancient Rome",
+   "url": "https://en.wikipedia.org/wiki/Toys_and_games_in_ancient_Rome"
+  },
+  "quote": "Jointed limbs connected by a peg device capable of facilitating flexible movement were also present in Roman dolls.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261221-b-04f3",
+  "at": "2026-12-21",
+  "age": "big",
+  "topic": "inventions",
+  "idea": "Mary Anderson patented the first operational windshield wiper in 1903 for electric cars and other vehicles.",
+  "he": [
+   "מי המציא את המגבים?",
+   "פעם, נהגים היו צריכים לפתוח את החלון בזמן גשם רק כדי לראות לאן הם נוסעים! אישה בשם מרי אנדרסון ראתה את זה והחליטה להמציא את המגבים בשנת 1903. היא עיצבה זרוע עם גומי שזזה מצד לצד, ממש כמו המגבים במכונית שלכם. בזכותה, כולנו נוסעים בבטחה גם כשיורד מבול."
+  ],
+  "hn": [
+   "מִי הִמְצִיא אֶת הַמַּגֵּבִים?",
+   "פַּעַם, נַהָגִים הָיוּ צְרִיכִים לִפְתֹּחַ אֶת הַחַלּוֹן בִּזְמַן גֶּשֶׁם רַק כְּדֵי לִרְאוֹת לְאָן הֵם נוֹסְעִים! אִשָּׁה בְּשֵׁם מֵרִי אַנְדֶּרְסוֹן רָאֲתָה אֶת זֶה וְהֶחְלִיטָה לְהַמְצִיא אֶת הַמַּגֵּבִים בִּשְׁנַת 1903. הִיא עִיצְּבָה זְרוֹעַ עִם גּוּמִי שֶׁזָּזָה מִצַּד לְצַד, מַמָּשׁ כְּמוֹ הַמַּגֵּבִים בַּמְּכוֹנִית שֶׁלָּכֶם. בִּזְכותָהּ, כֻּלָּנוּ נוֹסְעִים בְּבִטְחָה גַּם כְּשֶׁיּוֹרֵד מַבּוּל."
+  ],
+  "pt": [
+   "Quem inventou as escovas?",
+   "Antigamente, os condutores tinham de abrir a janela quando chovia só para conseguirem ver o caminho! Uma senhora chamada Mary Anderson inventou as escovas limpa-para-brisas em 1903. Ela criou um braço de borracha que se mexia de um lado para o outro, como os do carro da tua família. Graças a ela, todos conduzimos em segurança hoje em dia."
+  ],
+  "au": {
+   "he": "audio/20261221-b-04f3-he.ogg"
+  },
+  "img": null,
+  "src": {
+   "title": "Windscreen wiper",
+   "url": "https://en.wikipedia.org/wiki/Windscreen_wiper"
+  },
+  "quote": "American inventor Mary Anderson is popularly credited with devising the first operational windscreen wiper in 1903. In Anderson's patent, she called her invention a \"window cleaning device\" for electric cars and other vehicles.",
+  "wow": 7,
   "origin": "daily"
  }
 ]
