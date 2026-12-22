@@ -233,7 +233,9 @@
    "Pequena e fortíssima",
    "A Simone Biles, uma das maiores ginastas de sempre, mede só 1,42 metros. Vários exercícios que ela inventou têm o nome dela."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-10-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -257,7 +259,9 @@
    "De onde vem a palavra?",
    "A palavra «ginástica» vem do grego antigo «gymnos», que quer dizer nu. Na Grécia antiga, os atletas treinavam sem roupa!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-11-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -281,7 +285,9 @@
    "Quem inventou o trampolim?",
    "Quando era rapaz, o americano George Nissen viu acrobatas do circo a saltar na rede de segurança. Uns anos depois, construiu o primeiro trampolim. Hoje é um desporto olímpico!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-12-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -305,7 +311,9 @@
    "Porque é que ficamos tontos?",
    "Dentro do ouvido há tubinhos com líquido que nos ajudam a manter o equilíbrio. Quando paramos de rodar, o líquido continua a mexer-se e parece que o mundo gira. As ginastas treinam anos para se habituarem."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-13-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -4390,6 +4398,267 @@
    "url": "https://en.wikipedia.org/wiki/Windscreen_wiper"
   },
   "quote": "American inventor Mary Anderson is popularly credited with devising the first operational windscreen wiper in 1903. In Anderson's patent, she called her invention a \"window cleaning device\" for electric cars and other vehicles.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261222-s-f512",
+  "at": "2026-12-22",
+  "age": "small",
+  "topic": "dinos",
+  "idea": "The dinosaur Amargasaurus had a double row of long spines sticking out along its neck like a wooden fence.",
+  "he": [
+   "הדינוזאור עם הגדר על הצוואר!",
+   "תכירו את האמרגזאורוס! היו לו שתי שורות של קוצים ארוכים וגבוהים על הצוואר, ממש כמו גדר עץ. הקוצים האלה היו הגבוהים ביותר מכל הדינוזאורים מהמשפחה שלו!"
+  ],
+  "hn": [
+   "הַדִּינוֹזָאוּר עִם הַגָּדֵר עַל הַצַּוָּאר!",
+   "תַּכִּירוּ אֶת הָאֲמַרְגָּזָאוּרִוּס! הָיוּ לוֹ שְׁתֵּי שׁוּרוֹת שֶׁל קוֹצִים אֲרֻכִּים וּגְבוֹהִים עַל הַצַּוָּאר, מַמָּשׁ כְּמוֹ גָּדֵר עֵץ. הַקּוֹצִים הָאֵלֶּה הָיוּ הַגְּבוֹהִים בְּיוֹתֵר מִכָּל הַדִּינוֹזָאוּרִים מֵהַמִּשְׁפָּחָה שֶׁלּוֹ!"
+  ],
+  "pt": [
+   "O dinossauro com espinhos no pescoço!",
+   "Conhece o Amargasauro! Ele tinha duas filas de espinhos compridos no pescoço, parecidos com uma vedação de madeira. Estes espinhos eram mais altos do que os de qualquer outro dinossauro parente!"
+  ],
+  "au": {
+   "he": "audio/20261222-s-f512-he.ogg"
+  },
+  "img": {
+   "src": "img/20261222-s-f512.jpg",
+   "href": "https://en.wikipedia.org/wiki/Amargasaurus"
+  },
+  "src": {
+   "title": "Amargasaurus",
+   "url": "https://en.wikipedia.org/wiki/Amargasaurus"
+  },
+  "quote": "Most distinctively, it sported two parallel rows of tall spines down its neck and back, taller than in any other known sauropod.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261222-s-04e7",
+  "at": "2026-12-22",
+  "age": "small",
+  "topic": "tiny",
+  "idea": "Dung beetles use the starry light of the Milky Way galaxy to navigate and roll their food balls in a straight line.",
+  "he": [
+   "חיפושית שמטיילת לפי הכוכבים!",
+   "חיפושית הזבל מגלגלת את כדור המזון שלה בקו ישר. בלילה, היא מסתכלת על אור הכוכבים של שביל החלב בשמיים, ממש כמו מצפן מנצנץ! היא החרק היחיד שנעזר בגלקסיה כדי לנווט."
+  ],
+  "hn": [
+   "חִפּוּשִׁית שֶׁמְּטַיֶּלֶת לְפִי הַכּוֹכָבִים!",
+   "חִפּוּשִׁית הַזֶּבֶל מְגַלְגֶּלֶת אֶת כַּדּוּר הַמָּזוֹן שֶׁלָּהּ בְּקַו יָשָׁר. בַּלַּיְלָה, הִיא מִסְתַּכֶּלֶת עַל אוֹר הַכּוֹכָבִים שֶׁל שְׁבִיל הַחָלָב בַּשָּׁמַיִם, מַמָּשׁ כְּמוֹ מַצְפֵּן מְנַצְנֵץ! הִיא הַחֶרֶק הַיְחִיד שֶׁנֶּעֱזָר בַּגַּלַכְסִיָּה כְּדֵי לְנַוֵּט."
+  ],
+  "pt": [
+   "Um escaravelho guiado pelas estrelas!",
+   "O escaravelho-do-esterco rola a sua bola de comida numa linha reta. À noite, ele usa o brilho da Via Láctea no céu para saber para onde ir, como uma bússola a brilhar! É o único inseto que faz isto."
+  ],
+  "au": {
+   "he": "audio/20261222-s-04e7-he.ogg"
+  },
+  "img": {
+   "src": "img/20261222-s-04e7.jpg",
+   "href": "https://en.wikipedia.org/wiki/Dung_beetle"
+  },
+  "src": {
+   "title": "Dung beetle",
+   "url": "https://en.wikipedia.org/wiki/Dung_beetle"
+  },
+  "quote": "Dung beetles can also navigate when only the Milky Way or clusters of bright stars are visible, making them the only insects known to orient themselves by the Milky Way.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261222-s-3dff",
+  "at": "2026-12-22",
+  "age": "small",
+  "topic": "football",
+  "idea": "The fastest goal in World Cup history was scored just 11 seconds after the match started.",
+  "he": [
+   "השער הכי מהיר במונדיאל!",
+   "דמיינו שמשחק כדורגל רק מתחיל, ותוך 11 שניות כבר יש שער! זה הגול הכי מהיר בהיסטוריה של גביע העולם. זה מהיר יותר מריצה מקצה אחד של הגינה לקצה השני!"
+  ],
+  "hn": [
+   "הַשַּׁעַר הֲכִי מָהִיר בַּמּוֹנְדִיאָל!",
+   "דַּמְיְנוּ שֶׁמִּשְׂחַק כַּדּוּרְרֶגֶל רַק מִתְחִיל, וְתוֹךְ 11 שְׁנִיּוֹת כְּבָר יֵשׁ שַׁעַר! זֶה הַגּוֹל הֲכִי מָהִיר בַּהִיסְטוֹרְיָה שֶׁל גְּבִיעַ הָעוֹלָם. זֶה מָהִיר יוֹתֵר מֵרִיצָה מִקָּצֶה אֶחָד שֶׁל הַגִּנָּה לַקָּצֶה הַשֵּׁנִי!"
+  ],
+  "pt": [
+   "O golo mais rápido de sempre!",
+   "Imagina que um jogo de futebol começa e, em apenas 11 segundos, já há um golo! Foi o golo mais rápido da história do Mundial. É mais rápido do que tu a correr de um lado do jardim ao outro!"
+  ],
+  "au": {
+   "he": "audio/20261222-s-3dff-he.ogg"
+  },
+  "img": null,
+  "src": {
+   "title": "FIFA World Cup records and statistics",
+   "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup_records_and_statistics"
+  },
+  "quote": "Fastest goal: 11 seconds – Hakan Şükür, for Turkey v South Korea, 2002\nFastest goal in a final: 1:28 minute – Johan Neeskens, for Netherlands v West Germany, 1974",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261222-s-df04",
+  "at": "2026-12-22",
+  "age": "small",
+  "topic": "inventions",
+  "idea": "Play-Doh was originally invented as a wallpaper cleaner before becoming a children's toy.",
+  "he": [
+   "ממה הוכנה פלסטלינת פליידו?",
+   "ידעתם שפלסטלינת פליידו נוצרה בהתחלה בכלל כדי לנקות לכלוך מקירות? היא הייתה רכה כמו בצק של פיצה. רק כעבור שנים גילו שכיף ומהנה לשחק בה!"
+  ],
+  "hn": [
+   "מִמָּה הוּכְנָה פְּלַסְטֶלִינַת פְּלַייְדּוֹ?",
+   "יְדַעְתֶּם שֶׁפְּלַסְטֶלִינַת פְּלַייְדּוֹ נוֹצְרָה בַּהַתְחָלָה בִּכְלָל כְּדֵי לְנַקּוֹת לִכְלוּךְ מִקִּירוֹת? הִיא הָיְתָה רַכָּה כְּמוֹ בָּצֵק שֶׁל פִּיצָה. רַק כַּעֲבֹר שָׁנִים גִּלּוּ שֶׁכֵּיף וּמַהֲנֶה לְשַׂחֵק בָּהּ!"
+  ],
+  "pt": [
+   "Sabias disto sobre a Play-Doh?",
+   "Sabias que a massa Play-Doh foi inventada para limpar a sujidade das paredes? Ela era macia como massa de piza! Só mais tarde é que perceberam que era super divertida para brincar."
+  ],
+  "au": {
+   "he": "audio/20261222-s-df04-he.ogg"
+  },
+  "img": {
+   "src": "img/20261222-s-df04.png",
+   "href": "https://en.wikipedia.org/wiki/Play-Doh"
+  },
+  "src": {
+   "title": "Play-Doh",
+   "url": "https://en.wikipedia.org/wiki/Play-Doh"
+  },
+  "quote": "The product was first manufactured in Cincinnati, Ohio, as a wallpaper cleaner in the 1930s.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261222-b-ee60",
+  "at": "2026-12-22",
+  "age": "big",
+  "topic": "earth",
+  "idea": "The spray from Victoria Falls reaches 400 metres high and can be seen from 50 kilometres away, earning it the name 'The Smoke That Thunders'.",
+  "he": [
+   "העשן שמשמיע קולות רעם",
+   "דמיינו מפל מים כל כך ענק, שהרסס שלו עולה גבוה לשמיים ונראה כמו עשן! הערפל הזה מגיע לגובה של 400 מטרים, שזה כמו בניין סופר גבוה. תוכלו לראות אותו אפילו אם תהיו רחוקים ממנו 50 קילומטרים. בגלל הרעש החזק והמראה המיוחד שלו, המקומיים קוראים לו \"העשן שרועם\"."
+  ],
+  "hn": [
+   "הֶעָשָׁן שֶׁמַּשְׁמִיעַ קוֹלוֹת רַעַם",
+   "דַּמְיְנוּ מַפַּל מַיִם כָּל כָּךְ עֲנָק, שֶׁהָרֶסֶס שֶׁלּוֹ עוֹלֶה גָּבוֹהַּ לַשָּׁמַיִם וְנִרְאֶה כְּמוֹ עָשָׁן! הָעֲרָפֶל הַזֶּה מַגִּיעַ לְגֹבַהּ שֶׁל 400 מֶטְרִים, שֶׁזֶּה כְּמוֹ בִּנְיָן סוּפֶּר גָּבוֹהַּ. תּוּכְלוּ לִרְאוֹת אוֹתוֹ אֲפִילּוּ אִם תִּהְיוּ רְחוֹקִים מִמֶּנּוּ 50 קִילוֹמֶטְרִים. בִּגְלַל הָרַעַשׁ הֶחָזָק וְהַמַּרְאֶה הַמְּיֻחָד שֶׁלּוֹ, הַמְּקוֹמִיִּים קוֹרְאִים לוֹ \"הֶעָשָׁן שֶׁרוֹעֵם\"."
+  ],
+  "pt": [
+   "O fumo que faz trovões",
+   "Imagina uma cascata tão grande que o seu vapor sobe pelo céu e parece fumo! Esta névoa chega aos 400 metros de altura, o que é mais alto do que um arranha-céus gigante. Consegues vê-la mesmo se estiveres a 50 quilómetros de distância. Por causa do barulho forte e do aspeto, as pessoas chamam-lhe \"O Fumo que Troveja\"."
+  ],
+  "au": {
+   "he": "audio/20261222-b-ee60-he.ogg"
+  },
+  "img": {
+   "src": "img/20261222-b-ee60.jpg",
+   "href": "https://en.wikipedia.org/wiki/Victoria_Falls"
+  },
+  "src": {
+   "title": "Victoria Falls",
+   "url": "https://en.wikipedia.org/wiki/Victoria_Falls"
+  },
+  "quote": "The spray from the falls typically rises to a height of over 400 metres (1,300 ft), sometimes up to twice as high, and is visible from up to 50 km (30 mi) away.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261222-b-5f3a",
+  "at": "2026-12-22",
+  "age": "big",
+  "topic": "records",
+  "idea": "The steel wires inside the cables of the Akashi Kaikyo Bridge are long enough to circle the Earth seven times.",
+  "he": [
+   "הגשר שחובק את כל העולם",
+   "ביפן יש גשר תלוי ענקי בשם אקאשי קאיקיו עם כבלי פלדה חזקים מאוד. אם הייתם לוקחים את כל חוטי המתכת שבתוך הכבלים ומחברים אותם בקו אחד, הם היו מקיפים את כל כדור הארץ יותר מ-7 פעמים! זה אורך כל כך עצום, שזה כמעט המרחק מהארץ לירח. בזכות החוטים האלו, הגשר נשאר יציב גם ברוחות חזקות."
+  ],
+  "hn": [
+   "הַגֶּשֶׁר שֶׁחוֹבֵק אֶת כָּל הָעוֹלָם",
+   "בְּיַפָּן יֵשׁ גֶּשֶׁר תָּלוּי עֲנָקִי בְּשֵׁם אָקָאשִׁי קָאִיקְיוֹ עִם כַּבְלֵי פְּלָדָה חֲזָקִים מְאוֹד. אִם הֱיִיתֶם לוֹקְחִים אֶת כָּל חוּטֵי הַמַּתָּכֶת שֶׁבְּתוֹךְ הַכְּבָלִים וּמְחַבְּרִים אוֹתָם בְּקַו אֶחָד, הֵם הָיוּ מַקִּיפִים אֶת כָּל כַּדּוּר הָאָרֶץ יוֹתֵר מִ-7 פְּעָמִים! זֶה אֹרֶךְ כָּל כָּךְ עָצוּם, שֶׁזֶּה כִּמְעָט הַמֶּרְחָק מֵהָאָרֶץ לַיָּרֵחַ. בִּזְכוּת הַחוּטִים הָאֵלּוּ, הַגֶּשֶׁר נִשְׁאָר יַצִּיב גַּם בְּרוּחוֹת חֲזָקוֹת."
+  ],
+  "pt": [
+   "A ponte que abraça o mundo",
+   "No Japão, existe uma ponte suspensa gigante chamada Akashi Kaikyo com cabos de aço muito fortes. Se pudesses tirar todos os fios de metal de dentro dos cabos e ligá-los, eles dariam mais de 7 voltas à Terra! É um comprimento tão grande que quase chegava à Lua. Graças a estes fios, a ponte aguenta ventos muito fortes e até terramotos."
+  ],
+  "au": {
+   "he": "audio/20261222-b-5f3a-he.ogg"
+  },
+  "img": {
+   "src": "img/20261222-b-5f3a.jpg",
+   "href": "https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge"
+  },
+  "src": {
+   "title": "Akashi Kaikyo Bridge",
+   "url": "https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge"
+  },
+  "quote": "The steel cables have 300,000 kilometres (190,000 mi) of wire: each cable is 112 centimetres (44 in) in diameter and contains 36,830 strands of wire.",
+  "wow": 9,
+  "origin": "daily"
+ },
+ {
+  "id": "20261222-b-330a",
+  "at": "2026-12-22",
+  "age": "big",
+  "topic": "plants",
+  "idea": "Dandelion seeds can fly for more than 100 kilometres by riding on the wind using their tiny, umbrella-like parachutes.",
+  "he": [
+   "הצמח שטס 100 קילומטרים?",
+   "כשאתם נושפים על פרח שן הארי, אתם עוזרים לזרעים שלו לצאת להרפתקה. לכל זרע יש מצנח לבן קטן שעוזר לו לרכוב על הרוח כמו דאון זעיר. הזרעים המדהימים האלה יכולים לעוף למרחק של יותר מ-100 קילומטרים! זה בערך כמו המרחק שבין תל אביב לחיפה."
+  ],
+  "hn": [
+   "הַצֶּמַח שֶׁטָּס 100 קִילוֹמֶטְרִים?",
+   "כְּשֶׁאַתֶּם נוֹשְׁפִים עַל פֶּרַח שֵׁן הָאֲרִי, אַתֶּם עוֹזְרִים לַזְּרָעִים שֶׁלּוֹ לָצֵאת לְהַרְפַּתְקָה. לְכָל זֶרַע יֵשׁ מַצְנֵחַ לָבָן קָטָן שֶׁעוֹזֵר לוֹ לִרְכֹּב עַל הָרוּחַ כְּמוֹ דָּאוֹן זָעִיר. הַזְּרָעִים הַמַּדְהִימִים הָאֵלֶּה יְכוֹלִים לָעוּף לְמֶרְחָק שֶׁל יוֹתֵר מִ-100 קִילוֹמֶטְרִים! זֶה בְּעֵרֶךְ כְּמוֹ הַמֶּרְחָק שֶׁבֵּין תֵּל אָבִיב לְחֵיפָה."
+  ],
+  "pt": [
+   "Uma viagem de cem quilómetros?",
+   "Quando sopras um dente-de-leão, ajudas as sementes a voar. Cada semente tem um pequeno paraquedas branco que a faz flutuar no ar como se fosse um balão minúsculo. Estas sementes conseguem viajar mais de 100 quilómetros só com a ajuda do vento! É uma viagem tão longa como ir de Lisboa a Santarém e voltar."
+  ],
+  "au": {
+   "he": "audio/20261222-b-330a-he.ogg"
+  },
+  "img": {
+   "src": "img/20261222-b-330a.jpg",
+   "href": "https://en.wikipedia.org/wiki/Taraxacum"
+  },
+  "src": {
+   "title": "Taraxacum",
+   "url": "https://en.wikipedia.org/wiki/Taraxacum"
+  },
+  "quote": "The seeds can travel up to 100 kilometres (62 mi), the farthest known passive flight among plants.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261222-b-38de",
+  "at": "2026-12-22",
+  "age": "big",
+  "topic": "football",
+  "idea": "The Estádio Municipal de Aveiro in Portugal is designed with a mix of many bright colours on the walls and seats, which makes it look like it was built from giant toy bricks.",
+  "he": [
+   "אצטדיון כדורגל מלגו?",
+   "בעיר אוויירו שבפורטוגל יש אצטדיון כדורגל שנראה כאילו נבנה מחלקי משחק ענקיים. הקירות והמושבים שלו צבועים בהמון צבעים בהירים ומרהיבים, ממש כמו לבני לגו צבעוניות. כשאתם מסתכלים עליו מרחוק, הוא נראה כמו צעצוע ענקי שמישהו הניח על הדשא. זו חוויה צבעונית במיוחד לצופים ולשחקנים!"
+  ],
+  "hn": [
+   "אִצְטַדְיוֹן כַּדּוּרֶגֶל מִלֶּגוֹ?",
+   "בָּעִיר אָווֵיְירוֹ שֶׁבְּפוֹרְטוּגָל יֵשׁ אִצְטַדְיוֹן כַּדּוּרֶגֶל שֶׁנִּרְאֶה כְּאִלּוּ נִבְנָה מֵחֶלְקֵי מִשְׂחָק עֲנָקִיִּים. הַקִּירוֹת וְהַמּוֹשָׁבִים שֶׁלּוֹ צְבוּעִים בְּהָמוֹן צְבָעִים בְּהִירִים וּמַרְהִיבִים, מַמָּשׁ כְּמוֹ לִבְנֵי לֶגוֹ צִבְעוֹנִיּוֹת. כְּשֶׁאַתֶּם מִסְתַּכְּלִים עָלָיו מֵרָחוֹק, הוּא נִרְאֶה כְּמוֹ צַעֲצוּעַ עֲנָקִי שֶׁמִּישֶׁהוּ הֵנִיחַ עַל הַדֶּשֶׁא. זוֹ חֲוָיָה צִבְעוֹנִית בִּמְיֻחָד לַצּוֹפִים וְלַשַּׂחְקָנִים!"
+  ],
+  "pt": [
+   "Um estádio feito de brincar?",
+   "O Estádio Municipal de Aveiro é um dos mais coloridos do mundo. Com tantas cores vivas nas paredes e nas cadeiras, parece que foi construído com peças de encaixar gigantes. O teto e os pilares coloridos fazem-te sentir como se estivesses dentro de um brinquedo enorme. É o lugar perfeito para uma grande festa de futebol!"
+  ],
+  "au": {
+   "he": "audio/20261222-b-38de-he.ogg"
+  },
+  "img": {
+   "src": "img/20261222-b-38de.jpg",
+   "href": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Municipal_de_Aveiro"
+  },
+  "src": {
+   "title": "Estádio Municipal de Aveiro",
+   "url": "https://en.wikipedia.org/wiki/Est%C3%A1dio_Municipal_de_Aveiro"
+  },
+  "quote": "The stadium resembles a toy for children with many coloured parts gathered together.",
   "wow": 7,
   "origin": "daily"
  }
