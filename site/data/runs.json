@@ -526,5 +526,68 @@
    }
   ],
   "total": 153
+ },
+ {
+  "at": "2026-12-23T12:37:55.459Z",
+  "made": {
+   "small": 4,
+   "big": 4
+  },
+  "audio": 12,
+  "ai": "gemini/gemini-3.8-flash, gemini/gemini-3.7-flash, gemini/gemini-3.6-flash, gemini/gemini-3-flash-preview",
+  "notes": [],
+  "rejected": [
+   {
+    "band": "small",
+    "idea": "Angel Falls is so tall that much of the falling water turns into a cloud of mist before it even reaches the ground.",
+    "reason": "The provided article does not mention that falling water turns into a cloud of mist before reaching the ground."
+   },
+   {
+    "band": "small",
+    "idea": "Tightrope walkers carry long, heavy poles that bend downward to help them balance on the thin wire without tipping over.",
+    "reason": "The article does not state that the balancing poles are heavy or that they bend downward."
+   },
+   {
+    "band": "small",
+    "idea": "The popsicle was invented by accident when an eleven-year-old boy left a cup of sweet soda with a stirring stick outside on a freezing night.",
+    "reason": "The provided text is a disambiguation page and does not contain information about the invention of the popsicle."
+   },
+   {
+    "band": "small",
+    "idea": "A single fluffy white cumulus cloud can weigh around 500 tonnes, which is about as heavy as 100 elephants.",
+    "reason": "The provided text does not mention the weight of a cumulus cloud (500 tonnes) or the comparison to 100 elephants."
+   },
+   {
+    "band": "big",
+    "idea": "The Vasco da Gama Bridge near Lisbon was the longest bridge in Europe when built and remains the longest in the European Union.",
+    "reason": "The article does not state that the Vasco da Gama Bridge is over 17 kilometres long."
+   },
+   {
+    "band": "big",
+    "idea": "Inside the pupa stage, a caterpillar develops into an adult butterfly without completely liquifying.",
+    "reason": "The article explicitly states that, contrary to popular belief, larvae do not completely liquify inside the cocoon."
+   },
+   {
+    "band": "big",
+    "idea": "A blue whale's heart rate can drop to just 2 beats per minute when diving deep in the ocean.",
+    "reason": "The article mentions the blue whale's heart rate, but does not state that its heart is the size of a small car or that its beat can be heard underwater from 3 kilometres away."
+   },
+   {
+    "band": "big",
+    "idea": "Apples float in water because about 25 percent of their volume is air.",
+    "reason": "The provided article does not mention that apples float in water or that they contain 25 percent air."
+   },
+   {
+    "band": "big",
+    "idea": "When you sneeze, air and tiny droplets burst out of your nose at speeds up to 160 kilometres per hour.",
+    "reason": "The provided article does not mention the specific speed of a sneeze."
+   },
+   {
+    "band": "big",
+    "idea": "The mantis shrimp throws a punch underwater so fast that it creates tiny bubbles of glowing heat almost as hot as the surface of the sun.",
+    "reason": "The article mentions light (sonoluminescence) created by the bubbles, but it does not mention heat or the temperature of the sun."
+   }
+  ],
+  "total": 161
  }
 ]

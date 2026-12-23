@@ -137,7 +137,9 @@
    "Uma bola muito estranha",
    "Há centenas de anos, jogava-se futebol com a bexiga de um porco, cheia de ar como um balão. Só depois começaram a cobri-la com couro."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-06-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -161,7 +163,9 @@
    "Portugal campeão da Europa",
    "Em 2016, a seleção de Portugal ganhou o Europeu pela primeira vez. O golo da vitória na final foi do Éder, que tinha começado o jogo no banco."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-07-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -185,7 +189,9 @@
    "Uma trave da largura de uma mão",
    "A trave da ginástica tem só 10 centímetros de largura. As ginastas saltam e dão voltas lá em cima, a mais de um metro do chão!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-08-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -209,7 +215,9 @@
    "O marcador que não sabia mostrar 10",
    "Em 1976, a Nadia Comăneci, com 14 anos, recebeu uma nota perfeita de 10. O marcador não estava preparado para isso e mostrou 1.00!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-09-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -4660,6 +4668,267 @@
   },
   "quote": "The stadium resembles a toy for children with many coloured parts gathered together.",
   "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261223-s-83c2",
+  "at": "2026-12-23",
+  "age": "small",
+  "topic": "history",
+  "idea": "People in ancient Greece were already playing with yo-yos made of wood and clay almost 2,500 years ago.",
+  "he": [
+   "הידעתם שיו-יו הוא צעצוע עתיק?",
+   "אוהבים לשחק ביו-יו שעולה ויורד על חוט? כבר לפני כמעט 2,500 שנה, ילדים ביוון העתיקה שיחקו ביו-יו ממש כמוכם! במקום מפלסטיק מבריק כמו היום, היו-יו שלהם היה עשוי מעץ ומחימר."
+  ],
+  "hn": [
+   "הַיְדַעְתֶּם שֶׁיּוֹ-יוֹ הוּא צַעֲצוּעַ עַתִּיק?",
+   "אוֹהֲבִים לְשַׂחֵק בְּיוֹ-יוֹ שֶׁעוֹלֶה וְיוֹרֵד עַל חוּט? כְּבָר לִפְנֵי כִּמְעַט 2,500 שָׁנָה, יְלָדִים בְּיָוָן הָעַתִּיקָה שִׂחֲקוּ בְּיוֹ-יוֹ מַמָּשׁ כְּמוֹכֶם! בִּמְקוֹם מִפְּלַסְטִיק מַבְרִיק כְּמוֹ הַיּוֹם, הַיּוֹ-יוֹ שֶׁלָּהֶם הָיָה עָשׂוּי מֵעֵץ וּמֵחֵמָר."
+  ],
+  "pt": [
+   "Sabias que o ioiô é antigo?",
+   "Gostas de brincar com um ioiô que sobe e desce? Há quase 2500 anos, na Grécia Antiga, as pessoas já se divertiam com ioiôs tal como tu! Em vez de plástico como os de hoje, eram feitos de madeira e barro."
+  ],
+  "au": {
+   "he": "audio/20261223-s-83c2-he.ogg"
+  },
+  "img": {
+   "src": "img/20261223-s-83c2.jpg",
+   "href": "https://en.wikipedia.org/wiki/Yo-yo"
+  },
+  "src": {
+   "title": "Yo-yo",
+   "url": "https://en.wikipedia.org/wiki/Yo-yo"
+  },
+  "quote": "Yo-yos were known to the Ancient Greeks, and they appear in several Ancient Greek vase paintings, though the Ancient Greek word for them is unknown. Surviving examples from the period are made of bronze and terracotta (fired clay), though the most common material was likely wood.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261223-s-c342",
+  "at": "2026-12-23",
+  "age": "small",
+  "topic": "animals",
+  "idea": "Sloths move so slowly that green algae grows on their fur, helping camouflage them in trees.",
+  "he": [
+   "למה לעצלן יש פרווה ירוקה?",
+   "עצלנים זזים כל כך לאט, עד שאצות ירוקות גדלות על הפרווה שלהם! אם תסתכלו עליהם בעץ, תראו שהם ירוקים ממש כמו עלים. הצבע הזה עוזר להם להתחבא מצוין בין הענפים."
+  ],
+  "hn": [
+   "לָמָּה לָעַצְלָן יֵשׁ פַּרְוָה יְרֻקָּה?",
+   "עַצְלָנִים זָזִים כָּל כָּךְ לְאַט, עַד שֶׁאֲצוֹת יְרֻקּוֹת גְּדֵלוֹת עַל הַפַּרְוָה שֶׁלָּהֶם! אִם תִּסְתַּכְּלוּ עֲלֵיהֶם בָּעֵץ, תִּרְאוּ שֶׁהֵם יְרֻקִּים מַמָּשׁ כְּמוֹ עָלִים. הַצֶּבַע הַזֶּה עוֹזֵר לָהֶם לְהִתְחַבֵּא מְצֻיָּן בֵּין הָעֲנָפִים."
+  ],
+  "pt": [
+   "Porque é que a preguiça é verde?",
+   "As preguiças mexem-se tão devagar que pequenas algas verdes crescem no pelo delas! Se olhares para elas no cimo da árvore, parecem verdes como as folhas. Esta cor tão gira ajuda-as a ficarem bem escondidas nos ramos."
+  ],
+  "au": {
+   "he": "audio/20261223-s-c342-he.ogg"
+  },
+  "img": {
+   "src": "img/20261223-s-c342.jpg",
+   "href": "https://en.wikipedia.org/wiki/Sloth"
+  },
+  "src": {
+   "title": "Sloth",
+   "url": "https://en.wikipedia.org/wiki/Sloth"
+  },
+  "quote": "The shaggy coat has grooved hair that is host to symbiotic green algae which camouflage sloths in the trees and provide it nutrients.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261223-s-bd75",
+  "at": "2026-12-23",
+  "age": "small",
+  "topic": "food",
+  "idea": "Cotton candy was co-invented in 1897 by a dentist named William Morrison.",
+  "he": [
+   "מי המציא את שערות הסבתא?",
+   "ידעתם שרופא שיניים עזר להמציא את צמר הגפן המתוק בשנת 1897? הממתק הזה נראה ומרגיש ממש כמו ענן ורוד של סוכר. זה די מצחיק שדווקא רופא שיניים יצר משהו כל כך מתוק!"
+  ],
+  "hn": [
+   "מִי הִמְצִיא אֶת שַׂעֲרוֹת הַסָּבְתָא?",
+   "יְדַעְתֶּם שֶׁרוֹפֵא שִׁנַּיִם עָזַר לְהַמְצִיא אֶת צֶמֶר הַגֶּפֶן הַמָּתוֹק בִּשְׁנַת 1897? הַמַּמְתָּק הַזֶּה נִרְאֶה וּמַרְגִּישׁ מַמָּשׁ כְּמוֹ עָנָן וָרֹד שֶׁל סֻכָּר. זֶה דֵּי מַצְחִיק שֶׁדַּוְקָא רוֹפֵא שִׁנַּיִם יָצַר מַשֶּׁהוּ כָּל כָּךְ מָתוֹק!"
+  ],
+  "pt": [
+   "Quem inventou o algodão-doce?",
+   "Sabias que um dentista ajudou a inventar o algodão-doce em 1897? Este doce fofinho parece uma nuvem cor-de-rosa feita de açúcar. É muito engraçado pensar que foi um médico dos dentes a criar uma guloseima tão doce!"
+  ],
+  "au": {
+   "he": "audio/20261223-s-bd75-he.ogg"
+  },
+  "img": {
+   "src": "img/20261223-s-bd75.jpg",
+   "href": "https://en.wikipedia.org/wiki/Cotton_candy"
+  },
+  "src": {
+   "title": "Cotton candy",
+   "url": "https://en.wikipedia.org/wiki/Cotton_candy"
+  },
+  "quote": "Machine-spun cotton candy was invented in 1897 by dentist William Morrison and confectioner John C. Wharton, and first introduced to a wide audience at the 1904 World's Fair as Fairy Floss with great success",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261223-s-018d",
+  "at": "2026-12-23",
+  "age": "small",
+  "topic": "gymnastics",
+  "idea": "The gymnastics vaulting table curves downward at one end, earning it the nickname the 'tongue'.",
+  "he": [
+   "שולחן התעמלות בצורת לשון?",
+   "בהתעמלות, ספורטאים קופצים מעל שולחן קפיצות מיוחד. יש לו חלק עליון שמתעגל כלפי מטה, ממש כמו לשון ענקית שיוצאת מהפה! בגלל הצורה הזו, אם תשאלו מתעמלים, הם יספרו לכם שהכינוי שלו הוא \"הלשון\"."
+  ],
+  "hn": [
+   "שֻׁלְחַן הִתְעַמְּלוּת בְּצוּרַת לָשׁוֹן?",
+   "בְּהִתְעַמְּלוּת, סְפּוֹרְטָאִים קוֹפְצִים מֵעַל שֻׁלְחַן קְפִיצוֹת מְיֻחָד. יֵשׁ לוֹ חֵלֶק עֶלְיוֹן שֶׁמִּתְעַגֵּל כְּלַפֵּי מַטָּה, מַמָּשׁ כְּמוֹ לָשׁוֹן עֲנָקִית שֶׁיּוֹצֵאת מֵהַפֶּה! בִּגְלַל הַצּוּרָה הַזּוֹ, אִם תִּשְׁאֲלוּ מִתְעַמְּלִים, הֵם יְסַפְּרוּ לָכֶם שֶׁהַכִּנּוּי שֶׁלּוֹ הוּא ״הַלָּשׁוֹן״."
+  ],
+  "pt": [
+   "Uma mesa com forma de língua?",
+   "Na ginástica, os atletas saltam por cima de uma mesa especial com uma ponta inclinada para baixo. Se reparares bem, ela parece uma língua gigante posta de fora! Por causa desse formato tão divertido, os ginastas chamam-lhe mesmo \"a língua\"."
+  ],
+  "au": {
+   "he": "audio/20261223-s-018d-he.ogg"
+  },
+  "img": {
+   "src": "img/20261223-s-018d.jpg",
+   "href": "https://en.wikipedia.org/wiki/Vault_(gymnastics)"
+  },
+  "src": {
+   "title": "Vault (gymnastics)",
+   "url": "https://en.wikipedia.org/wiki/Vault_(gymnastics)"
+  },
+  "quote": "It features a flat, larger, and more cushioned surface almost parallel to the floor, which slopes downward at the end closest to the springboard; gymnasts nicknamed it the \"tongue\".",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261223-b-3722",
+  "at": "2026-12-23",
+  "age": "big",
+  "topic": "brain",
+  "idea": "The human brain consumes up to 20 percent of the body's energy while accounting for only 2 percent of its total weight.",
+  "he": [
+   "המוח שלכם הוא זללן אנרגיה!",
+   "המוח שלכם הוא כמו מחשב-על קטן בתוך הראש! למרות שהוא מהווה רק 2% ממשקל הגוף שלכם, הוא זללן אנרגיה אמיתי. המוח משתמש ב-20% מכל האנרגיה שהגוף שלכם מייצר בכל יום. זה כמו שפנס כיס קטן יצרוך אותה כמות חשמל כמו טלוויזיה ענקית!"
+  ],
+  "hn": [
+   "הַמּוֹחַ שֶׁלָּכֶם הוּא זַלְלַן אֲנֶרְגְּיָה!",
+   "הַמּוֹחַ שֶׁלָּכֶם הוּא כְּמוֹ מַחְשֵׁב-עַל קָטָן בְּתוֹךְ הָרֹאשׁ! לַמְרוֹת שֶׁהוּא מְהַוֶּה רַק 2% מִמִּשְׁקַל הַגּוּף שֶׁלָּכֶם, הוּא זַלְלַן אֲנֶרְגְּיָה אֲמִתִּי. הַמּוֹחַ מִשְׁתַּמֵּשׁ בְּ-20% מִכָּל הָאֲנֶרְגְּיָה שֶׁהַגּוּף שֶׁלָּכֶם מְיַצֵּר בְּכָל יוֹם. זֶה כְּמוֹ שֶׁפָּנַס כִּיס קָטָן יִצְרֹךְ אוֹתָהּ כַּמּוּת חַשְׁמַל כְּמוֹ טֶלֶוִויזְיָה עֲנָקִית!"
+  ],
+  "pt": [
+   "O teu cérebro gasta muita energia!",
+   "O teu cérebro é como um supercomputador dentro da tua cabeça! Embora represente apenas 2% do teu peso total, ele consome imensa energia. O teu cérebro gasta cerca de 20% de toda a energia que o teu corpo produz diariamente. É como se uma pequena lanterna gastasse a mesma eletricidade do que uma televisão enorme!"
+  ],
+  "au": {
+   "he": "audio/20261223-b-3722-he.ogg"
+  },
+  "img": {
+   "src": "img/20261223-b-3722.jpg",
+   "href": "https://en.wikipedia.org/wiki/Human_brain"
+  },
+  "src": {
+   "title": "Human brain",
+   "url": "https://en.wikipedia.org/wiki/Human_brain"
+  },
+  "quote": "The brain consumes up to 20% of the energy used by the human body, more than any other organ.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261223-b-a8a6",
+  "at": "2026-12-23",
+  "age": "big",
+  "topic": "tiny",
+  "idea": "Dragonflies can fly in six different directions: upward, downward, forward, backward, left, and right.",
+  "he": [
+   "הטייסות המהירות של הטבע",
+   "ידעתם ששפיריות הן טייסות מדהימות? הן יכולות לעוף בשישה כיוונים שונים: קדימה, אחורה, למעלה, למטה ולצדדים. הן מסוגלות לשנות כיוון בשנייה אחת, ממש כמו מסוקים קטנים. העיניים הענקיות שלהן עוזרות להן לראות את כל מה שקורה מסביב!"
+  ],
+  "hn": [
+   "הַטַּיָּסוֹת הַמְּהִירוֹת שֶׁל הַטֶּבַע",
+   "יְדַעְתֶּם שֶׁשְּׁפִירִיּוֹת הֵן טַיָּסוֹת מְדַהִימוֹת? הֵן יְכוֹלוֹת לָעוּף בְּשִׁשָּׁה כִּוּוּנִים שׁוֹנִים: קָדִימָה, אָחוֹרָה, לְמַעְלָה, לְמַטָּה וְלַצְּדָדִים. הֵן מְסֻגָּלוֹת לְשַׁנּוֹת כִּוּוּן בִּשְׁנִיָּה אַחַת, מַמָּשׁ כְּמוֹ מָסוֹקִים קְטַנִּים. הָעֵינַיִם הָעֲנָקִיּוֹת שֶׁלָּהֶן עוֹזְרוֹת לָהֶן לִרְאוֹת אֶת כָּל מָה שֶׁקּוֹרֶה מִסָּבִיב!"
+  ],
+  "pt": [
+   "O helicóptero do jardim",
+   "Sabias que as libélulas são pilotos incríveis? Elas conseguem voar em seis direções diferentes: para a frente, para trás, para cima, para baixo e para os lados. Podem mudar de direção num segundo, tal como um pequeno helicóptero. Os seus olhos gigantes ajudam-nas a ver tudo o que se passa à volta!"
+  ],
+  "au": {
+   "he": "audio/20261223-b-a8a6-he.ogg"
+  },
+  "img": {
+   "src": "img/20261223-b-a8a6.jpg",
+   "href": "https://en.wikipedia.org/wiki/Dragonfly"
+  },
+  "src": {
+   "title": "Dragonfly",
+   "url": "https://en.wikipedia.org/wiki/Dragonfly"
+  },
+  "quote": "In flight, the adult dragonfly can propel itself in six directions: upward, downward, forward, backward, to left and to right.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261223-b-53c2",
+  "at": "2026-12-23",
+  "age": "big",
+  "topic": "inventions",
+  "idea": "In 1709, Bartolomeu de Gusmão demonstrated the first model of a hot air balloon by making it fly inside the king's palace in Lisbon.",
+  "he": [
+   "הכדור הפורח הראשון בעולם!",
+   "לפני יותר מ-300 שנה, כומר בשם ברטולומאו דה גוזמאו המציא משהו מדהים. בתוך הארמון של מלך פורטוגל, הוא גרם לכדור קטן להתרומם עד לתקרה בעזרת אש! זה היה הכדור הפורח הראשון, והוא נראה קצת כמו פנס מעופף ענק. היום אנחנו יודעים שאוויר חם עולה למעלה, אבל אז זה נראה כמו קסם של ממש."
+  ],
+  "hn": [
+   "הַכַּדּוּר הַפּוֹרֵחַ הָרִאשׁוֹן בָּעוֹלָם!",
+   "לִפְנֵי יוֹתֵר מִ-300 שָׁנָה, כֹּמֶר בְּשֵׁם בֶּרְטוֹלוֹמֵאוּ דֶה גּוּזְמָאוֹ הִמְצִיא מַשֶּׁהוּ מַדְהִים. בְּתוֹךְ הָאַרְמוֹן שֶׁל מֶלֶךְ פּוֹרְטוּגָל, הוּא גָּרַם לְכַדּוּר קָטָן לְהִתְרוֹמֵם עַד לַתִּקְרָה בְּעֶזְרַת אֵשׁ! זֶה הָיָה הַכַּדּוּר הַפּוֹרֵחַ הָרִאשׁוֹן, וְהוּא נִרְאָה קְצָת כְּמוֹ פָּנָס מְעוֹפֵף עֲנָק. הַיּוֹם אֲנַחְנוּ יוֹדְעִים שֶׁאֲוִיר חָם עוֹלֶה לְמַעְלָה, אֲבָל אָז זֶה נִרְאָה כְּמוֹ קֶסֶם שֶׁל מַמָּשׁ."
+  ],
+  "pt": [
+   "O primeiro balão a voar!",
+   "Sabias que o primeiro balão de ar quente foi inventado em Portugal? Há mais de 300 anos, o padre Bartolomeu de Gusmão mostrou ao rei um balão que voou dentro do palácio! Ele usou o calor de uma chama para o fazer subir até ao teto, como se fosse uma lanterna flutuante. Naquela altura, ver um objeto a voar sozinho parecia magia pura."
+  ],
+  "au": {
+   "he": "audio/20261223-b-53c2-he.ogg"
+  },
+  "img": null,
+  "src": {
+   "title": "Bartolomeu de Gusmão",
+   "url": "https://en.wikipedia.org/wiki/Bartolomeu_de_Gusm%C3%A3o"
+  },
+  "quote": "It is known that Gusmão was working on this principle at the public exhibition he gave before the Court on 8 August 1709, in the hall of the Casa da Índia in Lisbon, when he propelled a small balloon to the roof using combustion from a flame.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261223-b-811a",
+  "at": "2026-12-23",
+  "age": "big",
+  "topic": "tiny",
+  "idea": "When their homes are flooded, fire ants link their legs and mouths together to form a living waterproof raft that can float for weeks.",
+  "he": [
+   "סירת נמלים חיה?",
+   "כשמבול מציף את הקן שלהן, נמלי האש עושות משהו מטורף. אלפי נמלים נאחזות זו בזו ברגליים ובפה כדי לבנות רפסודה חיה שצפה על המים! הן יכולות לצוף כך שבועות שלמים עד שימצאו בית חדש ויבש. זה נראה ממש כמו סירה שעשויה מקוביות לגו קטנות וחיות."
+  ],
+  "hn": [
+   "סִירַת נְמָלִים חַיָּה?",
+   "כְּשֶׁמַּבּוּל מֵצִיף אֶת הַקֵּן שֶׁלָּהֶן, נִמְלֵי הָאֵשׁ עוֹשׂוֹת מַשֶּׁהוּ מְטֹרָף. אַלְפֵי נְמָלִים נֶאֱחָזוֹת זוֹ בָּזוֹ בָּרַגְלַיִם וּבַפֶּה כְּדֵי לִבְנוֹת רַפְסוֹדָה חַיָּה שֶׁצָּפָה עַל הַמַּיִם! הֵן יְכוֹלוֹת לָצוּף כָּךְ שָׁבוּעוֹת שְׁלֵמִים עַד שֶׁיִּמְצְאוּ בַּיִת חָדָשׁ וְיָבֵשׁ. זֶה נִרְאֶה מַמָּשׁ כְּמוֹ סִירָה שֶׁעֲשׂוּיָה מִקּוּבִיּוֹת לֶגוֹ קְטַנּוֹת וְחַיּוֹת."
+  ],
+  "pt": [
+   "Uma balsa de formigas vivas!",
+   "Quando as suas casas ficam inundadas, as formigas-fogo fazem algo incrível. Milhares delas dão as patas e usam as mandíbulas para criar uma balsa viva que flutua na água! Elas conseguem navegar assim durante semanas até encontrarem terra seca. É como se construíssem um barco de salvamento feito de peças de LEGO que se mexem."
+  ],
+  "au": {
+   "he": "audio/20261223-b-811a-he.ogg"
+  },
+  "img": {
+   "src": "img/20261223-b-811a.jpg",
+   "href": "https://en.wikipedia.org/wiki/Fire_ant"
+  },
+  "src": {
+   "title": "Fire ant",
+   "url": "https://en.wikipedia.org/wiki/Fire_ant"
+  },
+  "quote": "clumps of fire ants, known as rafts, were seen clumped together on the surface of the water. Each clump had as many as 100,000 individual ants, which formed a temporary structure until finding a new permanent home.",
+  "wow": 9,
   "origin": "daily"
  }
 ]
