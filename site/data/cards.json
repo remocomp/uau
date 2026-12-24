@@ -41,7 +41,9 @@
    "Quanto corre um jogador num jogo?",
    "Um jogador de futebol corre cerca de 10 quilómetros num só jogo. É como dar 25 voltas a uma pista de atletismo!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-02-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -65,7 +67,9 @@
    "Um aeroporto com nome de jogador",
    "O Cristiano Ronaldo nasceu na ilha da Madeira. Hoje, o aeroporto da ilha tem o nome dele!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-03-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -89,7 +93,9 @@
    "Uma taça de ouro",
    "A Taça do Mundo é feita de ouro e pesa mais de 6 quilos, como seis garrafas de água de um litro. Os vencedores só levam para casa uma cópia!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-04-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -113,7 +119,9 @@
    "Meio segundo para decidir",
    "Num penálti, a bola chega à baliza em menos de meio segundo. É rápido demais para reagir, por isso o guarda-redes tem de adivinhar para que lado saltar."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-05-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -4929,6 +4937,270 @@
   },
   "quote": "clumps of fire ants, known as rafts, were seen clumped together on the surface of the water. Each clump had as many as 100,000 individual ants, which formed a temporary structure until finding a new permanent home.",
   "wow": 9,
+  "origin": "daily"
+ },
+ {
+  "id": "20261224-s-ed2b",
+  "at": "2026-12-24",
+  "age": "small",
+  "topic": "inventions",
+  "idea": "Maglev trains use powerful magnets to float above the track without touching wheels.",
+  "he": [
+   "רכבת שמרחפת באוויר?",
+   "הידעתם שיש רכבות שטסות בלי לגעת במסילה? רכבת מגלב משתמשת במגנטים חזקים מאוד כדי לרחף באוויר, ממש כמו קסם. היא נוסעת חלק ומהר, כמעט כמו מטוס שמחליק בשמיים!"
+  ],
+  "hn": [
+   "רַכֶּבֶת שֶׁמְּרַחֶפֶת בָּאֲוִיר?",
+   "הֲיְדַעְתֶּם שֶׁיֵּשׁ רַכָּבוֹת שֶׁטָּסוֹת בְּלִי לָגַעַת בַּמְּסִילָה? רַכֶּבֶת מַגְלֵב מִשְׁתַּמֶּשֶׁת בְּמַגְנֵטִים חֲזָקִים מְאֹד כְּדֵי לְרַחֵף בָּאֲוִיר, מַמָּשׁ כְּמוֹ קֶסֶם. הִיא נוֹסַעַת חָלָק וּמַהֵר, כִּמְעַט כְּמוֹ מָטוֹס שֶׁמַּחְלִיק בַּשָּׁמַיִם!"
+  ],
+  "pt": [
+   "Um comboio que voa?",
+   "Sabias que existe um comboio que anda sem tocar nos carris? O comboio maglev usa ímanes muito fortes para flutuar no ar. É tão rápido e suave como um avião a voar!"
+  ],
+  "au": {
+   "he": "audio/20261224-s-ed2b-he.ogg"
+  },
+  "img": {
+   "src": "img/20261224-s-ed2b.jpg",
+   "href": "https://en.wikipedia.org/wiki/Maglev"
+  },
+  "src": {
+   "title": "Maglev",
+   "url": "https://en.wikipedia.org/wiki/Maglev"
+  },
+  "quote": "Maglev (derived from magnetic levitation) is a system of rail transport whose rolling stock is levitated by magnets rather than rolled on wheels.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261224-s-8cd8",
+  "at": "2026-12-24",
+  "age": "small",
+  "topic": "plants",
+  "idea": "The leaves of the touch-me-not plant fold inward and droop quickly when touched.",
+  "he": [
+   "הצמח שמתבייש כשנוגעים בו?",
+   "מכירים את הצמח שנקרא \"אל תיגע בי\"? כשנוגעים בעלים שלו, הם מיד מתקפלים ונשכבים כלפי מטה, ממש כמו ילד שמתכסה בשמיכה. כעבור כמה דקות הוא נפתח מחדש!"
+  ],
+  "hn": [
+   "הַצֶּמַח שֶׁמִּתְבַּיֵּשׁ כְּשֶׁנּוֹגְעִים בּוֹ?",
+   "מַכִּירִים אֶת הַצֶּמַח שֶׁנִּקְרָא \"אַל תִּגַּע בִּי\"? כְּשֶׁנּוֹגְעִים בָּעָלִים שֶׁלּוֹ, הֵם מִיָּד מִתְקַפְּלִים וְנִשְׁכָּבִים כְּלַפֵּי מַטָּה, מַמָּשׁ כְּמוֹ יֶלֶד שֶׁמִּתְכַּסֶּה בַּשְּׁמִיכָה. כַּעֲבֹר כַּמָּה דַּקּוֹת הוּא נִפְתָּח מֵחָדָשׁ!"
+  ],
+  "pt": [
+   "A planta que se esconde?",
+   "Sabias que existe uma planta muito envergonhada? Quando tocas nas suas folhas, elas fecham-se logo e caem, como se fossem dormir. Passados alguns minutos, elas voltam a abrir-se!"
+  ],
+  "au": {
+   "he": "audio/20261224-s-8cd8-he.ogg"
+  },
+  "img": {
+   "src": "img/20261224-s-8cd8.jpg",
+   "href": "https://en.wikipedia.org/wiki/Mimosa_pudica"
+  },
+  "src": {
+   "title": "Mimosa pudica",
+   "url": "https://en.wikipedia.org/wiki/Mimosa_pudica"
+  },
+  "quote": "the sensitive compound leaves quickly fold inward and droop when touched or shaken and re-open a few minutes later.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261224-s-f50c",
+  "at": "2026-12-24",
+  "age": "small",
+  "topic": "ocean",
+  "idea": "The tiny pistol shrimp snaps its claw shut so fast that it creates a bubble almost as hot as the surface of the Sun.",
+  "he": [
+   "חסילון עם סוד חם!",
+   "חסילון האקדח הקטן סוגר את הצבת שלו במהירות שיא. הסגירה המהירה מייצרת בועית קטנה וחמה כמעט כמו השמש! תחשבו על זה, יצור קטנטן יוצר חום של כוכב ענק."
+  ],
+  "hn": [
+   "חֲסִילּוֹן עִם סוֹד חָם!",
+   "חֲסִילּוֹן הָאֶקְדָּח הַקָּטָן סוֹגֵר אֶת הַצַּבָּת שֶׁלּוֹ בִּמְהִירוּת שִׂיא. הַסְּגִירָה הַמְּהִירָה מְיַצֶּרֶת בּוּעִית קְטַנָּה וַחֲמָה כִּמְעַט כְּמוֹ הַשֶּׁמֶשׁ! תַּחְשְׁבוּ עַל זֶה, יְצוּר קְטַנְטַן יוֹצֵר חוֹם שֶׁל כּוֹכָב עֲנָק."
+  ],
+  "pt": [
+   "Um camarão super quente!",
+   "O pequeno camarão-pistola fecha a sua pinça tão depressa que cria uma bolha de ar. Sabias que essa bolha fica quase tão quente como o Sol? É incrível como um bicho tão pequeno consegue criar tanto calor!"
+  ],
+  "au": {
+   "he": "audio/20261224-s-f50c-he.ogg"
+  },
+  "img": {
+   "src": "img/20261224-s-f50c.jpg",
+   "href": "https://en.wikipedia.org/wiki/Alpheidae"
+  },
+  "src": {
+   "title": "Alpheidae",
+   "url": "https://en.wikipedia.org/wiki/Alpheidae"
+  },
+  "quote": "If the light were of thermal origin, a temperature of the emitter over 5,000 K (4,700 °C) would be required. In comparison, the surface temperature of the Sun is estimated to be around 5,772 K (5,500 °C).",
+  "wow": 9,
+  "origin": "daily"
+ },
+ {
+  "id": "20261224-s-4a8f",
+  "at": "2026-12-24",
+  "age": "small",
+  "topic": "inventions",
+  "idea": "Before rubber erasers were invented, people used soft pieces of bread to erase pencil marks.",
+  "he": [
+   "מוחקים ציור עם לחם?",
+   "ידעתם שפעם, לפני שהמציאו את המחק, אנשים השתמשו בלחם כדי למחוק ציורים בעפרון? הם לקחו חתיכת לחם רכה בלי הקרום ושפשפו את הנייר. ממש כמו שאתם מוחקים היום עם מחק גומי!"
+  ],
+  "hn": [
+   "מוֹחֲקִים צִיּוּר עִם לֶחֶם?",
+   "יָדַעְתֶּם שֶׁפַּעַם, לִפְנֵי שֶׁהִמְצִיאוּ אֶת הַמַּחַק, אֲנָשִׁים הִשְׁתַּמְשׁוּ בְּלֶחֶם כְּדֵי לִמְחֹק צִיּוּרִים בְּעֶפְרוֹן? הֵם לָקְחוּ חֲתִיכַת לֶחֶם רַכָּה בְּלִי הַקְּרוּם וְשִׁפְשְׁפוּ אֶת הַנְּיָר. מַמָּשׁ כְּמוֹ שֶׁאַתֶּם מוֹחֲקִים הַיּוֹם עִם מַחַק גּוּמִי!"
+  ],
+  "pt": [
+   "Apagar desenhos com pão?",
+   "Sabias que, antes de existirem as borrachas, as pessoas usavam miolo de pão para apagar o lápis? Elas esfregavam um pedaço de pão macio no papel. É tal e qual como tu usas a tua borracha na escola!"
+  ],
+  "au": {
+   "he": "audio/20261224-s-4a8f-he.ogg"
+  },
+  "img": {
+   "src": "img/20261224-s-4a8f.jpg",
+   "href": "https://en.wikipedia.org/wiki/Eraser"
+  },
+  "src": {
+   "title": "Eraser",
+   "url": "https://en.wikipedia.org/wiki/Eraser"
+  },
+  "quote": "Bread erasers were used in place of rubber erasers, and so they would give them to us with no restriction on amount.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261224-b-cc69",
+  "at": "2026-12-24",
+  "age": "big",
+  "topic": "space",
+  "idea": "Jupiter is the largest planet in the Solar System, but it spins so fast that a day there lasts less than 10 hours.",
+  "he": [
+   "כמה זמן נמשך יום בצדק?",
+   "צדק הוא כוכב הלכת הכי גדול במערכת השמש שלנו. למרות שהוא ענק, הוא מסתובב סביב עצמו במהירות עצומה! יום שלם בצדק נמשך קצת פחות מ-10 שעות, שזה קצר יותר מיום בבית הספר. תארו לכם שיום חדש מתחיל כל כמה שעות!"
+  ],
+  "hn": [
+   "כַּמָּה זְמַן נִמְשָׁךְ יוֹם בְּצֶדֶק?",
+   "צֶדֶק הוּא כּוֹכַב הַלֶּכֶת הַכִּי גָּדוֹל בְּמַעֲרֶכֶת הַשֶּׁמֶשׁ שֶׁלָּנוּ. לַמְרוֹת שֶׁהוּא עֲנָק, הוּא מִסְתּוֹבֵב סְבִיב עַצְמוֹ בִּמְהִירוּת עֲצוּמָה! יוֹם שָׁלֵם בְּצֶדֶק נִמְשָׁךְ קְצָת פָּחוֹת מִ-10 שָׁעוֹת, שֶׁזֶּה קָצָר יוֹתֵר מִיּוֹם בְּבֵית הַסֵּפֶר. תְּאֲרוּ לָכֶם שֶׁיּוֹם חָדָשׁ מַתְחִיל כָּל כַּמָּה שָׁעוֹת!"
+  ],
+  "pt": [
+   "Quanto dura um dia em Júpiter?",
+   "Júpiter é o maior planeta do nosso Sistema Solar. Apesar de ser gigantesco, ele está a girar a uma velocidade incrível! Um dia inteiro em Júpiter dura um pouco menos de 10 horas, o que é mais curto do que um dia na escola. Imagina só teres um dia novo a começar tão depressa!"
+  ],
+  "au": {
+   "he": "audio/20261224-b-cc69-he.ogg"
+  },
+  "img": {
+   "src": "img/20261224-b-cc69.png",
+   "href": "https://en.wikipedia.org/wiki/Jupiter"
+  },
+  "src": {
+   "title": "Jupiter",
+   "url": "https://en.wikipedia.org/wiki/Jupiter"
+  },
+  "quote": "Jupiter's rotation is the fastest of all the Solar System's planets, completing a rotation on its axis in slightly less than ten hours; this creates an equatorial bulge easily seen through an amateur telescope.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261224-b-930d",
+  "at": "2026-12-24",
+  "age": "big",
+  "topic": "animals",
+  "idea": "The peacock mantis shrimp can snap its front claws at speeds over 80 kilometres per hour, striking with enough force to shatter heavy glass aquarium walls.",
+  "he": [
+   "חסילון עם אגרוף של אלוף!",
+   "הכירו את חסילון המנטיס הססגוני, יצור ימי קטן שמחזיק באגרוף הכי מהיר בטבע! הוא מסוגל לשלוח את הזרועות שלו במהירות של יותר מ-80 קילומטר לשעה - זה מהיר יותר מנסיעה של מכונית בעיר. המכה שלו כל כך חזקה שהיא יכולה אפילו לסדוק זכוכית עבה של אקווריום. דמיינו מתאגרף זעיר מתחת למים!"
+  ],
+  "hn": [
+   "חֲסִילוֹן עִם אֶגְרוֹף שֶׁל אַלּוּף!",
+   "הַכִּירוּ אֶת חֲסִילוֹן הַמַּנְטִיס הַסַּסְגוֹנִי, יְצוּר יַמִּי קָטָן שֶׁמַּחֲזִיק בָּאֶגְרוֹף הַכֵּי מָהִיר בַּטֶּבַע! הוּא מְסֻגָּל לִשְׁלֹחַ אֶת הַזְּרוֹעוֹת שֶׁלּוֹ בִּמְהִירוּת שֶׁל יוֹתֵר מִ-80 קִילוֹמֶטֶר לְשָׁעָה - זֶה מָהִיר יוֹתֵר מִנְּסִיעָה שֶׁל מְכוֹנִית בָּעִיר. הַמַּכָּה שֶׁלּוֹ כָּל כָּךְ חֲזָקָה שֶׁהִיא יְכוֹלָה אֲפִילּוּ לִסְדֹּק זְכוּכִית עֲבָה שֶׁל אַקְוָרְיוּם. דַּמְיְנוּ מִתְאַגְרֵף זָעִיר מִתַּחַת לַמַּיִם!"
+  ],
+  "pt": [
+   "O camarão com soco super-rápido!",
+   "Conhece o camarão-mantis-palhaço, um pequeno animal marinho com o soco mais rápido da natureza! Ele consegue dar uma patada a mais de 80 quilómetros por hora, o que é mais rápido do que um carro a andar na cidade. O seu golpe é tão forte que consegue até partir o vidro grosso de um aquário. É como se fosse um pequeno pugilista no fundo do mar!"
+  ],
+  "au": {
+   "he": "audio/20261224-b-930d-he.ogg"
+  },
+  "img": {
+   "src": "img/20261224-b-930d.jpg",
+   "href": "https://en.wikipedia.org/wiki/Odontodactylus_scyllarus"
+  },
+  "src": {
+   "title": "Odontodactylus scyllarus",
+   "url": "https://en.wikipedia.org/wiki/Odontodactylus_scyllarus"
+  },
+  "quote": "It is reported to have a \"punch\" of over 80 km/h (50 mph), the fastest recorded punch of any living animal.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261224-b-fa20",
+  "at": "2026-12-24",
+  "age": "big",
+  "topic": "inventions",
+  "idea": "Laminated safety glass was invented by accident when a scientist dropped a glass flask coated with liquid plastic, which cracked without shattering into pieces.",
+  "he": [
+   "זכוכית הקסם שנולדה בטעות!",
+   "האם ידעתם שזכוכית הבטיחות של מכוניות הומצאה לחלוטין בטעות? מדען צרפתי הפיל במעבדה בקבוק זכוכית שהיה מצופה מבפנים בשכבת פלסטיק דקה. הבקבוק נסדק כולו כשהוא פגע ברצפה, אבל הפלסטיק החזיק את החלקים והם לא התפזרו! כיום, הזכוכית הזו שומרת על הנהגים ברכב בדיוק כמו שריון מגן."
+  ],
+  "hn": [
+   "זְכוּכִית הַקֶּסֶם שֶׁנּוֹלְדָה בְּטָעוּת!",
+   "הַאִם יְדַעְתֶּם שֶׁזְּכוּכִית הַבְּטִיחוּת שֶׁל מְכוֹנִיּוֹת הוּמְצְאָה לַחֲלוּטִין בְּטָעוּת? מַדְּעָן צָרְפָתִי הִפִּיל בַּמַּעְבָּדָה בַּקְבּוּק זְכוּכִית שֶׁהָיָה מְצוּפֶה מִבִּפְנִים בְּשִׁכְבַת פְּלַסְטִיק דַּקָּה. הַבַּקְבּוּק נִסְדַּק כֻּלּוֹ כְּשֶׁהוּא פָּגַע בָּרִצְפָּה, אֲבָל הַפְּלַסְטִיק הֶחֱזִיק אֶת הַחֲלָקִים וְהֵם לֹא הִתְפַּזְּרוּ! כַּיּוֹם, הַזְּכוּכִית הַזּוֹ שׁוֹמֶרֶת עַל הַנַּהָגִים בָּרֶכֶב בְּדִיּוּק כְּמוֹ שִׁרְיוֹן מָגֵן."
+  ],
+  "pt": [
+   "O vidro mágico inventado por acaso!",
+   "Sabias que o vidro de segurança dos carros foi inventado por puro acaso? Um cientista francês deixou cair no laboratório um frasco de vidro revestido por uma camada fina de plástico. O frasco estalou todo ao bater no chão, mas o plástico segurou os cacos e impediu que se espalhassem! Hoje em dia, este vidro protege os passageiros nos carros como se fosse uma armadura."
+  ],
+  "au": {
+   "he": "audio/20261224-b-fa20-he.ogg"
+  },
+  "img": {
+   "src": "img/20261224-b-fa20.jpg",
+   "href": "https://en.wikipedia.org/wiki/Laminated_glass"
+  },
+  "src": {
+   "title": "Laminated glass",
+   "url": "https://en.wikipedia.org/wiki/Laminated_glass"
+  },
+  "quote": "Laminated glass was invented in 1903 by the French chemist Édouard Bénédictus (1878–1930), inspired by a laboratory accident: a glass flask had become coated with the plastic cellulose nitrate, and when dropped it shattered but did not break into pieces.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261224-b-45e4",
+  "at": "2026-12-24",
+  "age": "big",
+  "topic": "ocean",
+  "idea": "Sperm whales sleep floating vertically in the water for short periods of time.",
+  "he": [
+   "איך לווייתנים ישנים בתוך הים?",
+   "האם יצא לכם לראות פעם מישהו ישן בעמידה? לווייתני זרע עושים בדיוק את זה! הם עומדים בצורה אנכית בתוך המים, כמו מצופים ענקיים, ומתנמנמים לפרקי זמן קצרים. בזמן הזה ראשם נמצא ממש מתחת לפני המים או בולט מעט החוצה."
+  ],
+  "hn": [
+   "אֵיךְ לִוְיְתָנִים יְשֵׁנִים בְּתוֹךְ הַיָּם?",
+   "הַאִם יָצָא לָכֶם לִרְאוֹת פַּעַם מִישֶׁהוּ יָשֵׁן בַּעֲמִידָה? לִוְיְתָנֵי זֶרַע עוֹשִׂים בְּדִיּוּק אֶת זֶה! הֵם עוֹמְדִים בְּצוּרָה אֲנָכִית בְּתוֹךְ הַמַּיִם, כְּמוֹ מַצוֹפִים עֲנָקִיִּים, וּמִתְנַמְנְמִים לְפִרְקֵי זְמַן קְצָרִים. בַּזְּמַן הַזֶּה רָאשָׁם נִמְצָא מַמָּשׁ מִתַּחַת לִפְנֵי הַמַּיִם אוֹ בּוֹלֵט מְעַט הַחוּצָה."
+  ],
+  "pt": [
+   "Como é que as baleias dormem?",
+   "Já viste alguém a dormir em pé? As cachalotes fazem precisamente isso! Elas ficam em posição vertical na água, parecendo grandes boias a flutuar, e aproveitam para dormir durante curtos períodos. É uma forma incrível de descansar no meio do oceano!"
+  ],
+  "au": {
+   "he": "audio/20261224-b-45e4-he.ogg"
+  },
+  "img": {
+   "src": "img/20261224-b-45e4.jpg",
+   "href": "https://en.wikipedia.org/wiki/Sperm_whale"
+  },
+  "src": {
+   "title": "Sperm whale",
+   "url": "https://en.wikipedia.org/wiki/Sperm_whale"
+  },
+  "quote": "For some time researchers have been aware that pods of sperm whales may sleep for short periods, assuming a vertical position with their heads just below or at the surface, or head down.",
+  "wow": 8,
   "origin": "daily"
  }
 ]

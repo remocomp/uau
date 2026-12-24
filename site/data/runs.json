@@ -589,5 +589,68 @@
    }
   ],
   "total": 161
+ },
+ {
+  "at": "2026-12-24T12:34:38.995Z",
+  "made": {
+   "small": 4,
+   "big": 4
+  },
+  "audio": 12,
+  "ai": "gemini/gemini-3.6-flash",
+  "notes": [],
+  "rejected": [
+   {
+    "band": "small",
+    "idea": "The blue whale has the largest heart of any animal, weighing 180 kg.",
+    "reason": "The article states that the heart of a stranded North Atlantic blue whale weighed 180 kg (400 lb), but it does not state that it is the size of a small car."
+   },
+   {
+    "band": "small",
+    "idea": "Cumulus clouds are fluffy white clouds that form in the sky.",
+    "reason": "The article does not mention the weight of cumulus clouds or compare their weight to 100 elephants."
+   },
+   {
+    "band": "small",
+    "idea": "Apples float in water because about a quarter of their volume is made of trapped air.",
+    "reason": "The article text does not mention that apples float in water or that they contain trapped air."
+   },
+   {
+    "band": "small",
+    "idea": "The world's largest outdoor swimming pool, located in Chile, is so huge that people can sail real boats on it.",
+    "reason": "The article text does not mention that people can sail real boats on the pool."
+   },
+   {
+    "band": "small",
+    "idea": "An 11-year-old boy invented the Popsicle by accident when he left a cup of sweet drink with a stick outside on a freezing night.",
+    "reason": "The provided text is a disambiguation page and does not contain any information about how the Popsicle was invented."
+   },
+   {
+    "band": "big",
+    "idea": "The masseter muscle in the jaw is one of the strongest muscles used for chewing.",
+    "reason": "The provided article mentions that the masseter is one of the strongest muscles of mastication, but it does not state that it is the strongest muscle in the human body relative to its size, nor does it mention a biting force of over 90 kilograms."
+   },
+   {
+    "band": "big",
+    "idea": "The Popsicle was invented by accident in 1905 when an 11-year-old boy left a drink outside overnight.",
+    "reason": "The provided article is a disambiguation page listing songs, records, and places, and does not contain any information about the invention of the Popsicle in 1905."
+   },
+   {
+    "band": "big",
+    "idea": "A blue whale's heart is about the size of a small car and its heartbeat can be detected underwater from three kilometres away.",
+    "reason": "The provided article does not contain any information about the blue whale's heart size or the distance at which its heartbeat can be detected underwater."
+   },
+   {
+    "band": "big",
+    "idea": "Apples float in water because about 25 percent of their total volume is made up of trapped air.",
+    "reason": "The provided article does not state that apples float in water or that 25 percent of their total volume is made up of trapped air."
+   },
+   {
+    "band": "big",
+    "idea": "More than half of all the bones in the human body are located in your hands, wrists, feet, and ankles.",
+    "reason": "The provided article does not state that more than half of all bones in the human body are located in the hands, wrists, feet, and ankles."
+   }
+  ],
+  "total": 169
  }
 ]
