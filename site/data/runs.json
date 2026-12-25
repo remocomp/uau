@@ -652,5 +652,33 @@
    }
   ],
   "total": 169
+ },
+ {
+  "at": "2026-12-25T12:20:36.918Z",
+  "made": {
+   "small": 4,
+   "big": 4
+  },
+  "audio": 9,
+  "ai": "gemini/gemini-3.6-flash",
+  "notes": [],
+  "rejected": [
+   {
+    "band": "small",
+    "idea": "Before home matches at Lisbon's Estádio da Luz, a real live eagle flies around the stadium before landing on the team's crest.",
+    "reason": "The article mentions the eagle symbol of SL Benfica, but does not state that a real live eagle flies around the stadium before home matches."
+   },
+   {
+    "band": "small",
+    "idea": "A blue whale's heart is roughly the size of a small car.",
+    "reason": "The provided article text does not mention the blue whale's heart or its size."
+   },
+   {
+    "band": "big",
+    "idea": "Before crossbars were introduced in 1875, a simple piece of tape or ribbon stretched between goalposts acted as the top of a football goal.",
+    "reason": "The article mentions that early 1863 rules lacked a crossbar, but it does not mention the year 1875 or the use of tape or ribbon stretched between goalposts."
+   }
+  ],
+  "total": 177
  }
 ]

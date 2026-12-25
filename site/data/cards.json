@@ -17,7 +17,9 @@
    "Quantas peças tem uma bola?",
    "A bola de futebol clássica tem 32 peças: 12 pentágonos e 20 hexágonos. Cosidas juntas, formam uma bola quase perfeitamente redonda."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/seed-01-he.ogg"
+  },
   "img": null,
   "src": null,
   "origin": "seed",
@@ -5200,6 +5202,270 @@
    "url": "https://en.wikipedia.org/wiki/Sperm_whale"
   },
   "quote": "For some time researchers have been aware that pods of sperm whales may sleep for short periods, assuming a vertical position with their heads just below or at the surface, or head down.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261225-s-5af9",
+  "at": "2026-12-25",
+  "age": "small",
+  "topic": "gymnastics",
+  "idea": "The high bar and low bar on the women's uneven bars can be nearly two metres apart, requiring gymnasts to fly through the air between them.",
+  "he": [
+   "מעופפים באוויר!",
+   "במכשיר המקבילים המדורגים של המתעמלות, המוט הגבוה והמוט הנמוך יכולים להיות במרחק של כמעט שני מטרים זה מזה. זה כמעט כמו הגובה של דלת בבית! כדי לעבור ממוט למוט, המתעמלות צריכות לקפוץ ולעוף באוויר."
+  ],
+  "hn": [
+   "מְעוֹפְפִים בָּאֲוָויר!",
+   "בִּמְכְשִׁיר הַמַּקְבִּילִים הַמְּדוֹרָגִים שֶׁל הַמִּתְעַמְּלוֹת, הַמּוֹט הַגָּבוֹהַ וְהַמּוֹט הַנָּמוּךְ יְכוֹלִים לִהְיוֹת בְּמֶרְחָק שֶׁל כִּמְעַט שְׁנֵי מְטָרִים זֶה מִזֶּה. זֶה כִּמְעַט כְּמוֹ הַגֹּבַהּ שֶׁל דֶּלֶת בַּבַּיִת! כְּדֵי לַעֲבֹר מִמּוֹט לְמוֹט, הַמִּתְעַמְּלוֹת צְרִיכוֹת לִקְפֹּץ וְלָעוּף בָּאֲוָויר."
+  ],
+  "pt": [
+   "Voo nas barras!",
+   "Na ginástica, a barra alta e a barra baixa podem ficar a quase dois metros de distância uma da outra. É quase a altura de uma porta! Para passar de uma barra para a outra, as ginastas têm de voar pelo ar."
+  ],
+  "au": {
+   "he": "audio/20261225-s-5af9-he.ogg"
+  },
+  "img": {
+   "src": "img/20261225-s-5af9.jpg",
+   "href": "https://en.wikipedia.org/wiki/Uneven_bars"
+  },
+  "src": {
+   "title": "Uneven bars",
+   "url": "https://en.wikipedia.org/wiki/Uneven_bars"
+  },
+  "quote": "Diagonal distance between the two bars: varies, 130 centimetres (4.3 ft)–190 centimetres (6.2 ft) (adjustable)",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261225-s-54c9",
+  "at": "2026-12-25",
+  "age": "small",
+  "topic": "body",
+  "idea": "Your tongue has thousands of taste buds that naturally replace themselves about every 10 days.",
+  "he": [
+   "סודות הלשון!",
+   "הלשון שלכם מכוסה באלפי פקעיות טעם קטנטנות שעוזרות לכם ליהנות ממאכלים טעימים. פקעיות הטעם האלו מתחלפות בחדשות בערך כל 10 ימים, שזה קצר יותר מחופש חנוכה!"
+  ],
+  "hn": [
+   "סוֹדוֹת הַלָּשׁוֹן!",
+   "הַלָּשׁוֹן שֶׁלָּכֶם מְכֻסָּה בְּאַלְפֵי פַּקְעִיּוֹת טַעַם קְטַנְטַנּוֹת שֶׁעוֹזְרוֹת לָכֶם לֵיהָנוֹת מִמַּאֲכָלִים טְעִימִים. פַּקְעִיּוֹת הַטַּעַם הָאֵלּוּ מִתְחַלְפוֹת בַּחֲדָשׁוֹת בְּעֵרֶךְ כָּל 10 יָמִים, שֶׁזֶּה קָצָר יוֹתֵר מֵחֹפֶשׁ חֲנֻכָּה!"
+  ],
+  "pt": [
+   "Segredos da tua língua!",
+   "A tua língua tem milhares de pequenas papilas gustativas que te ajudam a sentir os sabores. Sabias que elas se renovam e mudam por completo a cada 10 dias? É mais rápido do que umas férias de escola!"
+  ],
+  "au": {
+   "he": "audio/20261225-s-54c9-he.ogg"
+  },
+  "img": {
+   "src": "img/20261225-s-54c9.jpg",
+   "href": "https://en.wikipedia.org/wiki/Taste_bud"
+  },
+  "src": {
+   "title": "Taste bud",
+   "url": "https://en.wikipedia.org/wiki/Taste_bud"
+  },
+  "quote": "On average, the human tongue has 2,000–8,000 taste buds. The average lifespan of these is estimated to be 10 days.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261225-s-4008",
+  "at": "2026-12-25",
+  "age": "small",
+  "topic": "animals",
+  "idea": "Hippos produce a natural reddish liquid that acts as a sunscreen to protect their skin from the sun.",
+  "he": [
+   "קרם הגנה של היפופוטם!",
+   "היפופוטמים מבלים הרבה זמן בשמש החמה, אבל העור שלהם אינו נשרף! הגוף שלהם מייצר נוזל אדום ומיוחד שפועל ממש כמו קרם הגנה. הנוזל הזה שומר על העור שלהם, בדיוק כמו הכובע שאתם חובשים לים!"
+  ],
+  "hn": [
+   "קְרֶם הֲגָנָה שֶׁל הִיפּוֹפּוֹטָם!",
+   "הִיפּוֹפּוֹטָמִים מְבַלִּים הַרְבֵּה זְמַן בַּשֶּׁמֶשׁ הַחַמָּה, אֲבָל הָעוֹר שֶׁלָּהֶם אֵינוֹ נִשְׂרָף! הַגּוּף שֶׁלָּהֶם מְיַצֵּר נוֹזֵל אָדוֹם וּמְיוּחָד שֶׁפּוֹעֵל מַמָּשׁ כְּמוֹ קְרֶם הֲגָנָה. הַנּוֹזֵל הַזֶּה שׁוֹמֵר עַל הָעוֹר שֶׁלָּהֶם, בְּדִיּוּק כְּמוֹ הַכּוֹבַע שֶׁאַתֶּם חוֹבְשִׁים לַיָּם!"
+  ],
+  "pt": [
+   "O protetor do hipopótamo!",
+   "Os hipopótamos passam muito tempo ao sol, mas a pele deles não se queima! O corpo deles produz um líquido vermelho especial que funciona como protetor solar. Protege a pele deles tal como o teu chapéu na praia!"
+  ],
+  "au": {
+   "he": "audio/20261225-s-4008-he.ogg"
+  },
+  "img": {
+   "src": "img/20261225-s-4008.jpg",
+   "href": "https://en.wikipedia.org/wiki/Hippopotamus"
+  },
+  "src": {
+   "title": "Hippopotamus",
+   "url": "https://en.wikipedia.org/wiki/Hippopotamus"
+  },
+  "quote": "Their skin secretes a natural, red-coloured sunscreen substance that is sometimes referred to as \"blood sweat\" but is neither blood nor sweat.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261225-s-1bb8",
+  "at": "2026-12-25",
+  "age": "small",
+  "topic": "earth",
+  "idea": "About 40 to 50 lightning bolts strike Earth every single second.",
+  "he": [
+   "כמה ברקים יורדים בכל שנייה?",
+   "ידעתם שבכל שנייה יורדים בכדור הארץ כ-44 ברקים? זה אומר שבזמן שאתם ממצמצים פעם אחת, עשרות ברקים מנצנצים בשמיים! זה מופע אורות שפועל מהר יותר מלחיצה על מתג אור."
+  ],
+  "hn": [
+   "כַּמָּה בְּרָקִים יוֹרְדִים בְּכָל שְׁנִיָּה?",
+   "יָדַעְתֶּם שֶׁבְּכָל שְׁנִיָּה יוֹרְדִים בְּכַדּוּר הָאָרֶץ כְּ-44 בְּרָקִים? זֶה אוֹמֵר שֶׁבִּזְמַן שֶׁאַתֶּם מְמַצְמְצִים פַּעַם אַחַת, עֶשְׂרוֹת בְּרָקִים מְנַצְנְצִים בַּשָּׁמַיִם! זֶה מוֹפַע אוֹרוֹת שֶׁפּוֹעֵל מַהֵר יוֹתֵר מִלְּחִיצָה עַל מַתַּג אוֹר."
+  ],
+  "pt": [
+   "Quantos raios caem por segundo?",
+   "Sabias que a cada segundo caem cerca de 44 raios na Terra? Isso significa que, enquanto dás um piscar de olhos, dezenas de luzes brilham no céu! É tão rápido como acender a luz do teu quarto."
+  ],
+  "au": {
+   "he": "audio/20261225-s-1bb8-he.ogg"
+  },
+  "img": {
+   "src": "img/20261225-s-1bb8.jpg",
+   "href": "https://en.wikipedia.org/wiki/Lightning"
+  },
+  "src": {
+   "title": "Lightning",
+   "url": "https://en.wikipedia.org/wiki/Lightning"
+  },
+  "quote": "Global monitoring indicates that lightning on Earth occurs at an average frequency of approximately 44 (± 5) times per second, equating to nearly 1.4 billion flashes per year.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261225-b-8258",
+  "at": "2026-12-25",
+  "age": "big",
+  "topic": "records",
+  "idea": "Lake Baikal in Russia is so massive that it contains around 19% of all the unfrozen fresh water on Earth.",
+  "he": [
+   "אגם המים המתוקים הענקי בעולם!",
+   "דעו לכם שיש ברוסיה אגם ענקי בשם בייקל. הוא מכיל כ-19% מכל המים המתוקים והלא-קפואים שעל פני כדור הארץ! זה כל כך הרבה מים, שזה כמו למלא מיליארדי בריכות שחייה אולימפיות בבת אחת. האגם הזה הוא גם העמוק ביותר בעולם!"
+  ],
+  "hn": [
+   "אֲגַם הַמַּיִם הַמְּתוּקִים הָעֲנָקִי בָּעוֹלָם!",
+   "דְּעוּ לָכֶם שֶׁיֵּשׁ בְּרוּסְיָה אֲגַם עֲנָקִי בְּשֵׁם בַּיְקָל. הוּא מָכִיל כְּ-19% מִכָּל הַמַּיִם הַמְּתוּקִים וְהַלֹּא-קְפוּאִים שֶׁעַל פְּנֵי כַּדּוּר הָאָרֶץ! זֶה כָּל כָּךְ הַרְבֵּה מַיִם, שֶׁזֶּה כְּמוֹ לְמַלֵּאת מִילְיַאַרְדֵי בְּרֵיכוֹת שְׂחִיָּה אוֹלִימְפִּיּוֹת בְּבַת אַחַת. הָאֲגָם הַזֶּה הוּא גַּם הָעָמֹק בְּיוֹתֵר בָּעוֹלָם!"
+  ],
+  "pt": [
+   "O lago gigante da Rússia!",
+   "Sabias que existe na Rússia um lago gigante chamado Baikal? Ele é tão fundo e enorme que guarda cerca de 19% de toda a água doce não congelada da Terra! É tanta água que daria para encher milhões de piscinas olímpicas. É um lugar incrível e cheio de animais únicos!"
+  ],
+  "au": {
+   "he": "audio/20261225-b-8258-he.ogg"
+  },
+  "img": {
+   "src": "img/20261225-b-8258.jpg",
+   "href": "https://en.wikipedia.org/wiki/Lake_Baikal"
+  },
+  "src": {
+   "title": "Lake Baikal",
+   "url": "https://en.wikipedia.org/wiki/Lake_Baikal"
+  },
+  "quote": "It is estimated that the lake contains around 19% of the unfrozen fresh water on the planet.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261225-b-0820",
+  "at": "2026-12-25",
+  "age": "big",
+  "topic": "home",
+  "idea": "The Vasco da Gama Bridge in Lisbon is the longest bridge in the European Union.",
+  "he": [
+   "הגשר הארוך ביותר באיחוד האירופי!",
+   "מכירים את גשר וסקו דה גאמה שנמצא בעיר ליסבון? הגשר הענקי הזה עובר מעל נהר הטחו, והוא הגשר הארוך ביותר בכל האיחוד האירופי! אורכו רב כל כך שזה כמו לחבר עשרות מגרשי כדורגל ברצף. מכוניות רבות נוסעות עליו בכל יום כדי לחצות את הנהר בקלות."
+  ],
+  "hn": [
+   "הַגֶּשֶׁר הָאָרֹךְ בְּיוֹתֵר בָּאִחוּד הָאֵירוֹפִּי!",
+   "מַכִּירִים אֶת גֶּשֶׁר וַסְקוֹ דֶה גָאמָה שֶׁנִּמְצָא בָּעִיר לִיסְבּוֹן? הַגֶּשֶׁר הָעֲנָקִי הַזֶּה עוֹבֵר מַעַל נְהַר הַטַּחוֹ, וְהוּא הַגֶּשֶׁר הָאָרֹךְ בְּיוֹתֵר בְּכָל הָאִחוּד הָאֵירוֹפִּי! אָרְכּוֹ רַב כָּל כָּךְ שֶׁזֶּה כְּמוֹ לְחַבֵּר עֶשְׂרֹות מִגְרְשֵׁי כַּדּוּרֶגֶל בְּרֶצֶף. מְכוֹנִיּוֹת רַבּוֹת נוֹסְעוֹת עָלָיו בְּכָל יוֹם כְּדֵי לַחֲצוֹת אֶת הַנָּהָר בְּקַלּוּת."
+  ],
+  "pt": [
+   "A ponte mais longa da Europa!",
+   "Conheces a Ponte Vasco da Gama em Lisboa? Esta ponte gigante passa por cima do rio Tejo e é a mais longa de toda a União Europeia! É tão comprida que equivale a dezenas de estádios de futebol alinhados. Todos os dias, muitos carros cruzam-na para passar de um lado do rio para o outro."
+  ],
+  "au": {
+   "he": "audio/20261225-b-0820-he.ogg"
+  },
+  "img": {
+   "src": "img/20261225-b-0820.jpg",
+   "href": "https://en.wikipedia.org/wiki/Vasco_da_Gama_Bridge"
+  },
+  "src": {
+   "title": "Vasco da Gama Bridge",
+   "url": "https://en.wikipedia.org/wiki/Vasco_da_Gama_Bridge"
+  },
+  "quote": "It is the longest bridge in the European Union and was the longest bridge in Europe when built.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261225-b-93d2",
+  "at": "2026-12-25",
+  "age": "big",
+  "topic": "inventions",
+  "idea": "Modern drip irrigation, which saves water by releasing small drops directly onto plant roots, was developed in Israel in the 1960s.",
+  "he": [
+   "איך משקים צמחים בטיפות קטנות?",
+   "האם ידעתם שטכנולוגיית הטפטוף המודרנית להשקיית צמחים הומצאה בישראל בשנות ה-1960? השיטה הזו משחררת טיפות מים קטנות ישר לשורשים וכך חוסכת הרבה מים. זה פועל כמו קשית שתייה שנותנת לכל צמח בדיוק את מה שהוא צריך. בזכות ההמצאה הזו, חקלאים בכל העולם מצליחים לגדל אוכל גם באזורים יבשים!"
+  ],
+  "hn": [
+   "אֵיךְ מַשְׁקִים צְמָחִים בְּטִפּוֹת קְטַנּוֹת?",
+   "הַאִם יְדַעְתֶּם שֶׁטֶכְנוֹלוֹגִיַּת הַטִּפְטוּף הַמּוֹדֶרְנִית לְהַשְׁקָיַת צְמָחִים הוּמְצְאָה בְּיִשְׂרָאֵל בִּשְׁנוֹת הַ-1960? הַשִּׁיטָה הַזּוֹ מְשַׁחְרֶרֶת טִפּוֹת מַיִם קְטַנּוֹת יָשָׁר לַשּׁוֹרָשִׁים וְכָךְ חוֹסֶכֶת הַרְבֵּה מַיִם. זֶה פּוֹעֵל כְּמוֹ קַשִּׁית שְׁתִיָּה שֶׁנּוֹתֶנֶת לְכָל צֶמַח בְּדִיּוּק אֶת מָה שֶׁהוּא צָרִיךְ. בִּזְכוּת הַהַמְצָאָה הַזּוֹ, חַקְלָאִים בְּכָל הָעוֹלָם מַצְלִיחִים לְגַדֵּל אֹכֶל גַּם בְּאֵזוֹרִים יְבֵשִׁים!"
+  ],
+  "pt": [
+   "Como beber água gota a gota?",
+   "Sabias que a rega por gota a gota moderna foi inventada em Israel nos anos 1960? Este sistema envia pequenas gotas de água diretamente para as raízes das plantas, poupando muita água. Funciona como uma palhinha que dá a cada planta apenas o necessário. Graças a esta ideia, os agricultores conseguem cultivar alimentos até em sítios secos!"
+  ],
+  "au": {
+   "he": "audio/20261225-b-93d2-he.ogg"
+  },
+  "img": {
+   "src": "img/20261225-b-93d2.jpg",
+   "href": "https://en.wikipedia.org/wiki/Drip_irrigation"
+  },
+  "src": {
+   "title": "Drip irrigation",
+   "url": "https://en.wikipedia.org/wiki/Drip_irrigation"
+  },
+  "quote": "While ancient examples of reduced-evaporation farming have been documented in China, the system that farmers and scientists use today was invented in Israel.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261225-b-0966",
+  "at": "2026-12-25",
+  "age": "big",
+  "topic": "body",
+  "idea": "Scientists estimate that the human nose can detect and distinguish more than one trillion different scents.",
+  "he": [
+   "כמה ריחות אתם יכולים להריח?",
+   "חושבים שהאף שלכם יודע לזהות רק ריח של פיצה או של פרחים? מדענים גילו שהאף האנושי מסוגל להבדיל בין יותר מטריליון ריחות שונים! זה מספר ענקי, כמו לספור את כל הכוכבים בשמי הלילה. האף שלכם הוא ממש סופר-גלאי ריחות!"
+  ],
+  "hn": [
+   "כַּמָּה רֵיחוֹת אַתֶּם יְכוֹלִים לְהָרִיחַ?",
+   "חוֹשְׁבִים שֶׁהָאַף שֶׁלָּכֶם יוֹדֵעַ לְזַהוֹת רַק רֵיחַ שֶׁל פִּיצָה אוֹ שֶׁל פְּרָחִים? מַדְעָנִים גִּלּוּ שֶׁהָאַף הָאֱנוֹשִׁי מְסֻגָּל לְהַבְדִּיל בֵּין יוֹתֵר מִטְרִילְיוֹן רֵיחוֹת שׁוֹנִים! זֶה מִסְפָּר עֲנָקִי, כְּמוֹ לִסְפּוֹר אֶת כָּל הַכּוֹכָבִים בִּשְׁמֵי הַלַּיְלָה. הָאַף שֶׁלָּכֶם הוּא מַמָּשׁ סוּפֶר-גַּלַאי רֵיחוֹת!"
+  ],
+  "pt": [
+   "Quantos cheiros consegues distinguir?",
+   "Achas que o teu nariz só consegue cheirar pizza ou flores? Os cientistas descobriram que o nariz humano consegue distinguir mais de um bilião de cheiros diferentes! É um número tão gigantesco como contar todas as estrelas no céu noturno. O teu nariz é um verdadeiro detetor de aromas superpoderoso!"
+  ],
+  "au": {
+   "he": "audio/20261225-b-0966-he.ogg"
+  },
+  "img": {
+   "src": "img/20261225-b-0966.jpg",
+   "href": "https://en.wikipedia.org/wiki/Sense_of_smell"
+  },
+  "src": {
+   "title": "Sense of smell",
+   "url": "https://en.wikipedia.org/wiki/Sense_of_smell"
+  },
+  "quote": "...recent research has suggested that the average individual is capable of distinguishing over one trillion unique odors.",
   "wow": 8,
   "origin": "daily"
  }
