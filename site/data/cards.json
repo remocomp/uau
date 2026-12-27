@@ -5580,7 +5580,9 @@
    "O sentido secreto do teu corpo!",
    "Fecha os olhos e tenta tocar na ponta do teu nariz com o dedo. Conseguiste? Isso acontece graças a um sentido secreto do teu corpo chamado propriocetividade! Ele funciona como um GPS interno que diz ao cérebro onde está cada parte do teu corpo. Assim, podes caminhar no escuro ou bater palmas sem olhar!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/20261226-b-9fee-he.ogg"
+  },
   "img": {
    "src": "img/20261226-b-9fee.jpg",
    "href": "https://en.wikipedia.org/wiki/Proprioception"
@@ -5611,7 +5613,9 @@
    "O pássaro que imita tudo!",
    "Conhece o soberbo pássaro-lira, uma ave da Austrália com um talento incrível! Ele consegue imitar quase todos os sons que ouve à tua volta. Além de imitar outros pássaros, consegue reproduzir perfeitamente o alarme de um carro, uma motosserra e o clique de uma câmara. É como ter um gravador de som vivo no meio da floresta!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/20261226-b-5c60-he.ogg"
+  },
   "img": {
    "src": "img/20261226-b-5c60.jpg",
    "href": "https://en.wikipedia.org/wiki/Superb_lyrebird"
@@ -5642,7 +5646,9 @@
    "Sabias que podes fazer coisas desaparecerem?",
    "Se olhares fixamente para um ponto sem mexer os olhos, acontece algo surpreendente. As coisas paradas à tua volta começam a desaparecer, como se fossem apagadas por uma borracha mágica! Este fenómeno chama-se efeito de Troxler e acontece no teu cérebro. O cérebro habitua-se à imagem parada e decide deixar de prestar atenção para poupar energia."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/20261226-b-e666-he.ogg"
+  },
   "img": null,
   "src": {
    "title": "Troxler's fading",
@@ -5670,7 +5676,9 @@
    "Como acabou o primeiro jogo internacional?",
    "O primeiro jogo oficial de futebol entre seleções aconteceu em 1872, entre a Escócia e a Inglaterra. Apesar de estarem 4000 adeptos a assistir, nenhuma equipa conseguiu marcar um único golo. O jogo histórico terminou empatado 0–0, tal como num jogo de escondidas onde ninguém consegue encontrar ninguém! Já imaginaste a ansiedade nas bancadas?"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/20261226-b-c6c0-he.ogg"
+  },
   "img": {
    "src": "img/20261226-b-c6c0.jpg",
    "href": "https://en.wikipedia.org/wiki/1872_Scotland_v_England_football_match"
@@ -5681,6 +5689,270 @@
   },
   "quote": "The 1872 association football match between the national teams of Scotland and England is officially recognised by FIFA as the first international.",
   "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261227-s-1c46",
+  "at": "2026-12-27",
+  "age": "small",
+  "topic": "space",
+  "idea": "Jupiter's moon Io has hundreds of active volcanoes shooting material high into space, making it the most active place in the Solar System.",
+  "he": [
+   "הירח הכי געשי בחלל!",
+   "תכירו את איו, הירח של כוכב הלכת צדק. יש בו יותר מ-400 הרי געש פעילים שיוצרים סילוני אש וגזים. הסילונים עפים גבוה לחלל, הרבה יותר גבוה ממטוס שטס בשמיים!"
+  ],
+  "hn": [
+   "הַיָּרֵחַ הַכִּי גַּעֲשִׁי בַּחֲלָל!",
+   "תַּכִּירוּ אֶת אִיּוֹ, הַיָּרֵחַ שֶׁל כּוֹכַב הַלֶּכֶת צֶדֶק. יֵשׁ בּוֹ יוֹתֵר מִ-400 הָרֵי גַּעַשׁ פְּעִילִים שֶׁיּוֹצְרִים סִילוֹנֵי אֵשׁ וְגָזִים. הַסִּילוֹנִים עָפִים גָּבוֹהַּ לַחֲלָל, הַרְבֵּה יוֹתֵר גָּבוֹהַּ מִמָּטוֹס שֶׁטָּס בַּשָּׁמַיִם!"
+  ],
+  "pt": [
+   "O luar mais explosivo do Espaço!",
+   "Conhece Io, uma lua do planeta Júpiter. Ela tem mais de 400 vulcões ativos a deitar fogo e gás. As suas explosões sobem até ao espaço, muito mais alto do que um avião a voar!"
+  ],
+  "au": {
+   "he": "audio/20261227-s-1c46-he.ogg"
+  },
+  "img": {
+   "src": "img/20261227-s-1c46.png",
+   "href": "https://en.wikipedia.org/wiki/Io_(moon)"
+  },
+  "src": {
+   "title": "Io (moon)",
+   "url": "https://en.wikipedia.org/wiki/Io_(moon)"
+  },
+  "quote": "With over 400 active volcanoes, Io is the most geologically active object in the Solar System.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261227-s-59a9",
+  "at": "2026-12-27",
+  "age": "small",
+  "topic": "home",
+  "idea": "Pena Palace in Sintra sits high on a mountain peak and is painted in bright yellow and red like a real fairytale castle.",
+  "he": [
+   "ארמון מהאגדות בראש ההר!",
+   "תראו את הארמון המיוחד הזה שנמצא בראש הר גבוה בפורטוגל! הוא צבוע בצבעי צהוב ואדום בוהקים, ונראה ממש כמו ארמון מצויר בספרי אגדות. אפשר לראות אותו מרחוק כמו מגדלור ענקי."
+  ],
+  "hn": [
+   "אַאַרְמוֹן מֵהָאֲגָדוֹת בְּרֹאשׁ הָהָר!",
+   "תִּרְאוּ אֶת הָאַרְמוֹן הַמְּיֻחָד הַזֶּה שֶׁנִּמְצָא בְּרֹאשׁ הַר גָּבוֹהַּ בְּפוֹרְטוּגָל! הוּא צָבוּעַ בְּצִבְעֵי צָהֹב וְאָדֹם בּוֹהֲקִים, וְנִרְאֶה מַמָּשׁ כְּמוֹ אַרְמוֹן מְצֻיָּר בְּסִפְרֵי אֲגָדוֹת. אֶפְשָׁר לִרְאוֹת אוֹתוֹ מֵרָחוֹק כְּמוֹ מִגְדַּלּוֹר עֲנָקִי."
+  ],
+  "pt": [
+   "Um castelo de encantar!",
+   "Na serra de Sintra existe um palácio incrível no topo da montanha. Ele está pintado de amarelo e vermelho e parece saído de um livro de fadas! Consegues vê-lo ao longe como se fosse um farol gigante."
+  ],
+  "au": {
+   "he": "audio/20261227-s-59a9-he.ogg"
+  },
+  "img": {
+   "src": "img/20261227-s-59a9.jpg",
+   "href": "https://en.wikipedia.org/wiki/Pena_Palace"
+  },
+  "src": {
+   "title": "Pena Palace",
+   "url": "https://en.wikipedia.org/wiki/Pena_Palace"
+  },
+  "quote": "The castle stands on the top of a hill in the Sintra Mountains overlooking the town of Sintra, and on a clear day it can be easily seen from Lisbon",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261227-s-a592",
+  "at": "2026-12-27",
+  "age": "small",
+  "topic": "brain",
+  "idea": "In the checker shadow illusion, two squares on a chessboard look completely different, but they are actually the exact same shade of grey.",
+  "he": [
+   "המוח שלכם משחק איתכם!",
+   "הסתכלו על תמונה של לוח שחמט עם צל. שתי משבצות שנראות בצבעים שונים לחלוטין הן בעצם באותו גוון אפור בדיוק! המוח שלכם מתבלבל, כמו כשהוא רואה ענן שנראה כמו דרקון."
+  ],
+  "hn": [
+   "הַמֹּחַ שֶׁלָּכֶם מִשְׂחָק אִתְכֶם!",
+   "הִסְתַּכְּלוּ עַל תְּמוּנָה שֶׁל לוּחַ שַׁחְמָט עִם צֵל. שְׁתֵּי מִשְׁבְּצוֹת שֶׁנִּרְאוֹת בְּצְבָעִים שׁוֹנִים לַחֲלוּטִין הֵן בְּעֶצֶם בְּאוֹתוֹ גַּוָּן אָפוֹר בְּדִיּוּק! הַמֹּחַ שֶׁלָּכֶם מִתְבַּלְבֵּל, כְּמוֹ כְּשֶׁהוּא רוֹאֶה עָנָן שֶׁנִּרְאֶה כְּמוֹ דְּרָקוֹן."
+  ],
+  "pt": [
+   "O teu cérebro engana-te!",
+   "Olha para uma imagem com um tabuleiro de xadrez e uma sombra. Duas quadrículas que parecem ter cores completamente diferentes são afinal exatamente do mesmo cinzento! O teu cérebro fica baralhado, tal como quando olhas para uma nuvem e vês um urso."
+  ],
+  "au": {
+   "he": "audio/20261227-s-a592-he.ogg"
+  },
+  "img": {
+   "src": "img/20261227-s-a592.png",
+   "href": "https://en.wikipedia.org/wiki/Checker_shadow_illusion"
+  },
+  "src": {
+   "title": "Checker shadow illusion",
+   "url": "https://en.wikipedia.org/wiki/Checker_shadow_illusion"
+  },
+  "quote": "The optical illusion is that the area labeled A appears to be a darker color than the area labeled B. However, within the context of the two-dimensional image, they are of identical brightness",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261227-s-caaa",
+  "at": "2026-12-27",
+  "age": "small",
+  "topic": "gymnastics",
+  "idea": "The trapeze act was developed by a French acrobat who practiced using his father's swimming pool.",
+  "he": [
+   "לעוף באוויר כמו לוליין!",
+   "אקרובט צרפתי צעיר המציא את פעלולי הטרפז בקרקס. הוא התאמן בנדנוד על חבלים מעל בריכת השחייה של אבא שלו! זה כמו להתנדנד בנדנדה בגן המשחקים, אבל גבוה ומרחף באוויר."
+  ],
+  "hn": [
+   "לָעוּף בָּאֲוָויר כְּמוֹ לוּלְיָן!",
+   "אֲקְרוֹבָט צָרְפָתִי צָעִיר הִמְצִיא אֶת פַּעֲלוּלֵי הַטְרָפֶז בַּקִּרְקָס. הוּא הִתְאַמֵּן בְּנִדְנוּד עַל חֲבָלִים מַעַל בְּרֵכַת הַשְּׁחִיָּה שֶׁל אַבָּא שֶׁלוֹ! זֶה כְּמוֹ לְהִתְנַדְנֵד בְּנַדְנֵדָה בִּגְן הַמִּשְׂחָקִים, אֲבָל גָּבוֹהַ וּמְרַחֵף בָּאֲוָויר."
+  ],
+  "pt": [
+   "Voar como um acrobata!",
+   "Sabias que o trapézio no circo foi inventado por um jovem acrobata francês? Ele treinava a balançar-se em cordas por cima da piscina do seu pai! É como balançar num baloiço do parque, mas muito alto no ar."
+  ],
+  "au": {
+   "he": "audio/20261227-s-caaa-he.ogg"
+  },
+  "img": {
+   "src": "img/20261227-s-caaa.jpg",
+   "href": "https://en.wikipedia.org/wiki/Trapeze"
+  },
+  "src": {
+   "title": "Trapeze",
+   "url": "https://en.wikipedia.org/wiki/Trapeze"
+  },
+  "quote": "The art of trapeze performance is reported to have been developed by Jules Léotard, a young French acrobat and aerialist, in Toulouse in the mid-19th century. He is said to have used his father's swimming pool to practice.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261227-b-8f30",
+  "at": "2026-12-27",
+  "age": "big",
+  "topic": "history",
+  "idea": "Children in ancient Greece and Rome played a popular game using the anklebones of sheep.",
+  "he": [
+   "משחק החמש אבנים העתיק!",
+   "ידעתם שילדים ביוון ורומא העתיקות שיחקו במשחק פופולרי שדומה לחמש אבנים של היום? במקום אבנים או קוביות מתכת, הם השתמשו בעצמות קרסול של כבשים! המשחק הזה היה כל כך כיפי שגם מבוגרים אהבו לשחק בו. זה נשמע כמעט כמו להשתמש בקוביות של משחק קופסה ישן."
+  ],
+  "hn": [
+   "מִשְׂחַק הַחֲמֵשׁ אֲבָנִים הָעַתִּיק!",
+   "יְדַעְתֶּם שֶׁיְּלָדִים בְּיָוָן וְרוֹמָא הָעַתִּיקוֹת שִׂחֲקוּ בְּמִשְׂחָק פּוֹפּוּלָרִי שֶׁדּוֹמֶה לַחֲמֵשׁ אֲבָנִים שֶׁל הַיּוֹם? בִּמְקוֹם אַבָנִים אוֹ קֻבִיּוֹת מַתֶּכֶת, הֵם הִשְׁתַּמְשׁוּ בְּעַצְמוֹת קַרְסֹל שֶׁל כְּבָשִׂים! הַמִּשְׂחָק הַזֶּה הָיָה כָּל כָּךְ כֵּיפִי שֶׁגַּם מְבֻגָּרִים אָהֲבוּ לְשַׂחֵק בּוֹ. זֶה נִשְׁמָע כִּמְעַט כְּמוֹ לְהִשְׁתַּמֵּשׁ בְּקֻבִיּוֹת שֶׁל מִשְׂחַק קֻפְסָה יָשָׁן."
+  ],
+  "pt": [
+   "Jogar com ossos no passado!",
+   "Sabias que as crianças na Grécia e na Roma antigas jogavam um jogo muito parecido com o jogo dos cinco pontinhos? Em vez de pedras, usavam ossos do tornozelo de ovelhas! O jogo era tão divertido que até os adultos gostavam de jogar. É parecido com jogares com os dados de um jogo de tabuleiro antigo."
+  ],
+  "au": {
+   "he": "audio/20261227-b-8f30-he.ogg"
+  },
+  "img": {
+   "src": "img/20261227-b-8f30.jpg",
+   "href": "https://en.wikipedia.org/wiki/Knucklebones"
+  },
+  "src": {
+   "title": "Knucklebones",
+   "url": "https://en.wikipedia.org/wiki/Knucklebones"
+  },
+  "quote": "The game was widely popular in ancient Greece and Rome, and was played by children and adults alike.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261227-b-416a",
+  "at": "2026-12-27",
+  "age": "big",
+  "topic": "records",
+  "idea": "The world's largest swimming pool, located at a resort in Chile, is over one kilometre long and holds 250 million litres of water.",
+  "he": [
+   "בריכת הענק של צ'ילה!",
+   "הידעתם שיש בריכת שחייה כל כך ענקית שמשטים בה בסירות? הבריכה באתר הנופש סן אלפונסו דל מר בצ'ילה היא באורך של יותר מקילומטר אחד. היא מכילה 250 מיליון ליטרים של מי ים, שזה כמו 100 בריכות אולימפיות רגילות ביחד. אם תרצו לשחות מצד אחד לצד השני, תצטרכו לעבוד קשה מאוד!"
+  ],
+  "hn": [
+   "בְּרֵכַת הָעֲנָק שֶׁל צִ'ילֶה!",
+   "הֲיְדַעְתֶּם שֶׁיֵּשׁ בְּרֵכַת שְׁחִיָּה כָּל כָּךְ עֲנָקִית שֶׁמַּשִׁיטִים בָּהּ בְּסִירוֹת? הַבְּרֵכָה בְּאַתַר הַנֹּפֶשׁ סַַן אַלְפּוֹנְסוֹ דֶל מָר בְּצִ'ילֶה הִיא בְּאֹרֶךְ שֶׁל יוֹתֵר מִקִּילוֹמֶטֶר אֶחָד. הִיא מְכִילָה 250 מִילְיוֹן לִיטְרִים שֶׁל מֵי יָם, שֶׁזֶּה כְּמוֹ 100 בְּרֵכוֹת אוֹלִימְפִּיּוֹת רְגִילוֹת בְּיַחַד. אִם תִּרְצוּ לִשְׂחוֹת מִצַּד אֶחָד לַצַּד הַשֵּׁנִי, תִּצְטָרְכוּ לַעֲבֹד קָשֶׁה מְאֹד!"
+  ],
+  "pt": [
+   "A maior piscina do mundo!",
+   "Sabias que existe uma piscina tão grande que podes andar nela de barco? A piscina do complexo San Alfonso del Mar, no Chile, tem mais de um quilómetro de comprimento. Ela contém 250 milhões de litros de água do mar, o equivalente a cerca de 100 piscinas olímpicas juntas. Se quiseres nadar de uma ponta à outra, vais precisar de muita energia!"
+  ],
+  "au": {
+   "he": "audio/20261227-b-416a-he.ogg"
+  },
+  "img": {
+   "src": "img/20261227-b-416a.jpg",
+   "href": "https://en.wikipedia.org/wiki/San_Alfonso_del_Mar"
+  },
+  "src": {
+   "title": "San Alfonso del Mar",
+   "url": "https://en.wikipedia.org/wiki/San_Alfonso_del_Mar"
+  },
+  "quote": "The pool is 1,013 m (3,323 ft) long, covering 8.2 ha (20 acres), containing some 250 million litres (66 million US gallons) of seawater",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261227-b-0e90",
+  "at": "2026-12-27",
+  "age": "big",
+  "topic": "home",
+  "idea": "Every year, around 500 million migratory birds stop to rest and feed in Israel's Hula Valley as they fly between Europe and Africa.",
+  "he": [
+   "תחנת הרענון של הציפורים!",
+   "בכל שנה, כ-500 מיליון ציפורים נודדות עוברות בעמק החולה בישראל. הן עוצרות שם כדי לנוח ולאכול במהלך המסע הארוך שלהן בין אירופה לאפריקה. זה כמו עיר גדולה ועמוסה במיוחד, אבל של ציפורים! אם תביטו לשמיים בעונה המתאימה, תוכלו לראות להקות עצומות עפות יחד."
+  ],
+  "hn": [
+   "תַּחֲנַת הָרִעֲנוּן שֶׁל הַצִּפּוֹרִים!",
+   "בְּכָל שָׁנָה, כְּ-500 מִילְיוֹן צִפּוֹרִים נוֹדְדוֹת עוֹבְרוֹת בְּעֵמֶק הַחוּלָה בְּיִשְׂרָאֵל. הֵן עוֹצְרוֹת שָׁם כְּדֵי לָנוּחַ וְלֶאֱכֹל בְּמַהֲלַךְ הַמַּסָּע הָאָרֹךְ שֶׁלָּהֶן בֵּין אֵירוֹפָה לְאַפְרִיקָה. זֶה כְּמוֹ עִיר גְּדוֹלָה וַעֲמוּסָה בִּמְיֻחָד, אֲבָל שֶׁל צִפּוֹרִים! אִם תַּבִּיטוּ לַשָּׁמַיִם בָּעוֹנָה הַמַּתְאִימָה, תּוּכְלוּ לִרְאוֹת לַהֲקוֹת עֲצוּמוֹת עָפוֹת יַחַד."
+  ],
+  "pt": [
+   "A grande paragem das aves!",
+   "Todos os anos, cerca de 500 milhões de aves migratórias passam pelo Vale de Hula, em Israel. Elas param ali para descansar e comer durante a sua longa viagem entre a Europa e África. É como se fosse uma cidade gigante cheia de movimento, mas apenas para pássaros! Se olhares para o céu na altura certa, podes ver bandos enormes a voar juntos."
+  ],
+  "au": {
+   "he": "audio/20261227-b-0e90-he.ogg"
+  },
+  "img": {
+   "src": "img/20261227-b-0e90.jpg",
+   "href": "https://en.wikipedia.org/wiki/Hula_Valley"
+  },
+  "src": {
+   "title": "Hula Valley",
+   "url": "https://en.wikipedia.org/wiki/Hula_Valley"
+  },
+  "quote": "It is a major stopover for birds migrating along the Great Rift Valley between Africa, Europe, and Asia, with an estimated 500 million migrating birds now passing through the Hula Valley every year.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261227-b-8a38",
+  "at": "2026-12-27",
+  "age": "big",
+  "topic": "space",
+  "idea": "Saturn's moon Enceladus shoots giant geysers of water ice into space from an ocean hidden beneath its frozen crust.",
+  "he": [
+   "מזרקות מים בחלל החיצון?",
+   "תכירו את אנקלדוס, ירח מיוחד שמקיף את כוכב הלכת שבתאי. מתחת לשכבת הקרח הקפואה שלו מסתתר אוקיינוס ענקי של מים! הירח הזה יורה לחלל סילוני מים וקרח ענקיים, כמו מזרקות מים עצומות בפארק. המים שעפים למעלה אפילו יוצרים חלק מהטבעות של שבתאי."
+  ],
+  "hn": [
+   "מִזְרָקוֹת מַיִם בַּחָלָל הַחִיצוֹן?",
+   "תַּכִּירוּ אֶת אֶנְקֶלָדוּס, יָרֵחַ מְיוּחָד שֶׁמַּקִּיף אֶת כּוֹכַב הַלֶּכֶת שַׁבְתַּאי. מִתַּחַת לְשִׁכְבַת הַקֶּרַח הַקְּפוּאָה שֶׁלּוֹ מִסְתַּתֵּר אוֹקְיָאנוֹס עֲנָקִי שֶׁל מַיִם! הַיָּרֵחַ הַזֶּה יוֹרֶה לַחָלָל סִילוֹנֵי מַיִם וְקֶרַח עֲנָקִיִּים, כְּמוֹ מִזְרָקוֹת מַיִם עֲצוּמוֹת בַּפָּארְק. הַמַּיִם שֶׁעָפִים לְמַעְלָה אֲפִילוּ יוֹצְרִים חֵלֶק מֵהַטַּבַּעוֹת שֶׁל שַׁבְתַּאי."
+  ],
+  "pt": [
+   "Fontes de água no espaço?",
+   "Sabias que existe uma lua de Saturno chamada Encélado que esconde um oceano gigante sob o gelo? Esta lua dispara jactos gigantes de água e gelo para o espaço, tal como uma fonte enorme num parque de diversões! Toda esta água expelida acaba por formar um dos anéis brilhantes de Saturno. É mesmo fascinante!"
+  ],
+  "au": {
+   "he": "audio/20261227-b-8a38-he.ogg"
+  },
+  "img": {
+   "src": "img/20261227-b-8a38.jpg",
+   "href": "https://en.wikipedia.org/wiki/Enceladus"
+  },
+  "src": {
+   "title": "Enceladus",
+   "url": "https://en.wikipedia.org/wiki/Enceladus"
+  },
+  "quote": "Cryovolcanoes near the south pole shoot geyser-like jets of water vapour, molecular hydrogen, other volatiles, and solid material, including sodium chloride crystals and ice particles, into space, totalling about 200 kilograms (440 pounds) per second.",
+  "wow": 8,
   "origin": "daily"
  }
 ]

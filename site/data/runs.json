@@ -741,5 +741,58 @@
    }
   ],
   "total": 184
+ },
+ {
+  "at": "2026-12-27T11:53:06.503Z",
+  "made": {
+   "small": 4,
+   "big": 4
+  },
+  "audio": 12,
+  "ai": "gemini/gemini-3.6-flash, gemini/gemini-3.5-flash",
+  "notes": [],
+  "rejected": [
+   {
+    "band": "small",
+    "idea": "Potato chips were invented by accident when a chef sliced potatoes as thin as paper and fried them until ultra crispy.",
+    "reason": "The article explicitly states that the story of a chef inventing potato chips by accident in 1853 is a myth, with recorded recipes dating back to 1817."
+   },
+   {
+    "band": "small",
+    "idea": "In ancient Egypt, people slept resting their heads on carved wooden or stone headrests instead of soft pillows.",
+    "reason": "The provided article is about automotive safety head restraints in cars and does not contain any information about ancient Egypt or stone headrests."
+   },
+   {
+    "band": "big",
+    "idea": "Jupiter's moon Ganymede is the largest moon in the Solar System and is larger than the planet Mercury.",
+    "reason": "repeats \"Jupiter is the largest planet in the Solar System, but it spins so fast that a day there lasts less than 10 hours.\""
+   },
+   {
+    "band": "big",
+    "idea": "An American spacesuit designed for spacewalks outside the space station weighs about 127 kilograms on Earth.",
+    "reason": "The article text does not mention the weight of the spacesuit or that it weighs 127 kilograms."
+   },
+   {
+    "band": "big",
+    "idea": "Ancient Roman cloth washers used urine collected from public street pots to wash dirty clothes because the ammonia inside it acted as a cleaning agent.",
+    "reason": "The article mentions using ammonia derived from urine to clean clothes, but it does not mention collecting urine from public street pots."
+   },
+   {
+    "band": "big",
+    "idea": "Electrical signals travel along your nervous system to and from your brain at speeds of up to 400 kilometres per hour.",
+    "reason": "The article states that the fastest nerve signals travel at speeds exceeding 100 meters per second (about 360 km/h), but does not mention a speed of up to 400 kilometres per hour."
+   },
+   {
+    "band": "big",
+    "idea": "The masseter muscle in your jaw, which helps you chew food, is the strongest muscle in the human body based on its weight.",
+    "reason": "The article mentions that the masseter is one of the strongest muscles of mastication, but it does not state that it is the strongest muscle in the human body based on its weight."
+   },
+   {
+    "band": "big",
+    "idea": "A caterpillar has around 4,000 muscles in its body, which is more than six times as many as a human has.",
+    "reason": "The provided article text does not mention the number of muscles in a caterpillar or compare it to humans."
+   }
+  ],
+  "total": 192
  }
 ]
