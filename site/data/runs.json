@@ -794,5 +794,63 @@
    }
   ],
   "total": 192
+ },
+ {
+  "at": "2026-12-28T14:29:30.393Z",
+  "made": {
+   "small": 4,
+   "big": 4
+  },
+  "audio": 11,
+  "ai": "gemini/gemini-3.6-flash, gemini/gemini-3-flash-preview",
+  "notes": [],
+  "rejected": [
+   {
+    "band": "small",
+    "idea": "A blue whale's heart is as big as a small car, and its main blood vessel is large enough for a young child to crawl inside.",
+    "reason": "The provided article text does not contain information about the blue whale's heart size or blood vessels."
+   },
+   {
+    "band": "small",
+    "idea": "Popsicles were invented by accident when an 11-year-old boy left a cup of sweet drink with a stirring stick outside on a freezing night.",
+    "reason": "The provided article is a disambiguation page and does not contain the story of how popsicles were invented."
+   },
+   {
+    "band": "small",
+    "idea": "When you sneeze, air shoots out of your nose at speeds of up to 160 kilometres per hour, which is as fast as a speeding car.",
+    "reason": "The provided article does not state the speed of air during a sneeze or mention 160 kilometres per hour."
+   },
+   {
+    "band": "small",
+    "idea": "Ancient Romans cleaned their teeth using crushed oyster shells and charcoal as toothpaste.",
+    "reason": "The article mentions that the Romans added abrasives such as crushed bones and oyster shells to tooth powder, but it does not mention charcoal."
+   },
+   {
+    "band": "small",
+    "idea": "Your thigh bone, called the femur, is the longest and strongest bone in your body and is even stronger than concrete.",
+    "reason": "The article mentions that the femur is the longest and thickest bone in the body, but it does not mention concrete."
+   },
+   {
+    "band": "small",
+    "idea": "Diplodocus may have whipped its long tail to make a loud noise like a whip.",
+    "reason": "The article does not state that the tail broke the speed of sound; it only mentions speculation about noisemaking by cracking like a coachwhip."
+   },
+   {
+    "band": "big",
+    "idea": "A sneeze can spray tiny droplets out of your mouth and nose at speeds of up to 160 kilometres per hour.",
+    "reason": "The article mentions that sneezes expel air and droplets, but it does not specify the speed of 160 km/h."
+   },
+   {
+    "band": "big",
+    "idea": "The Popsicle was invented by accident in 1905 when an 11-year-old boy left a cup of soda powder, water, and a stirring stick outside on a freezing cold night.",
+    "reason": "The provided article text is a disambiguation page and does not contain any information about the history or invention of the Popsicle ice pop."
+   },
+   {
+    "band": "big",
+    "idea": "A blue whale's heart is about the size of a small car, and its main blood vessel is so wide that a young child could crawl through it.",
+    "reason": "The article does not contain any information about the size of the blue whale's heart or the width of its blood vessels."
+   }
+  ],
+  "total": 200
  }
 ]

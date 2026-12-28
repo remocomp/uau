@@ -5487,7 +5487,9 @@
    "Formigas com vacas minúsculas?",
    "Sabias que algumas formigas são como verdadeiros pastores? Elas cuidam de pequenos bichinhos chamados afídios, tal como alguém cuida de ovelhas. As formigas protegem-nos do perigo e, em troca, bebem um líquido doce que eles produzem!"
   ],
-  "au": {},
+  "au": {
+   "he": "audio/20261226-s-93cc-he.ogg"
+  },
   "img": {
    "src": "img/20261226-s-93cc.jpg",
    "href": "https://en.wikipedia.org/wiki/Aphid"
@@ -5518,7 +5520,9 @@
    "Quem se esconde na espuma?",
    "Há pequenos insetos que constroem uma casa feita de bolinhas! Eles criam um monte de espuma branca que parece a espuma do teu banho. Essa espuma esconde-os por completo e protege-os do calor e do frio."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/20261226-s-7307-he.ogg"
+  },
   "img": {
    "src": "img/20261226-s-7307.jpg",
    "href": "https://en.wikipedia.org/wiki/Cercopoidea"
@@ -5549,7 +5553,9 @@
    "Um lugar sem chuva!",
    "Sabias que existe um lugar onde nunca chove? No deserto de Atacama, há estações do tempo que nunca registaram uma única gota de água! É um sítio mais seco do que o interior de um forno quente."
   ],
-  "au": {},
+  "au": {
+   "he": "audio/20261226-s-4efc-he.ogg"
+  },
   "img": {
    "src": "img/20261226-s-4efc.png",
    "href": "https://en.wikipedia.org/wiki/Atacama_Desert"
@@ -5952,6 +5958,270 @@
    "url": "https://en.wikipedia.org/wiki/Enceladus"
   },
   "quote": "Cryovolcanoes near the south pole shoot geyser-like jets of water vapour, molecular hydrogen, other volatiles, and solid material, including sodium chloride crystals and ice particles, into space, totalling about 200 kilograms (440 pounds) per second.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261228-s-f9de",
+  "at": "2026-12-28",
+  "age": "small",
+  "topic": "history",
+  "idea": "When completed, the Great Pyramid of Giza was cased entirely in smooth white limestone.",
+  "he": [
+   "איך נראתה הפירמידה הגדולה בעבר?",
+   "ידעתם שהפירמידה הגדולה במצרים הייתה פעם לבנה לגמרי? כשהבנייה הסתיימה, כיסו אותה באבני גיר לבנות וחלקות כמו קיר של בית חדש. האבנים הוחלקו והותאמו בדיוק רב זו לזו."
+  ],
+  "hn": [
+   "אֵיךְ נִרְאֲתָה הַפִּירָמִידָה הַגְּדוֹלָה בַּעֲבָר?",
+   "יְדַעְתֶּם שֶׁהַפִּירָמִידָה הַגְּדוֹלָה בְּמִצְרַיִם הָיְתָה פַּעַם לְבָנָה לְגַמְרֵי? כְּשֶׁהַבְּנִיָּה הִסְתַּיְמָה, כִּסּוּ אוֹתָהּ בְּאַבְנֵי גִּיר לְבָנוֹת וַחֲלָקוֹת כְּמוֹ קִיר שֶׁל בַּיִת חָדָשׁ. הָאַבְנִים הוּחְלְקוּ וְהוּתְאֲמוּ בְּדִיּוּק רַב זוֹ לָזוֹ."
+  ],
+  "pt": [
+   "Como era a Grande Pirâmide antigamente?",
+   "Sabias que a Grande Pirâmide já foi toda branca? Quando ficou pronta, foi coberta por pedras brancas muito lisas, como o muro de uma casa nova. As pedras foram encaixadas perfeitamente para ficarem bem suaves!"
+  ],
+  "au": {
+   "he": "audio/20261228-s-f9de-he.ogg"
+  },
+  "img": {
+   "src": "img/20261228-s-f9de.jpg",
+   "href": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+  },
+  "src": {
+   "title": "Great Pyramid of Giza",
+   "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+  },
+  "quote": "At completion, the Great Pyramid was cased entirely in white limestone. Precisely worked blocks were placed in horizontal layers and carefully fitted together with mortar, their outward faces cut at a slope and smoothed to a high degree.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261228-s-05d4",
+  "at": "2026-12-28",
+  "age": "small",
+  "topic": "inventions",
+  "idea": "Japan's high-speed bullet train was designed with a pointed nose shaped like a kingfisher's beak so it can travel through tunnels quietly.",
+  "he": [
+   "רכבת בצורת מקור של ציפור!",
+   "הידעתם שרכבת מהירה מאוד מיפן מעוצבת כמו ציפור? החלק הקדמי שלה נראה בדיוק כמו מקור של שלדג! זה עוזר לרכבת לנסוע בשקט רב, ממש כמו ציפור שמחליקה באוויר."
+  ],
+  "hn": [
+   "רַכֶּבֶת בְּצוּרַת מַקּוֹר שֶׁל צִפּוֹר!",
+   "הַיְדַעְתֶּם שֶׁרַכֶּבֶת מְהִירָה מְאֹד מִיָּפָן מְעוּצֶבֶת כְּמוֹ צִפּוֹר? הַחֵלֶק הַקַּדְמִי שֶׁלָּהּ נִרְאֶה בְּדִיּוּק כְּמוֹ מַקּוֹר שֶׁל שַׁלְדָּג! זֶה עוֹזֵר לָרַכֶּבֶת לִנְסֹעַ בְּשֶׁקֶט רָב, מַמָּשׁ כְּמוֹ צִפּוֹר שֶׁמַּחְלִיקָה בָּאֲוָויר."
+  ],
+  "pt": [
+   "Um comboio com bico de ave!",
+   "Sabias que um comboio super-rápido do Japão foi desenhado como um passarinho? A parte da frente tem a forma do bico de um guarda-rios! Assim, o comboio desliza em silêncio, tal como uma ave a voar no ar."
+  ],
+  "au": {
+   "he": "audio/20261228-s-05d4-he.ogg"
+  },
+  "img": {
+   "src": "img/20261228-s-05d4.jpg",
+   "href": "https://en.wikipedia.org/wiki/500_Series_Shinkansen"
+  },
+  "src": {
+   "title": "500 Series Shinkansen",
+   "url": "https://en.wikipedia.org/wiki/500_Series_Shinkansen"
+  },
+  "quote": "This was done by designing the train's front to mimic the shape of a kingfisher's beak.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261228-s-8c24",
+  "at": "2026-12-28",
+  "age": "small",
+  "topic": "animals",
+  "idea": "The archerfish can shoot a jet of water out of its mouth like a water gun to knock insects off leaves and into the water.",
+  "he": [
+   "דג עם אקדח מים!",
+   "הידעתם שיש דג שיודע לירות מים? דג הקשת יורה סילון מים מהפה שלו ממש כמו אקדח מים צעצוע! הוא מתיז מים על חרקים שנמצאים על עלים ומפיל אותם למים."
+  ],
+  "hn": [
+   "דָּג עִם אֶקְדַּח מַיִם!",
+   "הַיְדַעְתֶּם שֶׁיֵּשׁ דָּג שֶׁיּוֹדֵעַ לִירֹות מַיִם? דַּג הַקַּשָּׁת יוֹרֶה סִילוֹן מַיִם מֵהַפֶּה שֶׁלּוֹ מַמָּשׁ כְּמוֹ אֶקְדַּח מַיִם צַעֲצוּעַ! הוּא מַתִּיז מַיִם עַל חֲרָקִים שֶׁנִּמְצָאִים עַל עָלִים וּמַפִּיל אוֹתָם לַמַּיִם."
+  ],
+  "pt": [
+   "Um peixe com pistola de água!",
+   "Sabias que existe um peixe que dispara jatos de água pela boca? O peixe-arqueiro lança água exatamente como uma pistola de água de brincar! Ele acerta nos insetos nas folhas para os fazer cair na água."
+  ],
+  "au": {
+   "he": "audio/20261228-s-8c24-he.ogg"
+  },
+  "img": {
+   "src": "img/20261228-s-8c24.jpg",
+   "href": "https://en.wikipedia.org/wiki/Archerfish"
+  },
+  "src": {
+   "title": "Archerfish",
+   "url": "https://en.wikipedia.org/wiki/Archerfish"
+  },
+  "quote": "They can bring down insects and other prey up to 3 m (10 ft) above the water's surface.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261228-s-2e3c",
+  "at": "2026-12-28",
+  "age": "small",
+  "topic": "tiny",
+  "idea": "A flea can jump 60 times its length in height, which is like a human jumping over a 110-meter tall building!",
+  "he": [
+   "קופץ על-חלל!",
+   "פרעוש הוא יצור פצפון, אבל הוא יכול לקפוץ לגובה של פי 60 מהאורך שלו! בשבילכם, זה כמו לקפוץ במכה אחת מעל בניין ענקי בגובה 110 מטרים. איזה כוח מטורף יש לרגליים הקטנות שלו!"
+  ],
+  "hn": [
+   "קוֹפֵץ עַל-חָלָל!",
+   "פַּרְעוֹשׁ הוּא יְצוּר פִּצְפּוֹן, אֲבָל הוּא יָכוֹל לִקְפֹּץ לַגֹּבַהּ שֶׁל פִּי 60 מֵהָאֹרֶךְ שֶׁלּוֹ! בִּשְׁבִילְכֶם, זֶה כְּמוֹ לִקְפֹּץ בְּמַכָּה אַחַת מֵעַל בִּנְיָן עֲנָקִי בְּגֹבַהּ 110 מְטָרִים. אֵיזֶה כֹּחַ מְטֹרָף יֵשׁ לָרַגְלַיִם הַקְּטַנּוֹת שֶׁלּוֹ!"
+  ],
+  "pt": [
+   "Um salto gigante!",
+   "A pulga é um inseto minúsculo, mas consegue saltar 60 vezes a sua altura! Para ti, seria como saltar de uma vez só por cima de um prédio enorme. Que superforça têm as suas perninhas!"
+  ],
+  "au": {
+   "he": "audio/20261228-s-2e3c-he.ogg"
+  },
+  "img": {
+   "src": "img/20261228-s-2e3c.jpg",
+   "href": "https://en.wikipedia.org/wiki/Flea"
+  },
+  "src": {
+   "title": "Flea",
+   "url": "https://en.wikipedia.org/wiki/Flea"
+  },
+  "quote": "A flea can jump 60 times its length in height and 110 times its length in distance, equivalent to a 1.8 m (6 ft) adult human jumping 110 m (361 ft) vertically and 200 m (656 ft) horizontally.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261228-b-2043",
+  "at": "2026-12-28",
+  "age": "big",
+  "topic": "space",
+  "idea": "A single teaspoon of material from a super-dense neutron star would weigh about 6 billion tonnes on Earth.",
+  "he": [
+   "כפית אחת ששוקלת כמו הר?",
+   "כוכבי נייטרונים הם כל כך דחוסים, שזה פשוט לא ייאמן. אם הייתם ממלאים כפית אחת קטנה בחומר מהכוכב הזה, היא הייתה שוקלת בערך 6 מיליארד טונות! זה כבד כמו הר ענק על פני כדור הארץ. זה כאילו ניסיתם לדחוס את כל הבניינים של עיר שלמה לתוך כפית קטנה."
+  ],
+  "hn": [
+   "כַּפִּית אַחַת שֶׁשּׁוֹקֶלֶת כְּמוֹ הַר?",
+   "כּוֹכְבֵי נַיְטְרוֹנִים הֵם כָּל כָּךְ דְּחוּסִים, שֶׁזֶּה פָּשׁוּט לֹא יֵאָמֵן. אִם הֱיִיתֶם מְמַלְּאִים כַּפִּית אַחַת קְטַנָּה בְּחֹמֶר מֵהַכּוֹכָב הַזֶּה, הִיא הָיְתָה שׁוֹקֶלֶת בְּעֶרֶךְ 6 מִילְיַארְד טוֹנוֹת! זֶה כָּבֵד כְּמוֹ הַר עָנָק עַל פְּנֵי כַּדּוּר הָאָרֶץ. זֶה כְּאִלּוּ נִסִּיתֶם לִדְחֹס אֶת כָּל הַבִּנְיָנִים שֶׁל עִיר שְׁלֵמָה לְתוֹךְ כַּפִּית קְטַנָּה."
+  ],
+  "pt": [
+   "Uma colher que pesa montanhas?",
+   "As estrelas de neutrões são tão densas que é difícil de acreditar. Se enchesses uma colher de chá com material desta estrela, ela pesaria cerca de 6 mil milhões de toneladas! Isso é tão pesado como uma montanha gigante aqui na Terra. É como se tentasses espremer todos os prédios de uma cidade inteira para dentro de uma colher pequena."
+  ],
+  "au": {
+   "he": "audio/20261228-b-2043-he.ogg"
+  },
+  "img": {
+   "src": "img/20261228-b-2043.jpg",
+   "href": "https://en.wikipedia.org/wiki/Neutron_star"
+  },
+  "src": {
+   "title": "Neutron star",
+   "url": "https://en.wikipedia.org/wiki/Neutron_star"
+  },
+  "quote": "A neutron star is so dense that one teaspoon (4.929 milliliters) of its material would have a mass over 5.5×1012 kg, about 900 times the mass of the Great Pyramid of Giza.",
+  "wow": 9,
+  "origin": "daily"
+ },
+ {
+  "id": "20261228-b-6412",
+  "at": "2026-12-28",
+  "age": "big",
+  "topic": "history",
+  "idea": "Ancient Roman concrete mixed with seawater grows stronger over time due to a chemical reaction.",
+  "he": [
+   "בטון שהופך לחזק יותר במים?",
+   "הרומאים הקדמונים בנו נמלים בעזרת בטון מיוחד שמעורבב עם מי ים. במקום להתפורר, המים גורמים לבטון לגדל גבישים קטנים שהופכים אותו לחזק יותר עם הזמן. בזכות זה, מבנים בני 2,000 שנה עדיין עומדים היום בתוך הים. זה כמו דבק קסמים שמתחזק ככל שהוא נשאר יותר זמן במים."
+  ],
+  "hn": [
+   "בֶּטוֹן שֶׁהוֹפֵךְ לְחָזָק יוֹתֵר בַּמַּיִם?",
+   "הָרוֹמָאִים הַקַּדְמוֹנִים בָּנוּ נְמָלִים בְּעֶזְרַת בֶּטוֹן מְיֻחָד שֶׁמְּעֹרְבָב עִם מֵי יָם. בִּמְקוֹם לְהִתְפּוֹרֵר, הַמַּיִם גּוֹרְמִים לַבֶּטוֹן לְגַדֵּל גְּבִישִׁים קְטַנִּים שֶׁהוֹפְכִים אוֹתוֹ לְחָזָק יוֹתֵר עִם הַזְּמַן. בִּזְכוּת זֶה, מִבְנִים בְּנֵי 2,000 שָׁנָה עֲדַיִן עוֹמְדִים הַיּוֹם בְּתוֹךְ הַיָּם. זֶה כְּמוֹ דֶּבֶק קְסָמִים שֶׁמִּתְחַזֵּק כְּכָל שֶׁהוּא נִשְׁאָר יוֹתֵר זְמַן בַּמַּיִם."
+  ],
+  "pt": [
+   "Betão que fica forte no mar?",
+   "Os antigos romanos construíam portos com um betão especial misturado com água do mar. Em vez de se estragar, a água faz com que o betão crie cristais que o tornam mais forte com o tempo. Por isso, há construções com 2.000 anos que ainda estão de pé no mar. É como uma cola mágica que fica mais resistente quanto mais tempo passa na água."
+  ],
+  "au": {
+   "he": "audio/20261228-b-6412-he.ogg"
+  },
+  "img": {
+   "src": "img/20261228-b-6412.jpg",
+   "href": "https://en.wikipedia.org/wiki/Roman_concrete"
+  },
+  "src": {
+   "title": "Roman concrete",
+   "url": "https://en.wikipedia.org/wiki/Roman_concrete"
+  },
+  "quote": "The strength and longevity of Roman 'marine' concrete is understood to benefit from a reaction of seawater with a mixture of volcanic ash and quicklime to create a rare crystal called tobermorite",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20261228-b-2a53",
+  "at": "2026-12-28",
+  "age": "big",
+  "topic": "earth",
+  "idea": "Over Lake Maracaibo in Venezuela, Catatumbo lightning occurs up to 160 nights a year, with up to 40 lightning flashes every minute.",
+  "he": [
+   "סערה שלעולם לא נגמרת?",
+   "בוונצואלה יש אגם מיוחד שבו השמיים כמעט תמיד מוארים בברקים. הסערה הזאת קורה עד 160 לילות בשנה, ובכל דקה יכולים להיות עד 40 ברקים! זה כמו מסיבת אורות ענקית שמתרחשת בשמיים כל הלילה. התופעה הזאת כל כך חזקה שאפשר לראות אותה מרחוק מאוד, ממש כמו מגדלור של ספינות."
+  ],
+  "hn": [
+   "סְעָרָה שֶׁלְּעוֹלָם לֹא נִגְמֶרֶת?",
+   "בְּווֶנֶצְוּאֵלָה יֵשׁ אֲגַם מְיֻחָד שֶׁבּוֹ הַשָּׁמַיִם כִּמְעַט תָּמִיד מוּאָרִים בִּבְרָקִים. הַסְּעָרָה הַזֹּאת קוֹרָה עַד 160 לֵילוֹת בְּשָׁנָה, וּבְכָל דַּקָּה יְכוֹלִים לִהְיוֹת עַד 40 בְּרָקִים! זֶה כְּמוֹ מְסִבַּת אוֹרוֹת עֲנָקִית שֶׁמִּתְרַחֶשֶׁת בַּשָּׁמַיִם כָּל הַלַּיְלָה. הַתּוֹפָעָה הַזֹּאת כָּל כָּךְ חֲזָקָה שֶׁאֶפְשָׁר לִרְאוֹת אוֹתָהּ מֵרָחוֹק מְאֹד, מַמָּשׁ כְּמוֹ מִגְדַּלּוֹר שֶׁל סְפִינוֹת."
+  ],
+  "pt": [
+   "O relâmpago que nunca para?",
+   "Na Venezuela, existe um lago onde o céu está quase sempre a brilhar com relâmpagos. Esta tempestade acontece até 160 noites por ano e podes ver até 40 relâmpagos por minuto! É como se fosse um espetáculo de luzes gigante no céu durante toda a noite. O brilho é tão forte que os marinheiros usam estas luzes como se fossem um farol para guiar os barcos."
+  ],
+  "au": {
+   "he": "audio/20261228-b-2a53-he.ogg"
+  },
+  "img": {
+   "src": "img/20261228-b-2a53.jpg",
+   "href": "https://en.wikipedia.org/wiki/Catatumbo_lightning"
+  },
+  "src": {
+   "title": "Catatumbo lightning",
+   "url": "https://en.wikipedia.org/wiki/Catatumbo_lightning"
+  },
+  "quote": "It originates from a mass of storm clouds at an altitude of more than 1 km (3,000 ft), and occurs for 140 to 160 nights a year, nine hours per day, and with lightning flashes from 16 to 40 times per minute.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20261228-b-3404",
+  "at": "2026-12-28",
+  "age": "big",
+  "topic": "space",
+  "idea": "Apollo astronauts reported that moon dust clinging to their suits smelled like spent gunpowder.",
+  "he": [
+   "ריח של ירח?",
+   "כשטיסת אפולו חזרה מהירח, האסטרונאוטים שמו לב למשהו מוזר מאוד. האבק שנדבק לחליפות שלהם הריח ממש כמו אבק שריפה של זיקוקים. הם אפילו אמרו שלאבק יש טעם דומה לריח שלו! זה מוזר כי בירח עצמו אין אוויר, אז אי אפשר להריח כלום עד שנכנסים חזרה לחללית."
+  ],
+  "hn": [
+   "רֵיחַ שֶׁל יָרֵחַ?",
+   "כְּשֶׁטִּיסַת אָפּוֹלוֹ חָזְרָה מֵהַיָּרֵחַ, הָאַסְטְרוֹנָאוּטִים שָׂמוּ לֵב לְמַשֶּׁהוּ מוּזָר מְאֹד. הָאָבָק שֶׁנִּדְבַּק לַחֲלִיפוֹת שֶׁלָּהֶם הֵרִיחַ מַמָּשׁ כְּמוֹ אֲבַק שְׂרֵפָה שֶׁל זִקּוּקִים. הֵם אֲפִילוּ אָמְרוּ שֶׁלָּאָבָק יֵשׁ טַעַם דּוֹמֶה לָרֵיחַ שֶׁלּוֹ! זֶה מוּזָר כִּי בַּיָּרֵחַ עַצְמוֹ אֵין אֲוִיר, אָז אִי אֶפְשָׁר לְהָרִיחַ כְּלוּם עַד שֶׁנִּכְנָסִים חֲזָרָה לַחֲלָלִית."
+  ],
+  "pt": [
+   "A Lua cheira a quê?",
+   "Quando os astronautas das missões Apollo voltaram de caminhar na Lua, notaram algo muito estranho. O pó que ficou colado aos seus fatos espaciais tinha um cheiro igual ao de pólvora queimada. Alguns até disseram que o pó tinha um sabor parecido com esse cheiro! Imagina só: tu não consegues cheirar nada na Lua porque não há ar, mas o cheiro aparece mal entras na nave."
+  ],
+  "au": {
+   "he": "audio/20261228-b-3404-he.ogg"
+  },
+  "img": {
+   "src": "img/20261228-b-3404.jpg",
+   "href": "https://en.wikipedia.org/wiki/Lunar_regolith"
+  },
+  "src": {
+   "title": "Lunar regolith",
+   "url": "https://en.wikipedia.org/wiki/Lunar_regolith"
+  },
+  "quote": "Lunar regolith reportedly tastes and smells of spent gunpowder. ... Anecdotal reports of human exposures to lunar dust during the Apollo program suggest that lunar dust has toxic properties.",
   "wow": 8,
   "origin": "daily"
  }
