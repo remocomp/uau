@@ -852,5 +852,53 @@
    }
   ],
   "total": 200
+ },
+ {
+  "at": "2026-12-29T13:39:22.241Z",
+  "made": {
+   "small": 4,
+   "big": 4
+  },
+  "audio": 8,
+  "ai": "gemini/gemini-3.6-flash, gemini/gemini-3.5-flash",
+  "notes": [],
+  "rejected": [
+   {
+    "band": "small",
+    "idea": "Pachycephalosaurus had a thick dome of solid bone on top of its skull that was up to 22 centimetres thick, acting like a built-in helmet.",
+    "reason": "The article states that the skull roof was up to 22 cm thick, not 25 cm."
+   },
+   {
+    "band": "small",
+    "idea": "Humpback whales swim in circles while blowing bubbles underwater to create a bubble net that traps groups of fish.",
+    "reason": "The article states that whales blow bubbles underwater to create a bubble net, not a ring of mist."
+   },
+   {
+    "band": "small",
+    "idea": "The eyes catch light and send electrical signals to the brain, which processes them into sight.",
+    "reason": "The article text does not mention that images are flipped upside down by the lens or turned right-side up by the brain."
+   },
+   {
+    "band": "small",
+    "idea": "Sneezing forcibly expels air and mucus from your nose and mouth.",
+    "reason": "The article does not state the speed of a sneeze or mention 160 kilometres per hour."
+   },
+   {
+    "band": "big",
+    "idea": "In men's gymnastics, the still rings hang 2.8 metres above the floor from a frame that stands almost 6 metres tall.",
+    "reason": "The article does not state that the rings hang 2.8 metres above the floor or that the frame is almost 6 metres tall; 2.8 centimetres is only the diameter of the ring's profile."
+   },
+   {
+    "band": "big",
+    "idea": "The human eye is so precise that it can distinguish about 10 million different colours.",
+    "reason": "The article does not state that the human eye can distinguish about 10 million different colours."
+   },
+   {
+    "band": "big",
+    "idea": "The masseter muscle in the jaw is one of the strongest muscles used for chewing.",
+    "reason": "The article states that the masseter muscle is one of the strongest muscles of mastication, but does not state that it is the strongest muscle in the human body relative to its weight."
+   }
+  ],
+  "total": 208
  }
 ]
