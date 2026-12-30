@@ -900,5 +900,63 @@
    }
   ],
   "total": 208
+ },
+ {
+  "at": "2026-12-30T12:55:31.367Z",
+  "made": {
+   "small": 4,
+   "big": 4
+  },
+  "audio": 8,
+  "ai": "gemini/gemini-3.6-flash, gemini/gemini-3.5-flash",
+  "notes": [],
+  "rejected": [
+   {
+    "band": "small",
+    "idea": "Angel Falls is so tall that much of its water turns into fine mist before it even reaches the ground.",
+    "reason": "The provided article does not mention that the water turns into mist before reaching the ground."
+   },
+   {
+    "band": "small",
+    "idea": "At Pedreira do Galinha in Portugal, scientists found a line of dinosaur footprints stretching almost as long as one and a half football fields.",
+    "reason": "The article mentions dinosaur trackways at Pedreira do Galinha, but does not state that the line of footprints stretches as long as one and a half football fields."
+   },
+   {
+    "band": "small",
+    "idea": "Apples float in water because about one quarter of their volume is actually made of tiny pockets of trapped air.",
+    "reason": "The article does not mention that apples float in water or that they contain trapped air pockets."
+   },
+   {
+    "band": "small",
+    "idea": "Hang Sơn Đoòng in Vietnam is a massive cave.",
+    "reason": "The article does not state that clouds or fog form inside the cave."
+   },
+   {
+    "band": "small",
+    "idea": "Spinosaurus spent long periods of time swimming in water.",
+    "reason": "The article does not mention T. rex or state that Spinosaurus was longer than a T. rex."
+   },
+   {
+    "band": "big",
+    "idea": "Tea bags were invented by accident when a tea merchant sent samples in small silk pouches, and customers dropped the whole pouch directly into hot water.",
+    "reason": "The article states that tea bags were intentionally invented and patented as early as 1901 by Roberta Lawson and Mary McLaren. The story about a tea merchant accidentally inventing them in 1908 with silk pouches is described as a popular legend."
+   },
+   {
+    "band": "big",
+    "idea": "In Death Valley, rocks can move across the desert floor by sliding on thin sheets of ice pushed by the wind.",
+    "reason": "a word not for small children"
+   },
+   {
+    "band": "big",
+    "idea": "When you sneeze, air rushes out of your nose at high speeds.",
+    "reason": "The article states that the maximum derived sneeze velocity is 4.5 m/s (about 10 mph or 16 km/h), not over 150 km/h."
+   },
+   {
+    "band": "big",
+    "idea": "A blue whale's heart is the largest known of any animal.",
+    "reason": "The article does not state that a blue whale's tongue weighs as much as an elephant, and records its heart weight as 180 kg (400 lb), not as large as a small car."
+   }
+  ],
+  "total": 216
  }
 ]
