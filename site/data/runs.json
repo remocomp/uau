@@ -958,5 +958,63 @@
    }
   ],
   "total": 216
+ },
+ {
+  "at": "2026-12-31T13:14:02.626Z",
+  "made": {
+   "small": 4,
+   "big": 4
+  },
+  "audio": 8,
+  "ai": "gemini/gemini-3.6-flash",
+  "notes": [],
+  "rejected": [
+   {
+    "band": "small",
+    "idea": "The Millau Viaduct in France was the tallest bridge in the world with a height of 343 metres.",
+    "reason": "The article does not state that the bridge's support piers stand taller than the Eiffel Tower; it only notes that the bridge was designed with a structural height of 343 metres and that the Eiffel company built the steel roadway."
+   },
+   {
+    "band": "small",
+    "idea": "Coconuts are giant seeds, but research shows they were spread across oceans by human sailors rather than drifting naturally.",
+    "reason": "The article states that ocean drift models show coconuts could not have floated across the Pacific Ocean unaided, and that their spread across oceans was human-assisted by sailors."
+   },
+   {
+    "band": "small",
+    "idea": "Apples float in water because about one-quarter of their inside space is made of tiny trapped air pockets.",
+    "reason": "The article does not mention that apples float in water or that they contain trapped air pockets."
+   },
+   {
+    "band": "small",
+    "idea": "It takes about 40 litres of sweet sap tapped from maple trees to boil down into just one single litre of delicious maple syrup.",
+    "reason": "The article does not state that it takes 40 litres of sap to make one litre of maple syrup."
+   },
+   {
+    "band": "small",
+    "idea": "When a store scanner reads a barcode on a snack, it actually reads the white spaces between the black lines, not the lines themselves.",
+    "reason": "The article does not state that scanners read only the white spaces rather than the black lines."
+   },
+   {
+    "band": "big",
+    "idea": "The Sahara silver ant has tiny triangular hairs covering its body that reflect sunlight and heat like a spacesuit, helping it survive extreme desert temperatures.",
+    "reason": "no Wikipedia article found"
+   },
+   {
+    "band": "big",
+    "idea": "The masseter in your jaw is one of the strongest muscles used for chewing.",
+    "reason": "The article states that the masseter is one of the strongest muscles of mastication, but does not state that it is the strongest muscle in the human body relative to its weight."
+   },
+   {
+    "band": "big",
+    "idea": "Inside its chrysalis, a caterpillar breaks down old body parts to grow into a butterfly, but it does not completely turn into liquid.",
+    "reason": "The article explicitly contradicts the proposed fact, stating that larvae do not completely liquify inside the cocoon."
+   },
+   {
+    "band": "big",
+    "idea": "Anchiornis was a small feathered dinosaur, about the size of a modern crow.",
+    "reason": "The article states Anchiornis was about the size of a crow, but does not state 34 centimetres or the size of a pigeon."
+   }
+  ],
+  "total": 224
  }
 ]
