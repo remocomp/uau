@@ -1016,5 +1016,43 @@
    }
   ],
   "total": 224
+ },
+ {
+  "at": "2027-01-01T13:45:12.544Z",
+  "made": {
+   "small": 4,
+   "big": 4
+  },
+  "audio": 8,
+  "ai": "gemini/gemini-3.6-flash, gemini/gemini-3-flash-preview",
+  "notes": [],
+  "rejected": [
+   {
+    "band": "small",
+    "idea": "Gymnastics balance beams are covered with soft suede leather to prevent gymnasts' feet from slipping.",
+    "reason": "repeats \"The gymnastics balance beam is only 10 cm wide\""
+   },
+   {
+    "band": "small",
+    "idea": "A hummingbird's heart can beat over 1,000 times a minute while flying.",
+    "reason": "repeats \"Your heart beats over 100,000 times a day\""
+   },
+   {
+    "band": "big",
+    "idea": "Antarctica is covered by a layer of ice so heavy that it has pushed the land beneath it down by hundreds of metres into the Earth's crust.",
+    "reason": "The article states that the ice sheet has an average thickness of 1.9 km, but it does not mention the land being pushed down by hundreds of metres into the Earth's crust."
+   },
+   {
+    "band": "big",
+    "idea": "Tightrope walkers use long, heavy poles to help them stay balanced because the pole lowers their centre of gravity and makes it harder for them to tip over.",
+    "reason": "The article explains that the pole increases the 'moment of inertia' and reduces 'angular acceleration', but it does not state that it 'lowers their centre of gravity'."
+   },
+   {
+    "band": "big",
+    "idea": "The masseter muscle in your jaw is the strongest muscle in your body relative to its size, allowing you to bite down with a force of over 90 kilograms.",
+    "reason": "The article mentions that the masseter is one of the strongest muscles, but it does not provide the specific force of 90 kilograms or state it is the strongest relative to its size."
+   }
+  ],
+  "total": 232
  }
 ]
