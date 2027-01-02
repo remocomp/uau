@@ -7274,5 +7274,266 @@
   "quote": "With a known depth of 2,209 meters (7,247 ft) as of 2025, it is the second deepest-known cave on Earth after Krubera Cave.",
   "wow": 9,
   "origin": "daily"
+ },
+ {
+  "id": "20270102-s-1502",
+  "at": "2027-01-02",
+  "age": "small",
+  "topic": "food",
+  "idea": "Apples, pears, and strawberries all belong to the very same plant family as garden roses.",
+  "he": [
+   "תפוח הוא קרוב משפחה של ורד?",
+   "ידעתם שתפוחים, אגסים ותותים שייכים לאותה משפחת צמחים כמו פרחי הוורד? זה אומר שלפירות המתוקים שאנחנו אוכלים יש בני דודים יפים בגינה. בול כמו משפחה אחת גדולה!"
+  ],
+  "hn": [
+   "תַּפּוּחַ הוּא קְרוֹב מִשְׁפָּחָה שֶׁל וֶרֶד?",
+   "יְדַעְתֶּם שֶׁתַּפּוּחִים, אֲגָסִים וְתוּתִים שַׁיָּכִים לְאוֹתָהּ מִשְׁפַּחַת צְמָחִים כְּמוֹ פִּרְחֵי הַוֶּרֶד? זֶה אוֹמֵר שֶׁלַּפֵּרוֹת הַמְּתוּקִים שֶׁאֲנַחְנוּ אוֹכְלִים יֵשׁ בְּנֵי דּוֹדִים יָפִים בַּגִּנָּה. בּוּל כְּמוֹ מִשְׁפָּחָה אַחַת גְּדוֹלָה!"
+  ],
+  "pt": [
+   "A maçã é parente da rosa?",
+   "Sabias que as maçãs, as peras e os morangos pertencem à mesma família de plantas das rosas do jardim? Isso significa que os frutos saborosos têm primos muito bonitos na natureza. É como uma grande família!"
+  ],
+  "au": {
+   "he": "audio/20270102-s-1502-he.ogg"
+  },
+  "img": {
+   "src": "img/20270102-s-1502.jpg",
+   "href": "https://en.wikipedia.org/wiki/Rosaceae"
+  },
+  "src": {
+   "title": "Rosaceae",
+   "url": "https://en.wikipedia.org/wiki/Rosaceae"
+  },
+  "quote": "Many economically important products come from the Rosaceae, including various edible fruits, such as apples, pears, quinces, apricots, plums, cherries, peaches, raspberries, blackberries, loquats, strawberries, rose hips, hawthorns, and almonds.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20270102-s-cc5e",
+  "at": "2027-01-02",
+  "age": "small",
+  "topic": "home",
+  "idea": "The giant central aquarium tank at the Oceanário de Lisboa holds 5 million litres of water.",
+  "he": [
+   "אקווריום ענקי בפורטוגל!",
+   "באקווריום הגדול של ליסבון יש בריכת ענק שמכילה 5 מיליון ליטרים של מים. זה המון מים, כמו יותר מ-20,000 אמבטיות מלאות יחד! דגים וכרישים רבים שוחים שם בשמחה."
+  ],
+  "hn": [
+   "אַקְוָרְיוּם עֲנָקִי בְּפוֹרְטוּגָל!",
+   "בָּאַקְוָרְיוּם הַגָּדוֹל שֶׁל לִיסְבּוֹן יֵשׁ בְּרֵכַת עֲנָק שֶׁמְּכִילָה 5 מִילְיוֹן לִיטְרִים שֶׁל מַיִם. זֶה הֲמוֹן מַיִם, כְּמוֹ יוֹתֵר מִ-20,000 אַמְבַּטְיוֹת מְלֵאוֹת יַחַד! דָּגִים וּכְרִישִׁים רַבִּים שׁוֹחִים שָׁם בְּשִׂמְחָה."
+  ],
+  "pt": [
+   "Um aquário gigante em Lisboa!",
+   "No Oceanário de Lisboa existe um aquário gigante com 5 milhões de litros de água. É tanta água como teres mais de 20 000 banheiras cheias ao mesmo tempo! Sabias que lá vivem tubarões e muitos outros peixes?"
+  ],
+  "au": {
+   "he": "audio/20270102-s-cc5e-he.ogg"
+  },
+  "img": {
+   "src": "img/20270102-s-cc5e.jpg",
+   "href": "https://en.wikipedia.org/wiki/Lisbon_Oceanarium"
+  },
+  "src": {
+   "title": "Lisbon Oceanarium",
+   "url": "https://en.wikipedia.org/wiki/Lisbon_Oceanarium"
+  },
+  "quote": "The main exhibit is a 1,000 m2 (11,000 ft2), 5,000,000 L (1,300,000 US gal) tank with four large 49 m2 (530 ft2) acrylic windows on its sides",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20270102-s-ebda",
+  "at": "2027-01-02",
+  "age": "small",
+  "topic": "ocean",
+  "idea": "The immortal jellyfish can revert back to a baby state when it grows old, starting its life cycle all over again.",
+  "he": [
+   "המדוזה שלא מזדקנת לעולם!",
+   "דמיינו שכשאתם גדלים, אתם יכולים להפוך שוב לתינוקות קטנים! המדוזה הזו מסוגלת לחזור למצב של תינוק כשהיא מזדקנת. כך היא מתחילה את חייה מחדש שוב ושוב."
+  ],
+  "hn": [
+   "הַמְּדוּזָה שֶׁלֹּא מִזְדַּקֶּנֶת לְעוֹלָם!",
+   "דַּמְיְנוּ שֶׁכְּשֶׁאַתֶּם גְּדֵלִים, אַתֶּם יְכוֹלִים לַהֲפֹךְ שׁוּב לְתִינוֹקוֹת קְטַנִּים! הַמְּדוּזָה הַזּוֹ מְסֻגֶּלֶת לַחְזֹר לְמַצָּב שֶׁל תִּינוֹק כְּשֶׁהִיא מִזְדַּקֶּנֶת. כָּךְ הִיא מַתְחִילָה אֶת חַיֶּיהָ מֵחָדָשׁ שׁוּב וָשׁוּב."
+  ],
+  "pt": [
+   "A medusa que volta a ser bebé!",
+   "Imagina seres capaz de voltar a ser um bebé pequenino quando ficas crescido! Esta medusa consegue fazer exatamente isso quando fica velha. Ela transforma-se num bebé e começa a vida toda outra vez."
+  ],
+  "au": {
+   "he": "audio/20270102-s-ebda-he.ogg"
+  },
+  "img": {
+   "src": "img/20270102-s-ebda.jpg",
+   "href": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii"
+  },
+  "src": {
+   "title": "Turritopsis dohrnii",
+   "url": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii"
+  },
+  "quote": "If the T. dohrnii jellyfish is exposed to environmental stress, physical assault, or is sick or old, it can revert to the polyp stage, forming a new polyp colony.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20270102-s-4dcf",
+  "at": "2027-01-02",
+  "age": "small",
+  "topic": "tiny",
+  "idea": "A single silkworm cocoon is made from one continuous thread of silk that can be up to 900 metres long.",
+  "he": [
+   "חוט המשי הארוך בעולם!",
+   "ידעתם שזחל המשי בונה לעצמו בית קטן שנקרא גולם? הבית הזה עשוי מחוט אחד יחיד וארוך במיוחד! אורך החוט יכול להגיע ל-900 מטרים, שזה ארוך כמו 9 מגרשי כדורגל ביחד."
+  ],
+  "hn": [
+   "חוּט הַמֶּשִׁי הָאָרֹךְ בָּעוֹלָם!",
+   "יָדַעְתֶּם שֶׁזַּחַל הַמֶּשִׁי בּוֹנֶה לְעַצְמוֹ בַּיִת קָטָן שֶׁנִּקְרָא גּוֹלָם? הַבַּיִת הַזֶּה עָשׂוּי מִחוּט אֶחָד יָחִיד וְאָרֹךְ בִּמְיֻחָד! אֹרֶךְ הַחוּט יָכוֹל לְהַגִּיעַ לְ-900 מְטָרִים, שֶׁזֶּה אָרֹךְ כְּמוֹ 9 מִגְרְשֵׁי כַּדּוּרֶגֶל בְּיַחַד."
+  ],
+  "pt": [
+   "Um fio de seda gigantesco!",
+   "Sabias que o bicho-da-seda constrói um casulo com um único fio? Esse fio pode ter 900 metros de comprimento! É tão comprido como 9 campos de futebol juntos."
+  ],
+  "au": {
+   "he": "audio/20270102-s-4dcf-he.ogg"
+  },
+  "img": {
+   "src": "img/20270102-s-4dcf.jpg",
+   "href": "https://en.wikipedia.org/wiki/Bombyx_mori"
+  },
+  "src": {
+   "title": "Bombyx mori",
+   "url": "https://en.wikipedia.org/wiki/Bombyx_mori"
+  },
+  "quote": "encloses itself in a cocoon made up of a thread of raw silk produced by the salivary glands. The final molt from larva to pupa takes place within the cocoon, which provides a layer of protection during the vulnerable, almost motionless pupal state. The thread is from 300 to about 900 metres (1,000 to about 3,000 ft) long.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20270102-b-44a7",
+  "at": "2027-01-02",
+  "age": "big",
+  "topic": "inventions",
+  "idea": "Portuguese shipbuilders in the 15th century designed the caravel with triangular sails, allowing the ship to sail into the wind instead of only downwind.",
+  "he": [
+   "איך ספינה שטה נגד הרוח?",
+   "מדמיינים ספינת מפרש שטה במים? בעבר, ספינות יכלו לשוט רק לכיוון שאליו נשבה הרוח. במאה ה-15, בוני ספינות בפורטוגל תכננו את הקרבל עם מפרשים משולשים מיוחדים. המפרשים האלה עבדו ממש כמו כנפיים של מטוס, והרשו לספינה לשוט אפילו נגד הרוח!"
+  ],
+  "hn": [
+   "אֵיךְ סְפִינָה שָׁטָה נֶגֶד הָרוּחַ?",
+   "מְדַמְיְנִים סְפִינַת מִפְרָשׂ שָׁטָה בַּמַּיִם? בֶּעָבָר, סְפִינוֹת יָכְלוּ לָשׁוּט רַק לַכִּוּוּן שֶׁאֵלָיו נָשְׁבָה הָרוּחַ. בַּמֵּאָה הַ-15, בּוֹנֵי סְפִינוֹת בְּפוֹרְטוּגָל תִּכְנְנוּ אֶת הַקָּרָבֶל עִם מִפְרָשִׂים מְשֻׁלָּשִׁים מְיֻחָדִים. הַמִּפְרָשִׂים הָאֵלֶּה עָבְדוּ מַמָּשׁ כְּמוֹ כַּנְפַיִם שֶׁל מָטוֹס, וְהִרְשׂוּ לַסְּפִינָה לָשׁוּט אֲפִילּוּ נֶגֶד הָרוּחַ!"
+  ],
+  "pt": [
+   "Como navega um barco contra o vento?",
+   "Imagina um barco a vela a navegar no mar. Antigamente, os barcos só conseguiam ir para onde o vento os empurrava! No século XV, construtores em Portugal criaram a caravela com velas triangulares. Estas velas funcionavam como as asas de um avião, permitindo ao barco navegar até contra o vento!"
+  ],
+  "au": {
+   "he": "audio/20270102-b-44a7-he.ogg"
+  },
+  "img": {
+   "src": "img/20270102-b-44a7.jpg",
+   "href": "https://en.wikipedia.org/wiki/Caravel"
+  },
+  "src": {
+   "title": "Caravel",
+   "url": "https://en.wikipedia.org/wiki/Caravel"
+  },
+  "quote": "It was noted for its capacity for sailing windward (beating) and for its remarkable speed.",
+  "wow": 7,
+  "origin": "daily"
+ },
+ {
+  "id": "20270102-b-bb02",
+  "at": "2027-01-02",
+  "age": "big",
+  "topic": "records",
+  "idea": "The Gotthard Base Tunnel in Switzerland is the longest and deepest train tunnel in the world, stretching for 57 kilometres straight under the Alps.",
+  "he": [
+   "המנהרה הכי ארוכה בעולם!",
+   "האם נסעתם פעם ברכבת בתוך מנהרה חשוכה? בשווייץ בנו את מנהרת בסיס גוטהארד, מנהרת הרכבת הארוכה והעמוקה ביותר בעולם. היא עוברת קילומטרים רבים מתחת להרי האלפים, באורך של יותר מ-57 קילומטרים! זה ארוך יותר מ-500 מגרשי כדורגל שמחוברים יחד."
+  ],
+  "hn": null,
+  "pt": [
+   "O túnel de comboio mais longo!",
+   "Já andaste num comboio dentro de um túnel? Na Suíça, existe o Túnel de Base de São Gotardo, o túnel de comboio mais longo e fundo do mundo. Ele passa por baixo das montanhas dos Alpes e tem mais de 57 quilómetros de comprimento! É mais comprido do que 500 campos de futebol todos juntos."
+  ],
+  "au": {
+   "he": "audio/20270102-b-bb02-he.ogg"
+  },
+  "img": {
+   "src": "img/20270102-b-bb02.jpg",
+   "href": "https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel"
+  },
+  "src": {
+   "title": "Gotthard Base Tunnel",
+   "url": "https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel"
+  },
+  "quote": "With a route length of 57.09 km (35.47 mi), it is the world's longest railway and deepest traffic tunnel and the first flat, low-level route through the Alps.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20270102-b-acd6",
+  "at": "2027-01-02",
+  "age": "big",
+  "topic": "space",
+  "idea": "The Parker Solar Probe is the fastest human-made object ever created, reaching speeds over 600,000 kilometres per hour as it travels near the Sun.",
+  "he": [
+   "החללית המהירה ביותר בהיסטוריה!",
+   "תתארגנו לטיסה סופר מהירה לחלל! הגשושית פארקר של נאס\"א היא החפץ המהיר ביותר שבני אדם בנו אי פעם. כשהיא טסה קרוב לשמש, היא מגיעה למהירות של יותר מ-600,000 קילומטרים בשעה. במהירות כזאת, הייתם יכולים לטוס מניו יורק לטוקיו תוך דקה אחת בלבד!"
+  ],
+  "hn": [
+   "הַחֲלָלִית הַמְּהִירָה בְּיוֹתֵר בַּהִיסְטוֹרְיָה!",
+   "תִּתְאַרְגְּנוּ לְטִיסָה סוּפֶר מְהִירָה לַחָלָל! הַגְּשׁוּשִׁית פָּארְקֶר שֶׁל נָאסָא הִיא הַחֵפֶץ הַמָּהִיר בְּיוֹתֵר שֶׁבְּנֵי אָדָם בָּנוּ אֵי פַּעַם. כְּשֶׁהִיא טָסָה קָרוֹב לַשֶּׁמֶשׁ, הִיא מַגִּיעָה לִמְהִירוּת שֶׁל יוֹתֵר מִ-600,000 קִילוֹמֶטְרִים בְּשָׁעָה. בִּמְהִירוּת כָּזֹאת, הֱיִיתֶם יְכוֹלִים לָטוּס מִנְיוּ יוֹרְק לְטוֹקְיוֹ תּוֹךְ דַּקָּה אַחַת בִּלְבַד!"
+  ],
+  "pt": [
+   "O objeto mais rápido do mundo!",
+   "Prepara-te para uma viagem super rápida pelo espaço! A sonda espacial Parker é o objeto feito pelo homem mais rápido de sempre. Quando passa perto do Sol, ela atinge uma velocidade incrível de mais de 600 000 quilómetros por hora. A esta velocidade, podias viajar de Portugal até ao Japão em menos de dois minutos!"
+  ],
+  "au": {
+   "he": "audio/20270102-b-acd6-he.ogg"
+  },
+  "img": {
+   "src": "img/20270102-b-acd6.jpg",
+   "href": "https://en.wikipedia.org/wiki/Parker_Solar_Probe"
+  },
+  "src": {
+   "title": "Parker Solar Probe",
+   "url": "https://en.wikipedia.org/wiki/Parker_Solar_Probe"
+  },
+  "quote": "At its closest approach in 2024, its speed relative to the Sun was 690,000 km/h (430,000 mph) or 191 km/s (118.7 mi/s), which is 0.064% the speed of light.",
+  "wow": 8,
+  "origin": "daily"
+ },
+ {
+  "id": "20270102-b-1ba4",
+  "at": "2027-01-02",
+  "age": "big",
+  "topic": "ocean",
+  "idea": "Spinner dolphins can leap high out of the ocean and rotate up to seven times in mid-air before splashing back into the water.",
+  "he": [
+   "הדולפינים שעושים סלטות באוויר!",
+   "האם אתם אוהבים לעשות קפיצות בבריכה? דולפין מסוג סטנלה ארוכת-חרטום הוא אלוף האקרובטיקה של הים. הוא מסוגל לקפוץ גבוה מתוך המים ולהסתובב באוויר עד 7 פעמים סביב עצמו לפני הקפיצה חזרה לים! הסיבובים המהירים שלו באוויר נראים ממש כמו מופע של מתעמל אולימפי."
+  ],
+  "hn": [
+   "הַדּוֹלְפִינִים שֶׁעוֹשִׂים סַלְטוֹת בָּאֲוִיר!",
+   "הַאִם אַתֶּם אוֹהֲבִים לַעֲשׂוֹת קְפִיצוֹת בַּבְּרֵכָה? דּוֹלְפִין מִסּוּג סְטֶנֶלָה אֲרֻכַּת-חַרְטוֹם הוּא אֱלוֹף הָאַקְרוֹבָטִיקָה שֶׁל הַיָּם. הוּא מְסֻגָּל לִקְפֹּץ גָּבוֹהַ מִתּוֹךְ הַמַּיִם וּלְהִסְתּוֹבֵב בָּאֲוִיר עַד 7 פְּעָמִים סְבִיב עַצְמוֹ לִפְנֵי הַקְּפִיצָה חֲזָרָה לַיָּם! הַסִּבּוּבִים הַמְּהִירִים שֶׁלּוֹ בָּאֲוִיר נִרְאִים מַמָּשׁ כְּמוֹ מוֹפָע שֶׁל מִתְעַמֵּל אוֹלִימְפִּי."
+  ],
+  "pt": [
+   "O golfinho acrobata do oceano!",
+   "Gostas de dar mergulhos na piscina? O golfinho-rotador é o verdadeiro acrobata do oceano! Ele consegue dar saltos altos fora da água e girar até 7 vezes no ar antes de mergulhar de novo. Dar tantas voltas no ar num único salto é como ver um ginasta olímpico a fazer piruetas no ar!"
+  ],
+  "au": {
+   "he": "audio/20270102-b-1ba4-he.ogg"
+  },
+  "img": {
+   "src": "img/20270102-b-1ba4.jpg",
+   "href": "https://en.wikipedia.org/wiki/Spinner_dolphin"
+  },
+  "src": {
+   "title": "Spinner dolphin",
+   "url": "https://en.wikipedia.org/wiki/Spinner_dolphin"
+  },
+  "quote": "A dolphin can make two to seven spins in one leap; the swimming and rotational speed of the dolphin as it spins underwater affects the number of spins it can do while airborne.",
+  "wow": 8,
+  "origin": "daily"
  }
 ]
